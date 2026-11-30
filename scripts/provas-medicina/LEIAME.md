@@ -1,0 +1,88 @@
+# Provas de Medicina: da prova em PDF ao banco do app
+
+Fluxo para transformar provas reais de concurso (Clínico Geral, ESF, Plantonista, Perito, Legista, Médico do Trabalho) em questões dos bancos médicos. As regras editoriais estão em `docs/guia-de-conteudo.md`, seção 4.6.
+
+## 1. Onde ficam os arquivos
+
+| O quê | Onde | Versionado? |
+|---|---|---|
+| PDFs (caderno + gabarito definitivo) | `PROVAS MEDICINA/<origem>/<id>/` (origem: `_auto` ou `_manual`) | não (PDF de terceiros) |
+| Texto extraído e imagens de páginas escaneadas | `.cache/provas-medicina/<id>/` | não |
+| Transcrição revisada | `.cache/provas-medicina/<id>/questoes.json` | não |
+| Ids permanentes das questões | `scripts/provas-medicina/ids.json` | **sim** |
+| Catálogo (provas, aproveitamento, descartes) | `docs/provas-medicina-catalogo.md` | sim |
+| Lista para baixar à mão | `docs/provas-medicina-pendentes.md` | sim |
+
+Códigos de prova:
+- `M###`: baixadas à mão (lista de pendentes);
+- `F###`: FGV;
+- `C###`: Cebraspe;
+- `X###`: outras bancas baixadas pelo robô.
+
+## 2. Passos
+
+1. **Baixar.** O robô baixa só de sites que permitem (FGV, Cebraspe). O resto entra em `docs/provas-medicina-pendentes.md`, e o usuário baixa à mão. Nunca contorne captcha, 403 ou robots.txt.
+2. **Extrair:** `npx tsx scripts/provas-medicina/extrair.ts`. Gera um `.txt` por PDF e um PNG de cada página sem texto.
+3. **Transcrever** (subagentes, um lote de provas cada). Leia o caderno e o gabarito e grave `questoes.json` no formato abaixo. Só entram as questões de **conhecimentos específicos de Medicina**; Português, Informática, legislação municipal e afins ficam de fora. SUS, Ética Médica e Epidemiologia entram.
+4. **Revisar** (subagente revisor por disciplina):
+   - confere gabarito × caderno;
+   - confere o gabarito contra a **diretriz vigente**;
+   - confere o tema e melhora o comentário.
+5. **Emitir:** `npx tsx scripts/provas-medicina/emitir.ts`. Gera `bancos/<disciplina>/questoes-prova*.ts`, atualiza `ids.json` e o catálogo.
+6. **Validar:** `npm run conteudo:validar -- <disciplina>` e `npx vitest run`.
+
+## 3. Formato de `questoes.json`
+
+```json
+{
+  "prova": {
+    "id": "F012",
+    "banca": "FGV",
+    "orgao": "Prefeitura de São José dos Campos/SP",
+    "cargo": "Médico Clínico Geral",
+    "ano": 2023,
+    "estilo": "fgv",
+    "fonte": "https://conhecimento.fgv.br/concursos/…"
+  },
+  "questoes": [
+    {
+      "numero": 31,
+      "formato": "multipla",
+      "enunciado": "Texto exatamente como impresso…",
+      "alternativas": ["…", "…", "…", "…", "…"],
+      "gabarito": "C",
+      "temaId": "cm-diabetes",
+      "dificuldade": 2,
+      "comentario": "Comentário próprio: por que a C está certa e onde as demais erram, citando a diretriz.",
+      "fundamento": "Lei 8.080/1990, art. 7º, II"
+    },
+    { "numero": 32, "formato": "multipla", "enunciado": "…", "alternativas": ["…"], "gabarito": "ANULADA", "descarte": "anulada" },
+    { "numero": 40, "formato": "multipla", "enunciado": "Observe o ECG…", "alternativas": ["…"], "gabarito": "B", "descarte": "imagem" }
+  ]
+}
+```
+
+### Campos
+
+- `estilo`: id da banca em `src/data/bancas.ts`, se existir (`fgv`, `cebraspe`, `fundatec`, `objetiva`, `fepese`, `furb`, `vunesp`, `aocp`, `ibfc`, `nc-ufpr`, `fauel`…). Se não existir, omita.
+- `formato`: `certo-errado` nos itens do Cebraspe. Nesse caso, `gabarito` é `"C"` ou `"E"` e não há `alternativas`.
+- `gabarito`: sempre o **definitivo** (pós-recursos). Se a banca **alterou** o gabarito, vale o novo. Questão anulada: `"ANULADA"` + `"descarte": "anulada"`.
+- `descarte` (a questão não entra no app, mas conta no catálogo):
+  - `anulada`;
+  - `imagem`: depende de figura, ECG, foto, gráfico ou tabela em imagem que não dá para transcrever em texto;
+  - `desatualizada`: o gabarito oficial contradiz a diretriz ou norma vigente. Explique em `motivo`;
+  - `fora-do-escopo`: especialidade fora do currículo, ex.: prova de Cardiologia;
+  - `ilegivel`: o PDF não permite reconstruir a questão com segurança.
+- `temaId`: um id da lista de temas médicos (`npx tsx scripts/provas-medicina/listar-temas.ts`). Escolha o tema **mais específico**.
+- `dificuldade`: 1 = direta (decoreba de conceito), 2 = aplica conceito a um caso, 3 = combina conceitos ou tem pegadinha.
+- `comentario`: **próprio**, de 150 a 600 caracteres. Diga por que a correta está certa e, em uma frase, onde os distratores erram. Cite a fonte quando ajudar (diretriz, protocolo do MS, Res. CFM, artigo de lei). Nunca copie comentário de cursinho ou de site.
+- `fundamento`: **obrigatório** em temas de SUS (`cf-saude`, `lei8080`, `lei8142`, `dec7508`, `pnab`, `redes-raps-pcd`, `renast-cerest`, `vigilancia-notificacao`, `sus-financiamento`, `sus-politicas`), Ética (`cem`, `documentos-medicos`, `bioetica`), Previdência, NRs e CP/CPP. Formato: `Lei 8.080/1990, art. 7º, II`, `Res. CFM 2.217/2018 (CEM), art. 73`, `Portaria GM/MS 2.436/2017 (PNAB)`.
+
+### Transcrição fiel
+
+- Enunciado e alternativas **como impressos**. Corrija só falhas de extração: hifenização de fim de linha, quebras no meio da frase, caracteres trocados pelo PDF (`ﬁ` → `fi`).
+- Tire a letra da alternativa do texto: `"A) Metformina"` vira `"Metformina"`. A ordem fica a original.
+- Junte o texto de apoio ao enunciado quando a questão depende dele, como um caso clínico comum a várias questões.
+- Tabela simples que dá para escrever em linha ("Hb 9,2 g/dL; VCM 68 fL; ferritina 8 ng/mL") pode entrar. Figura não entra (`descarte: imagem`).
+- Página escaneada: leia o PNG em `.cache/provas-medicina/<id>/` (ferramenta Read).
+- Provas com vários tipos ou gabaritos (Tipo 1, Tipo 2…): use o gabarito do **mesmo tipo** do caderno transcrito.

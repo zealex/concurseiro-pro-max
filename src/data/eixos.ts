@@ -176,19 +176,28 @@ export const DISCIPLINAS: Disciplina[] = [
     ],
   },
 
-  /* ===================== PILAR C — CLÍNICA MÉDICA E URGÊNCIA ===================== */
+  /* ===================== PILAR C — CLÍNICA MÉDICA E URGÊNCIA =====================
+   * Temas refinados pela incidência nas provas de Clínico Geral/ESF/Plantonista (docs/incidencia-medicina.md).
+   * Os ids antigos continuam (o plano e o progresso dependem deles), com o escopo estreitado.
+   */
   {
     id: 'clinica-medica',
     eixo: 'clinica',
     nome: 'Clínica Médica por sistemas',
     temas: [
-      { id: 'cm-cardiometabolica', nome: 'HAS, DM, dislipidemia, IC e FA' },
-      { id: 'cm-respiratoria', nome: 'Asma, DPOC, pneumonia e tuberculose' },
-      { id: 'cm-renal-gastro', nome: 'Nefro e gastro (DRC, ITU, DRGE, hepatopatias)' },
-      { id: 'cm-endocrino', nome: 'Tireoide e obesidade' },
-      { id: 'cm-neuro', nome: 'Cefaleia, tontura, epilepsia, AVC e cuidados paliativos' },
-      { id: 'cm-hemato', nome: 'Anemias, anticoagulação e prescrição segura' },
-      { id: 'cm-musculoesqueletico', nome: 'Ortopedia e reumato: lombalgia, ombro, joelho, gota, OA' },
+      { id: 'cm-cardiometabolica', nome: 'Hipertensão arterial, dislipidemia e risco cardiovascular' },
+      { id: 'cm-diabetes', nome: 'Diabetes mellitus: diagnóstico, tratamento e complicações crônicas' },
+      { id: 'cm-ic-arritmias', nome: 'Insuficiência cardíaca, fibrilação atrial e outras arritmias' },
+      { id: 'cm-coronariopatia', nome: 'Doença coronariana crônica, valvopatias e endocardite' },
+      { id: 'cm-respiratoria', nome: 'Asma, DPOC e outras doenças pulmonares crônicas' },
+      { id: 'cm-pneumonia-tb', nome: 'Pneumonias, tuberculose e tromboembolismo pulmonar' },
+      { id: 'cm-renal-gastro', nome: 'Nefrologia: DRC, lesão renal aguda, eletrólitos e ácido-base' },
+      { id: 'cm-gastro-hepato', nome: 'Gastro e hepatologia: DRGE, dispepsia, cirrose, pancreatite, DII e HDA' },
+      { id: 'cm-endocrino', nome: 'Tireoide, adrenal, osteoporose e obesidade' },
+      { id: 'cm-neuro', nome: 'Cefaleia, tontura, epilepsia, AVC, demências e cuidados paliativos' },
+      { id: 'cm-hemato', nome: 'Anemias, coagulação, anticoagulação e prescrição segura' },
+      { id: 'cm-musculoesqueletico', nome: 'Ortopedia ambulatorial: lombalgia, ombro, joelho e osteoartrite' },
+      { id: 'cm-reumato', nome: 'Reumatologia: artrite reumatoide, LES, gota, espondiloartrites e vasculites' },
       { id: 'cm-dermato', nome: 'Hanseníase e dermatoses comuns' },
     ],
   },
@@ -197,8 +206,10 @@ export const DISCIPLINAS: Disciplina[] = [
     eixo: 'clinica',
     nome: 'Infectologia e Doenças de Notificação',
     temas: [
-      { id: 'cm-infecto', nome: 'HIV, sífilis, hepatites, arboviroses e meningites' },
-      { id: 'cm-zoonoses', nome: 'Zoonoses e peçonhentos do Sul (raiva, leptospirose, hantavirose, loxoscelismo)' },
+      { id: 'cm-infecto', nome: 'HIV, sífilis e outras ISTs, hepatites virais e meningites' },
+      { id: 'cm-arboviroses', nome: 'Arboviroses (dengue, chikungunya, zika, febre amarela) e malária' },
+      { id: 'cm-zoonoses', nome: 'Zoonoses e peçonhentos (raiva, leptospirose, hantavirose, acidentes por animais)' },
+      { id: 'cm-antimicrobianos', nome: 'Antimicrobianos, ITU, infecções de pele e parasitoses intestinais' },
     ],
   },
   {
@@ -207,7 +218,9 @@ export const DISCIPLINAS: Disciplina[] = [
     nome: 'Urgência e Emergência (plantão)',
     temas: [
       { id: 'cm-urgencia', nome: 'PCR, choque, sepse, SCA, AVC agudo e anafilaxia', refs: ['urgencias'] },
-      { id: 'cm-trauma', nome: 'Trauma e intoxicações no pronto atendimento', refs: ['urgencias'] },
+      { id: 'cm-trauma', nome: 'Trauma no pronto atendimento (ATLS) e queimaduras', refs: ['urgencias'] },
+      { id: 'cm-intoxicacoes', nome: 'Intoxicações exógenas, abstinência e acidentes', refs: ['urgencias'] },
+      { id: 'cm-emergencias-clinicas', nome: 'Emergências clínicas: CAD, crise hipertensiva, exacerbações e distúrbios agudos', refs: ['urgencias'] },
     ],
   },
   {
@@ -216,10 +229,47 @@ export const DISCIPLINAS: Disciplina[] = [
     nome: 'APS, Saúde Mental e Ciclos de Vida',
     temas: [
       { id: 'cm-saude-mental', nome: 'Saúde mental: depressão, ansiedade, bipolar, psicoses e substâncias' },
-      { id: 'cm-saude-mulher', nome: 'Saúde da mulher e pré-natal' },
-      { id: 'cm-saude-crianca', nome: 'Saúde da criança e PNI' },
+      { id: 'cm-saude-mulher', nome: 'Saúde da mulher na APS: rastreamento de câncer de colo e mama' },
+      { id: 'cm-saude-crianca', nome: 'Puericultura, aleitamento, crescimento, desenvolvimento e PNI' },
       { id: 'cm-idoso', nome: 'Saúde do idoso' },
       { id: 'cm-rastreamento', nome: 'Rastreamento, prevenção e vacinação do adulto' },
+      { id: 'cm-mfc', nome: 'Medicina de Família: método clínico centrado na pessoa, abordagem familiar e prevenção quaternária' },
+    ],
+  },
+  {
+    id: 'pediatria',
+    eixo: 'clinica',
+    nome: 'Pediatria',
+    trilhas: ['generalista', 'clinico'],
+    temas: [
+      { id: 'ped-neonatologia', nome: 'Neonatologia: recém-nascido, icterícia, triagens e reanimação neonatal' },
+      { id: 'ped-infeccoes', nome: 'Infecções respiratórias, otites, diarreia e desidratação na infância' },
+      { id: 'ped-exantematicas', nome: 'Doenças exantemáticas e outras infecções da infância' },
+      { id: 'ped-urgencias', nome: 'Urgências pediátricas: asma, bronquiolite, convulsão febril e maus-tratos' },
+    ],
+  },
+  {
+    id: 'ginecologia-obstetricia',
+    eixo: 'clinica',
+    nome: 'Ginecologia e Obstetrícia',
+    trilhas: ['generalista', 'clinico'],
+    temas: [
+      { id: 'go-pre-natal', nome: 'Pré-natal de risco habitual: exames, suplementação e vacinas' },
+      { id: 'go-intercorrencias', nome: 'Intercorrências na gestação: síndromes hipertensivas, DMG, hemorragias e infecções' },
+      { id: 'go-parto-puerperio', nome: 'Parto, puerpério e lactação' },
+      { id: 'go-ginecologia', nome: 'Corrimentos, ISTs, sangramento uterino anormal e dor pélvica' },
+      { id: 'go-contracepcao-climaterio', nome: 'Planejamento reprodutivo, contracepção e climatério' },
+    ],
+  },
+  {
+    id: 'cirurgia-geral',
+    eixo: 'clinica',
+    nome: 'Cirurgia Geral',
+    trilhas: ['generalista', 'clinico'],
+    temas: [
+      { id: 'cir-abdome-agudo', nome: 'Abdome agudo: apendicite, colecistite, obstrução e perfuração' },
+      { id: 'cir-perioperatorio', nome: 'Avaliação pré-operatória, pós-operatório e pequenas cirurgias' },
+      { id: 'cir-hernias-procto', nome: 'Hérnias, doenças orificiais e afecções cirúrgicas ambulatoriais' },
     ],
   },
 
@@ -237,6 +287,8 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'redes-raps-pcd', nome: 'RAPS e Rede de Cuidados à Pessoa com Deficiência' },
       { id: 'renast-cerest', nome: 'RENAST, CEREST e PNSTT' },
       { id: 'vigilancia-notificacao', nome: 'Vigilância e notificação compulsória' },
+      { id: 'sus-financiamento', nome: 'Financiamento, planejamento e gestão do SUS (LC 141/2012, pactuação)' },
+      { id: 'sus-politicas', nome: 'Políticas de saúde: PNH, Promoção da Saúde, Segurança do Paciente e outras' },
     ],
   },
   {
@@ -255,6 +307,7 @@ export const DISCIPLINAS: Disciplina[] = [
     temas: [
       { id: 'cem', nome: 'Código de Ética Médica' },
       { id: 'documentos-medicos', nome: 'Documentos médicos (Res. CFM 2.381/2024) e sigilo (Lei 14.289/2022)' },
+      { id: 'bioetica', nome: 'Bioética: autonomia, consentimento, terminalidade e diretivas antecipadas' },
     ],
   },
 

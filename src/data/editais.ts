@@ -13,7 +13,7 @@ import type { ModeloEdital } from './types';
 const CONFERIDO = '2026-11-19';
 
 /** Disciplinas do app que cobrem os "conhecimentos específicos" de cada tipo de cargo. */
-const ESP_CLINICO = ['clinica-medica', 'infectologia', 'urgencia', 'aps-ciclos', 'sus', 'epidemiologia', 'etica-medica'];
+const ESP_CLINICO = ['clinica-medica', 'infectologia', 'urgencia', 'aps-ciclos', 'pediatria', 'ginecologia-obstetricia', 'cirurgia-geral', 'sus', 'epidemiologia', 'etica-medica'];
 const ESP_LEGISTA = ['ml-geral', 'traumatologia', 'tanatologia', 'asfixiologia', 'sexologia', 'antropologia', 'psicopatologia', 'direito-penal-processual'];
 const ESP_PERITO_FEDERAL = ['pericia-medica', 'previdenciaria', 'nrs', 'clinica-ocupacional', 'toxicologia', 'clinica-medica', 'aps-ciclos', 'epidemiologia', 'etica-medica', 'sus'];
 /** "Legislação" de prefeitura: Lei Orgânica, estatuto dos servidores, CF (arts. 1º–41) e improbidade. */
