@@ -71,7 +71,7 @@ Cada tema não misto tem **um** `ResumoTema`. Os temas mistos `portugues`, `rlm`
 - `atualizadoEm`: data `AAAA-MM-DD` de quando o conteúdo foi conferido.
 - Tabelas: toda linha tem o mesmo número de células que `colunas`.
 
-## 4. Questões autorais
+## 4. Questões (autorais e de prova)
 
 ### 4.1 Regras de ouro
 
@@ -126,6 +126,25 @@ O C/E aparece nas disciplinas que caem no Perito Médico Federal (Cebraspe).
 - No máximo 2 casas decimais na resposta, ou arredondamento explicitado no enunciado ("arredonde para o inteiro mais próximo").
 - Toda questão de conta tem `verificar()`. Em RLM de tabela-verdade ou equivalência, a resposta é textual. Nesse caso, confira a lógica no comentário, com a tabela-verdade se ajudar.
 - `mat-saude` (dose, gotejamento, IMC): use fórmulas clássicas e diga as unidades. Gotejamento: macrogotas/min = volume (mL) ÷ (tempo (h) × 3); microgotas/min = volume ÷ tempo (h). O conteúdo serve para treinar conta, não substitui protocolo clínico.
+
+### 4.6 Questões de prova reais (matérias médicas)
+
+Além das autorais, os bancos médicos trazem **questões reais** de provas de concurso. Elas são transcritas com o **gabarito definitivo**, publicado depois dos recursos. Os PDFs ficam em `PROVAS MEDICINA/`, que não vai para o git, e o catálogo fica em `docs/provas-medicina-catalogo.md`.
+
+- **Campo `origem`** obrigatório: `{ banca, orgao, cargo, ano, numero }`. O app mostra a tag "📋 Prova · banca · órgão · ano" e o filtro "Provas reais / Autorais" no Treino. Não repita a origem no enunciado.
+- **Id**: `<temaId>-qprova-<NNNN>`, numerado por disciplina em sequência. Exemplo: `cm-diabetes-qprova-0042`.
+- **Enunciado e alternativas como impressos.** Corrija só falhas de extração do PDF, como hifenização, quebras e caracteres trocados. Mantenha a ordem original das alternativas, para que a letra bata com o gabarito oficial.
+- **`comentario` sempre próprio.** Explique por que a correta está certa e onde os distratores erram, citando a diretriz ou norma. Nunca copie comentário de cursinho.
+- **`estilo`**: o id da banca em `src/data/bancas.ts`, quando estiver cadastrada.
+- **`dificuldade`**: avaliada pelo revisor, de 1 a 3.
+- **Ficam de fora:**
+  - questões **anuladas**;
+  - questões que dependem de **imagem** (ECG, foto, gráfico, tabela em figura), porque o app não exibe imagens;
+  - **duplicatas** (mesma questão em duas provas: fica a mais recente);
+  - questões cujo gabarito oficial **contradiz a diretriz vigente**, como HAS, DM, PCR, sepse, PNI e normas alteradas. Nunca publique gabarito defasado. Se a questão ainda for útil, reescreva-a como autoral.
+  - Todo descarte vai para o catálogo com o motivo.
+- **Questões de norma** (SUS, Ética Médica, Previdência, NRs, CP/CPP) levam `fundamento`, como nas autorais de lei.
+- As questões reais entram no equilíbrio de gabarito do banco. Se as letras ficarem desequilibradas, as autorais compensam.
 
 ## 5. Flashcards
 

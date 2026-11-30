@@ -4,7 +4,7 @@ import { rotaResumo } from '@/data/biblioteca';
 import { BANCAS } from '@/data/bancas';
 import { getTema } from '@/data/eixos';
 import type { QuestaoTreino, TextoBase } from '@/data/types';
-import { estaCerta, letra, type RespostaTreino } from '@/utils/treino';
+import { estaCerta, letra, rotuloOrigem, type RespostaTreino } from '@/utils/treino';
 import { TextoRico } from '../conteudo/BlocosResumo';
 import { Button } from '../ui/Button';
 import { Callout, Toggle } from '../ui/Controls';
@@ -49,7 +49,11 @@ export function QuestaoCard({
     <Card>
       <Row className="mb-2 flex-wrap gap-1.5">
         {tema ? <Tag texto={tema.tema.nome} cor="orange" /> : null}
-        {questao.estilo ? <Tag texto={`estilo ${NOME_BANCA.get(questao.estilo) ?? questao.estilo}`} /> : null}
+        {questao.origem ? (
+          <Tag texto={`📋 Prova · ${rotuloOrigem(questao)}`} cor="blue" />
+        ) : questao.estilo ? (
+          <Tag texto={`estilo ${NOME_BANCA.get(questao.estilo) ?? questao.estilo}`} />
+        ) : null}
         <Tag texto={DIFICULDADE[questao.dificuldade] ?? ''} cor={questao.dificuldade === 3 ? 'red' : questao.dificuldade === 2 ? 'yellow' : 'green'} />
         {questao.formato === 'certo-errado' ? <Tag texto="Certo ou Errado" cor="purple" /> : null}
       </Row>

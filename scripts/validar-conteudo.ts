@@ -18,8 +18,9 @@ function relatar(id: string, banco: BancoConteudo): number {
   const { erros, avisos } = validarBanco(banco);
   const disc = getDisciplina(banco.disciplinaId);
   const temas = disc ? disc.temas.length : 0;
+  const reais = banco.questoes.filter((q) => q.origem || q.id.includes('-qlivro')).length;
   console.log(
-    `${erros.length ? '✖' : '✔'} ${id}: ${banco.resumos.length} resumos/${temas} temas · ${banco.questoes.length} questões · ${banco.flashcards.length} flashcards · ${banco.textos.length} textos`,
+    `${erros.length ? '✖' : '✔'} ${id}: ${banco.resumos.length} resumos/${temas} temas · ${banco.questoes.length} questões (${reais} de prova, ${banco.questoes.length - reais} autorais) · ${banco.flashcards.length} flashcards · ${banco.textos.length} textos`,
   );
   for (const e of erros) console.log(`   ERRO  ${e}`);
   for (const a of avisos) console.log(`   aviso ${a}`);

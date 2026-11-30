@@ -257,8 +257,22 @@ export interface ResumoTema {
 
 export type FormatoQuestao = 'multipla' | 'certo-errado';
 
+/** Prova de onde saiu uma questão real (transcrita com o gabarito definitivo). */
+export interface OrigemQuestao {
+  /** Nome da banca como na prova ("FUNDATEC", "Instituto AOCP"). */
+  banca: string;
+  /** Órgão ("Prefeitura de Xangri-lá/RS", "EBSERH"). */
+  orgao: string;
+  /** Cargo ("Médico Clínico Geral", "Médico ESF"). */
+  cargo: string;
+  ano: number;
+  /** Número da questão na prova. */
+  numero?: number;
+}
+
 /**
- * Questão AUTORAL no estilo das bancas (nunca cópia de prova oficial).
+ * Questão do Treino: AUTORAL no estilo das bancas, ou REAL — transcrita de prova oficial com o
+ * gabarito definitivo (`origem` preenchida; comentário sempre próprio).
  * Múltipla escolha: `alternativas` + `correta` (índice). Certo/Errado: `gabaritoCE`.
  */
 export interface QuestaoTreino {
@@ -279,6 +293,8 @@ export interface QuestaoTreino {
   fundamento?: string;
   /** Questões de cálculo: recalcula a resposta (o teste compara com a alternativa correta). */
   verificar?: () => string | number;
+  /** Questão real de prova: banca, órgão, cargo e ano. Ausente = questão autoral. */
+  origem?: OrigemQuestao;
 }
 
 /** Texto de apoio para interpretação — próprio ou de domínio público (autor morto há mais de 70 anos). */

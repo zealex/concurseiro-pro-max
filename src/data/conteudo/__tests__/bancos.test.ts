@@ -99,6 +99,15 @@ describe('validarBanco (regras)', () => {
     expect(t).toMatch(/sem fundamento/);
   });
 
+  it('questão de prova real exige origem completa e ano plausível', () => {
+    const ok = validarBanco(base({ questoes: [q({ origem: { banca: 'FUNDATEC', orgao: 'Prefeitura de Canoas/RS', cargo: 'Médico', ano: 2024, numero: 12 } })] }));
+    expect(ok.erros).toEqual([]);
+    const ruim = validarBanco(base({ questoes: [q({ origem: { banca: ' ', orgao: 'X', cargo: 'Médico', ano: 1990 } })] }));
+    const t = ruim.erros.join(' | ');
+    expect(t).toMatch(/origem sem banca/);
+    expect(t).toMatch(/ano inválido/);
+  });
+
   it('aponta temas sem cobertura como aviso', () => {
     const r = validarBanco(base());
     expect(r.erros).toEqual([]);

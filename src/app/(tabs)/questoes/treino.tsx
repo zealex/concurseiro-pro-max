@@ -13,7 +13,7 @@ import { enviarErrosAoCaderno, registrarResultadoTreino } from '@/store/acoes';
 import { useHoje } from '@/store/selectors';
 import { useTreinoStore, type PrefsTreino } from '@/store/useTreinoStore';
 import { useCores } from '@/theme/cores';
-import { corrigirTreino, estaCerta, montarTreino, type RespostaTreino } from '@/utils/treino';
+import { corrigirTreino, ehQuestaoDeProva, estaCerta, montarTreino, type RespostaTreino } from '@/utils/treino';
 
 type Fase = 'config' | 'sessao' | 'resultado';
 
@@ -64,11 +64,14 @@ export default function Treino() {
     return (disc?.temas ?? []).filter((t) => contagem.has(t.id)).map((t) => ({ ...t, n: contagem.get(t.id) ?? 0 }));
   }, [banco, disciplinaId]);
 
+  const nProvasReais = useMemo(() => (banco?.questoes ?? []).filter(ehQuestaoDeProva).length, [banco]);
+  const temProvasReais = nProvasReais > 0;
+
   const textos = useMemo(() => new Map((banco?.textos ?? []).map((t) => [t.id, t])), [banco]);
 
   const comecar = (lista?: QuestaoTreino[]) => {
     if (!banco) return;
-    const qs = lista ?? montarTreino(banco.questoes, historico, { temas: temasSel, quantidade: prefs.quantidade, filtro: prefs.filtro, formato: prefs.formato });
+    const qs = lista ?? montarTreino(banco.questoes, historico, { temas: temasSel, quantidade: prefs.quantidade, filtro: prefs.filtro, formato: prefs.formato, procedencia: prefs.procedencia });
     if (!qs.length) {
       toast(prefs.filtro === 'erradas' ? 'Nenhuma questão errada nesses temas — ótimo sinal!' : 'Nenhuma questão com esses filtros.');
       return;
@@ -251,6 +254,20 @@ export default function Treino() {
               ]}
               onChange={(filtro) => setPrefs({ filtro })}
             />
+            {temProvasReais ? (
+              <>
+                <Label className="mb-1 mt-3">Procedência</Label>
+                <Segmented<PrefsTreino['procedencia']>
+                  valor={prefs.procedencia}
+                  opcoes={[
+                    { valor: 'todas', rotulo: 'Todas' },
+                    { valor: 'provas', rotulo: `Provas reais (${nProvasReais})` },
+                    { valor: 'autorais', rotulo: 'Autorais' },
+                  ]}
+                  onChange={(procedencia) => setPrefs({ procedencia })}
+                />
+              </>
+            ) : null}
             <Label className="mb-1 mt-3">Formato</Label>
             <Segmented<PrefsTreino['formato']>
               valor={prefs.formato}

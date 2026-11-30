@@ -4,7 +4,7 @@ import type { FormatoQuestao } from '@/data/types';
 import type { DateKey } from '@/utils/dates';
 import { NOVOS_POR_DIA_PADRAO, responderCartao, type EstadoCartao, type RespostaCartao } from '@/utils/flashcards';
 import { simuladoValidoOuNulo, type SimuladoAtivo } from '@/utils/simulado';
-import type { FiltroTreino, HistoricoQuestao, RespostaTreino } from '@/utils/treino';
+import type { FiltroTreino, HistoricoQuestao, ProcedenciaTreino, RespostaTreino } from '@/utils/treino';
 import { VERSAO_TREINO } from './migracoes';
 import { opcoesPersistencia } from './persistencia';
 
@@ -19,6 +19,7 @@ export interface PrefsTreino {
   modo: 'estudo' | 'prova';
   formato: 'todos' | FormatoQuestao;
   filtro: FiltroTreino;
+  procedencia: ProcedenciaTreino;
 }
 
 export type { SimuladoAtivo };
@@ -40,7 +41,7 @@ interface TreinoState extends TreinoData {
   encerrarSimulado: () => void;
 }
 
-export const prefsPadrao = (): PrefsTreino => ({ novosPorDia: NOVOS_POR_DIA_PADRAO, quantidade: 10, modo: 'estudo', formato: 'todos', filtro: 'todas' });
+export const prefsPadrao = (): PrefsTreino => ({ novosPorDia: NOVOS_POR_DIA_PADRAO, quantidade: 10, modo: 'estudo', formato: 'todos', filtro: 'todas', procedencia: 'todas' });
 
 export const treinoPadrao = (): TreinoData => ({ questoes: {}, cartoes: {}, prefs: prefsPadrao(), simuladoAtivo: null });
 

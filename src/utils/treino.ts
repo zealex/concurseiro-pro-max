@@ -14,11 +14,30 @@ export interface HistoricoQuestao {
 
 export type FiltroTreino = 'todas' | 'ineditas' | 'erradas';
 
+/** Procedência: questões reais de prova, autorais ou todas. */
+export type ProcedenciaTreino = 'todas' | 'provas' | 'autorais';
+
+/**
+ * Questão real de prova: tem `origem` ou foi transcrita de livro de questões
+ * (ids "-qlivro", com banca/órgão/ano no início do enunciado).
+ */
+export function ehQuestaoDeProva(q: QuestaoTreino): boolean {
+  return !!q.origem || q.id.includes('-qlivro');
+}
+
+/** Rótulo curto da origem: "FUNDATEC · Pref. de Xangri-lá/RS · 2024". */
+export function rotuloOrigem(q: QuestaoTreino): string | null {
+  if (!q.origem) return null;
+  return `${q.origem.banca} · ${q.origem.orgao} · ${q.origem.ano}`;
+}
+
 export interface OpcoesTreino {
   temas: string[];
   quantidade: number;
   filtro: FiltroTreino;
   formato: 'todos' | FormatoQuestao;
+  /** Padrão: todas. */
+  procedencia?: ProcedenciaTreino;
   /** Gerador aleatório (0–1) — injetável para testes. */
   aleatorio?: () => number;
 }
@@ -40,6 +59,8 @@ export function montarTreino(questoes: QuestaoTreino[], historico: Record<string
   const aleatorio = op.aleatorio ?? Math.random;
   const temas = new Set(op.temas);
   let candidatas = questoes.filter((q) => (temas.size === 0 || temas.has(q.temaId)) && (op.formato === 'todos' || q.formato === op.formato));
+  if (op.procedencia === 'provas') candidatas = candidatas.filter(ehQuestaoDeProva);
+  if (op.procedencia === 'autorais') candidatas = candidatas.filter((q) => !ehQuestaoDeProva(q));
   if (op.filtro === 'ineditas') candidatas = candidatas.filter((q) => !historico[q.id]);
   if (op.filtro === 'erradas') candidatas = candidatas.filter((q) => historico[q.id] && !historico[q.id]!.ultimaCerta);
 

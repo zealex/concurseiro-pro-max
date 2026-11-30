@@ -21,6 +21,12 @@ const DISCIPLINAS_DE_LEI = new Set([
   'servidor-publico',
   'etica-publica',
   'legislacao-geral',
+  // Médicas de norma: SUS, Ética Médica, Previdência, NRs e CP/CPP.
+  'sus',
+  'etica-medica',
+  'previdenciaria',
+  'nrs',
+  'direito-penal-processual',
 ]);
 
 /** Temas legados ("questões mistas") — não exigem resumo próprio. */
@@ -171,6 +177,12 @@ export function validarBanco(banco: BancoConteudo): ResultadoValidacao {
       if (typeof q.gabaritoCE !== 'boolean') erros.push(`${onde}: Certo/Errado precisa de gabaritoCE booleano`);
       else if (q.gabaritoCE) certos += 1;
       if (q.alternativas?.length) erros.push(`${onde}: Certo/Errado não tem alternativas`);
+    }
+    if (q.origem) {
+      const o = q.origem;
+      if (!o.banca?.trim() || !o.orgao?.trim() || !o.cargo?.trim()) erros.push(`${onde}: origem sem banca/órgão/cargo`);
+      if (!Number.isInteger(o.ano) || o.ano < 2000 || o.ano > new Date().getFullYear()) erros.push(`${onde}: origem com ano inválido (${o.ano})`);
+      if (o.numero !== undefined && (!Number.isInteger(o.numero) || o.numero < 1)) erros.push(`${onde}: origem com número inválido`);
     }
     const calc = conferirCalculo(q);
     if (calc) erros.push(`${onde}: ${calc}`);
