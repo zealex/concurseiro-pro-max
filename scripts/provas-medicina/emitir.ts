@@ -35,7 +35,7 @@ export interface QuestaoTranscrita {
 }
 
 export interface TranscricaoProva {
-  prova: { id: string; banca: string; orgao: string; cargo: string; ano: number; estilo?: string; fonte?: string };
+  prova: { id: string; banca: string; orgao: string; cargo: string; ano: number; estilo?: string; fonte?: string; gabaritoPreliminar?: boolean };
   questoes: QuestaoTranscrita[];
 }
 
@@ -64,8 +64,8 @@ function chaveTexto(q: QuestaoTranscrita): string {
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '')
-    .slice(0, 400);
+    .replace(/[^a-z0-9]+/g, '');
+  // Texto inteiro: itens do Cebraspe que dividem o mesmo caso clínico têm início igual e não podem colidir.
 }
 
 function str(s: string): string {
@@ -116,6 +116,8 @@ function validaParaEmitir(q: QuestaoTranscrita): string | null {
     if (n < 4 || n > 5) return `${n} alternativas`;
     const i = 'ABCDE'.indexOf(g);
     if (i < 0 || i >= n) return `gabarito "${q.gabarito}" fora das alternativas`;
+    const semRuido = (x: string) => x.trim().replace(/\s+/g, ' ').toLowerCase();
+    if (new Set((q.alternativas ?? []).map(semRuido)).size !== n) return 'alternativas repetidas';
   } else if (g !== 'C' && g !== 'E') return `gabarito C/E inválido "${q.gabarito}"`;
   return null;
 }
@@ -134,7 +136,19 @@ function main(): void {
   const resumo: { prova: TranscricaoProva['prova']; total: number; aproveitadas: number; descartes: Record<string, number> }[] = [];
   const problemas: string[] = [];
 
+  const pendentes: { prova: TranscricaoProva['prova']; motivo: string }[] = [];
   for (const t of provas) {
+    // Plano aprovado: só entra no banco gabarito definitivo (pós-recursos). Preliminar fica pendente.
+    if (t.prova.gabaritoPreliminar) {
+      pendentes.push({ prova: t.prova, motivo: 'aguardando gabarito definitivo' });
+      continue;
+    }
+    // Dados incompletos: não se inventa banca ou ano. Fica pendente até o dono preencher.
+    const bancaOk = !!t.prova.banca && !/n[ãa]o identificad/i.test(t.prova.banca);
+    if (!bancaOk || !Number.isInteger(t.prova.ano)) {
+      pendentes.push({ prova: t.prova, motivo: !bancaOk ? 'banca não identificada' : 'ano não identificado' });
+      continue;
+    }
     const r = { prova: t.prova, total: t.questoes.length, aproveitadas: 0, descartes: {} as Record<string, number> };
     for (const q of t.questoes) {
       let motivo: string | undefined = q.descarte ?? (q.gabarito.toUpperCase() === 'ANULADA' ? 'anulada' : undefined);
@@ -197,6 +211,7 @@ function main(): void {
   writeFileSync(ARQ_IDS, `${JSON.stringify(ids, null, 1)}\n`);
 
   // Catálogo.
+  const linhasPendentes = pendentes.map(({ prova: p, motivo }) => `| ${p.id} | ${p.ano ?? '—'} | ${p.banca ?? '—'} | ${p.orgao} | ${p.cargo} | — | — | ${motivo} |`);
   const tot = resumo.reduce((s, r) => s + r.total, 0);
   const apr = resumo.reduce((s, r) => s + r.aproveitadas, 0);
   const desc: Record<string, number> = {};

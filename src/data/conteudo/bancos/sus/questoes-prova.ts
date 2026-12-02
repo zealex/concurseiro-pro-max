@@ -1,0 +1,9 @@
+import type { QuestaoTreino } from '../../../types';
+import { QUESTOES_PROVA_01 } from './questoes-prova-01';
+import { QUESTOES_PROVA_02 } from './questoes-prova-02';
+import { QUESTOES_PROVA_03 } from './questoes-prova-03';
+import { QUESTOES_PROVA_04 } from './questoes-prova-04';
+import { QUESTOES_PROVA_05 } from './questoes-prova-05';
+
+/** Todas as questões reais da disciplina (gerado por scripts/provas-medicina/emitir.ts). */
+export const QUESTOES_PROVA: QuestaoTreino[] = [...QUESTOES_PROVA_01, ...QUESTOES_PROVA_02, ...QUESTOES_PROVA_03, ...QUESTOES_PROVA_04, ...QUESTOES_PROVA_05];

@@ -1,4 +1,5 @@
 import type { BancoConteudo } from '../../../types';
+import { QUESTOES_PROVA } from './questoes-prova';
 import { FLASHCARDS } from './flashcards';
 import { QUESTOES_1 } from './questoes-1';
 import { QUESTOES_2 } from './questoes-2';
@@ -9,7 +10,7 @@ import { TEXTOS } from './textos';
 const banco: BancoConteudo = {
   disciplinaId: 'criminalistica',
   resumos: [...RESUMOS_1, ...RESUMOS_2],
-  questoes: [...QUESTOES_1, ...QUESTOES_2],
+  questoes: [...QUESTOES_1, ...QUESTOES_2, ...QUESTOES_PROVA],
   textos: TEXTOS,
   flashcards: FLASHCARDS,
 };
