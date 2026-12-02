@@ -1,0 +1,53 @@
+import type { Flashcard } from '../../../types';
+
+export const FLASHCARDS_MEDICINA: Flashcard[] = [
+  /* ---------- asfixias-constricao ---------- */
+  { id: 'asfixias-constricao-f01', temaId: 'asfixias-constricao', frente: 'Enforcamento: qual a força constritora?', verso: 'O peso do corpo, ou de parte dele, tracionando o laço.' },
+  { id: 'asfixias-constricao-f02', temaId: 'asfixias-constricao', frente: 'Enforcamento: como é o sulco?', verso: 'Oblíquo, ascendente, geralmente incompleto, com o ponto mais profundo na região posterior, junto ao nó.' },
+  { id: 'asfixias-constricao-f03', temaId: 'asfixias-constricao', frente: 'Estrangulamento: força e sulco?', verso: 'Força externa, aplicada com instrumento. Sulco horizontal, completo e de profundidade uniforme.' },
+  { id: 'asfixias-constricao-f04', temaId: 'asfixias-constricao', frente: 'Esganadura: o que a caracteriza?', verso: 'Força manual, com escoriações em meia-lua feitas pelas unhas e equimoses digitais.' },
+  { id: 'asfixias-constricao-f05', temaId: 'asfixias-constricao', frente: 'Fratura do hioide: em qual forma é mais comum?', verso: 'No estrangulamento e na esganadura. No enforcamento é rara e aparece sobretudo em idosos.' },
+  { id: 'asfixias-constricao-f06', temaId: 'asfixias-constricao', frente: 'Petéquias na conjuntiva e na face: o que indicam?', verso: 'Congestão venosa da cabeça (sinal de Tardieu), que apoia a asfixia por constrição.' },
+  { id: 'asfixias-constricao-f07', temaId: 'asfixias-constricao', frente: 'Mecanismos de morte na constrição do pescoço?', verso: 'Asfixia por obstrução das vias aéreas, compressão venosa e arterial, e reflexo vagal com parada cardíaca.' },
+  { id: 'asfixias-constricao-f08', temaId: 'asfixias-constricao', frente: 'Reflexo vagal na constrição: o que é?', verso: 'Estímulo do seio carotídeo, que pode levar a parada cardíaca e morte súbita.' },
+  { id: 'asfixias-constricao-f09', temaId: 'asfixias-constricao', frente: 'Por que dissecar o pescoço em planos?', verso: 'Para ver equimoses no tecido subcutâneo sob o sulco, que não aparecem na pele.' },
+  { id: 'asfixias-constricao-f10', temaId: 'asfixias-constricao', frente: 'Língua projetada é sinal constante de constrição?', verso: 'Não. Pode aparecer no enforcamento e no estrangulamento, mas não é constante.' },
+  { id: 'asfixias-constricao-f11', temaId: 'asfixias-constricao', frente: 'Sinais que favorecem homicídio na constrição?', verso: 'Sinais de luta, lesões de defesa, sulco horizontal e marcas de unhas ou digitais.' },
+  { id: 'asfixias-constricao-f12', temaId: 'asfixias-constricao', frente: 'Sinais que favorecem suicídio no enforcamento?', verso: 'Sulco oblíquo e incompleto, nó e ponto de suspensão. A conclusão vem do conjunto dos dados.' },
+  { id: 'asfixias-constricao-f13', temaId: 'asfixias-constricao', frente: 'Enforcamento pode ser homicídio?', verso: 'Sim, no homicídio simulado. Por isso o laudo considera local, circunstâncias e lesões.' },
+  { id: 'asfixias-constricao-f14', temaId: 'asfixias-constricao', frente: 'Base do diagnóstico nas asfixias por constrição?', verso: 'O conjunto: sulco, achados internos, dissecção do pescoço e circunstâncias.' },
+  { id: 'asfixias-constricao-f15', temaId: 'asfixias-constricao', frente: 'Esganadura: onde ficam as equimoses digitais?', verso: 'Nas laterais do pescoço, correspondentes aos dedos da mão que comprimiu.' },
+
+  /* ---------- afogamento ---------- */
+  { id: 'afogamento-f01', temaId: 'afogamento', frente: 'Afogamento: o que é?', verso: 'Asfixia por imersão, com aspiração de líquido ou laringoespasmo.' },
+  { id: 'afogamento-f02', temaId: 'afogamento', frente: 'Afogamento seco: o que é?', verso: 'Morte por laringoespasmo, com pouco ou nenhum líquido nos pulmões.' },
+  { id: 'afogamento-f03', temaId: 'afogamento', frente: 'Afogamento úmido: o que caracteriza?', verso: 'Aspiração de líquido, com achados nos pulmões e nas vias aéreas.' },
+  { id: 'afogamento-f04', temaId: 'afogamento', frente: 'Afogamento é diagnóstico de quê?', verso: 'De exclusão. Nenhum sinal é patognomônico, e outras causas precisam ser afastadas.' },
+  { id: 'afogamento-f05', temaId: 'afogamento', frente: 'Espuma nas vias aéreas é exclusiva do afogamento?', verso: 'Não. Sugere asfixia, mas não é exclusiva.' },
+  { id: 'afogamento-f06', temaId: 'afogamento', frente: 'Enfisema aquoso: o que é?', verso: 'Pulmões aumentados, pesados e crepitantes, com impressão das costelas. Sinal inespecífico.' },
+  { id: 'afogamento-f07', temaId: 'afogamento', frente: 'Manchas de Paltauf: onde ficam?', verso: 'Hemorragias sob a pleura pulmonar, associadas ao afogamento, mas não obrigatórias.' },
+  { id: 'afogamento-f08', temaId: 'afogamento', frente: 'Teste de Gettler: o que compara?', verso: 'Os cloretos do sangue do lado esquerdo e do lado direito do coração. Ajuda a inferir o tipo de água, com limitações.' },
+  { id: 'afogamento-f09', temaId: 'afogamento', frente: 'Em água doce, o lado esquerdo do coração tem mais ou menos cloretos?', verso: 'Menos, por hemodiluição. Em água salgada, o contrário.' },
+  { id: 'afogamento-f10', temaId: 'afogamento', frente: 'Teste das diatomáceas: o que busca?', verso: 'Algas microscópicas em órgãos internos e na medula óssea, que indicam aspiração de água. Atenção à contaminação.' },
+  { id: 'afogamento-f11', temaId: 'afogamento', frente: 'Mão de lavadeira: o que é?', verso: 'Maceração da pele das mãos e dos pés por imersão prolongada. Não é específica do afogamento.' },
+  { id: 'afogamento-f12', temaId: 'afogamento', frente: 'Antes de concluir por afogamento, o que o perito afasta?', verso: 'Traumatismo, intoxicação e morte natural.' },
+  { id: 'afogamento-f13', temaId: 'afogamento', frente: 'Fases do afogamento: quais são?', verso: 'Apneia voluntária, luta com aspiração, perda de consciência e parada cardiorrespiratória.' },
+  { id: 'afogamento-f14', temaId: 'afogamento', frente: 'Mecanismo principal de morte no afogamento?', verso: 'Asfixia e hipóxia cerebral, com possível arritmia cardíaca.' },
+  { id: 'afogamento-f15', temaId: 'afogamento', frente: 'Afogamento seco: a ausência de líquido nos pulmões afasta o diagnóstico?', verso: 'Não. A morte por laringoespasmo também é afogamento.' },
+
+  /* ---------- sufocacao ---------- */
+  { id: 'sufocacao-f01', temaId: 'sufocacao', frente: 'Sufocação direta: o que é?', verso: 'Obstrução da boca e do nariz, por mão, travesseiro ou saco plástico, ou obstrução interna por corpo estranho.' },
+  { id: 'sufocacao-f02', temaId: 'sufocacao', frente: 'Sufocação indireta: o que é?', verso: 'Compressão do tórax ou do abdômen que impede os movimentos respiratórios, sem obstrução das vias aéreas.' },
+  { id: 'sufocacao-f03', temaId: 'sufocacao', frente: 'Síndrome de Perthes: o que é?', verso: 'Asfixia traumática por compressão toracoabdominal, com congestão e petéquias acima da compressão.' },
+  { id: 'sufocacao-f04', temaId: 'sufocacao', frente: 'Máscara equimótica: o que é?', verso: 'Cianose e petéquias da face e do pescoço, sinal da congestão venosa na síndrome de Perthes.' },
+  { id: 'sufocacao-f05', temaId: 'sufocacao', frente: 'Soterramento: o que procurar na necropsia?', verso: 'Terra, areia ou poeira nas vias aéreas, o que indica que a vítima respirava.' },
+  { id: 'sufocacao-f06', temaId: 'sufocacao', frente: 'Confinamento: o que causa a morte?', verso: 'Ar escasso ou viciado, com hipóxia e acúmulo de gás carbônico (hipercapnia).' },
+  { id: 'sufocacao-f07', temaId: 'sufocacao', frente: 'Monóxido de carbono: é asfixia mecânica ou química?', verso: 'Química. Forma carboxi-hemoglobina e impede o transporte de oxigênio.' },
+  { id: 'sufocacao-f08', temaId: 'sufocacao', frente: 'Lividez vermelho-cereja: em qual morte aparece?', verso: 'Na intoxicação por monóxido de carbono.' },
+  { id: 'sufocacao-f09', temaId: 'sufocacao', frente: 'Sufocação direta deixa marca?', verso: 'Nem sempre. Pode haver escoriação ou equimose nos lábios e na mucosa, mas a ausência de marca não exclui.' },
+  { id: 'sufocacao-f10', temaId: 'sufocacao', frente: 'Asfixia mecânica × química: qual a diferença básica?', verso: 'Mecânica: obstrução ou compressão. Química: o gás impede o oxigênio de chegar ou de ser usado pelas células.' },
+  { id: 'sufocacao-f11', temaId: 'sufocacao', frente: 'Morte por confinamento tem achado específico?', verso: 'Não. A investigação depende do local e dos gases presentes.' },
+  { id: 'sufocacao-f12', temaId: 'sufocacao', frente: 'Aspiração de vômito: como se classifica?', verso: 'Sufocação direta por obstrução interna das vias aéreas, com conteúdo alimentar.' },
+  { id: 'sufocacao-f13', temaId: 'sufocacao', frente: 'Compressão torácica: o que costuma aparecer acima da área comprimida?', verso: 'Congestão, cianose e petéquias na face, no pescoço e na cabeça.' },
+  { id: 'sufocacao-f14', temaId: 'sufocacao', frente: 'Soterramento: qual o mecanismo de morte?', verso: 'Asfixia mecânica, por obstrução das vias aéreas e compressão do tórax pelo material.' },
+];
