@@ -3,6 +3,23 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'trauma-mecanica-qprova-0067',
+    temaId: 'trauma-mecanica',
+    formato: 'multipla',
+    dificuldade: 1,
+    enunciado: 'O espectro equimótico em medicina legal serve para:',
+    alternativas: [
+      'Tipo de perfuração.',
+      'Grau de profundidade da lesão.',
+      'Agente etiológico direto do óbito.',
+      'Data da lesão.',
+      'Tipo de tecido envolvido na lesão.',
+    ],
+    correta: 3,
+    comentario: 'Gabarito D. O espectro equimótico de Legrand du Salle descreve a sequência de cores que a equimose assume com o tempo, do vermelho ao roxo, verde e amarelo, o que permite estimar a data aproximada da lesão. Ele não indica o tipo de perfuração, a profundidade, o agente da morte ou o tecido atingido.',
+    origem: { banca: 'Makiyama', orgao: 'Prefeitura Municipal de Jundiaí/SP', cargo: 'Médico Legista', ano: 2011, numero: 29 },
+  },
+  {
     id: 'trauma-mecanica-qprova-0068',
     temaId: 'trauma-mecanica',
     formato: 'multipla',

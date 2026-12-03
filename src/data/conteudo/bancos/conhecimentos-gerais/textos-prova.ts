@@ -9,4 +9,11 @@ export const TEXTOS_PROVA: TextoBase[] = [
     dominioPublico: false,
     texto: 'Nenhuma outra questão da agenda global é mais suscetível à manipulação dos demagogos do que a questão dos refugiados e migrantes. “Nós” contra “eles” é um unificador irresponsável e atemporal, usado ao longo da história para obscurecer nossa humanidade comum. A diferença agora é que, mais do que nunca, as pessoas estão em movimento, em uma época em que narrativas se espalham com enorme velocidade, e vemos uma crescente xenofobia — que muitas vezes irrompe em violência.',
   },
+  {
+    id: 'tx-prova-c028-t6',
+    titulo: 'Texto da prova Cebraspe · Polícia Militar do Maranhão · 2017',
+    autoria: 'Autoria não informada no caderno de prova',
+    dominioPublico: false,
+    texto: 'A pólvora é material empregado como propulsor em armas de fogo. Basicamente, a ideia é provocar uma reação que gere uma quantidade grande de gases sob pressão e temperatura elevadas. Ao se expandirem, esses gases impulsionam um projétil. A pólvora negra, empregada em armas mais antigas, é constituída por uma mistura de salitre (KNO3), enxofre (S) e material de carbono (C). A equação não balanceada de uma das reações químicas que ocorrem durante a queima da pólvora é apresentada a seguir.\n\nKNO3 (s) + S (s) + C (s) → K2S (s) + N2 (g) + CO2 (g)',
+  },
 ];

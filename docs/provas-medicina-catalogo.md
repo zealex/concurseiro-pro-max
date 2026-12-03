@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 634/967 · descartes: desatualizada 66, anulada 166, duplicada 406, fora-do-escopo 22, imagem 88, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 803/1150 · descartes: desatualizada 66, anulada 173, duplicada 406, fora-do-escopo 22, imagem 95, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P118 | 2026 | Instituto Verbena (IV/UFG) | Prefeitura de Valparaíso de Goiás/GO | Médico Clínico Geral | 29/29 | — |  |
 | C001 | 2025 | Cebraspe | Agência Brasileira de Apoio à Gestão do SUS (AgSUS) | Médico | 19/20 | 19/20 | imagem 1, ilegivel 1 |
 | C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 49/50 | anulada 1 |
-| C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | — | imagem 1, anulada 2 |
+| C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | 49/50 | imagem 1, anulada 3 |
 | C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | — | anulada 6, imagem 1 |
 | C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | — | anulada 1, imagem 4 |
 | C051 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral) | 66/70 | — | desatualizada 1, anulada 3 |
@@ -110,7 +110,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P075 | 2022 | FUNDEP | Prefeitura Municipal de Lavras/MG | Médico Clínico Geral (código 343) | 10/10 | — |  |
 | P102 | 2022 | IMPARH | Prefeitura de Fortaleza/CE | Médico Clínico Geral | 29/30 | — | anulada 1 |
 | C006 | 2021 | Cebraspe | Departamento Penitenciário Nacional (DEPEN) | Especialista Federal em Assistência à Execução Penal – Médico Clínico | 49/50 | 67/70 | desatualizada 1, anulada 3 |
-| C026 | 2021 | Cebraspe | Polícia Civil da Paraíba | Perito Oficial Médico-Legal (Área Geral) | 26/30 | — | anulada 4 |
+| C026 | 2021 | Cebraspe | Polícia Civil da Paraíba | Perito Oficial Médico-Legal (Área Geral) | 26/30 | 47/50 | anulada 7 |
 | C032 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina (Clínico-Geral) | 14/15 | — | imagem 1 |
 | C033 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina do Trabalho | 14/15 | — | duplicada 1 |
 | C034 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Programa de Saúde da Família (PSF) | 13/15 | — | imagem 1, duplicada 1 |
@@ -131,8 +131,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C011 | 2018 | Cebraspe | EBSERH | Médico – Especialidade: Medicina do Trabalho | 39/40 | 0/60 | anulada 3, duplicada 58 |
 | C019 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Médico – Emergência | 46/50 | 30/30 | anulada 2, imagem 2 |
 | C020 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Cargo 5: Médico – Especialidade: Clínica Médica | 27/50 | 11/30 | duplicada 37, anulada 2, desatualizada 1, imagem 2 |
-| C025 | 2018 | Cebraspe | Polícia Civil do Estado do Maranhão | Médico Legista | 35/37 | — | anulada 2 |
-| C028 | 2017 | Cebraspe | Polícia Militar do Maranhão | 1º Tenente PM – Médico | 57/60 | — | anulada 1, imagem 2 |
+| C025 | 2018 | Cebraspe | Polícia Civil do Estado do Maranhão | Médico Legista | 35/37 | 23/23 | anulada 2 |
+| C028 | 2017 | Cebraspe | Polícia Militar do Maranhão | 1º Tenente PM – Médico | 57/60 | 50/60 | anulada 4, imagem 9 |
 | C049 | 2017 | Cebraspe | Tribunal Regional Eleitoral da Bahia (TRE-BA) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Geral) | 36/40 | — | imagem 1, anulada 2, desatualizada 1 |
 | C050 | 2017 | Cebraspe | Tribunal Regional Eleitoral de Pernambuco (TRE-PE) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina do Trabalho | 36/40 | — | imagem 3, fora-do-escopo 1 |
 | C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | — | imagem 2, desatualizada 1 |
