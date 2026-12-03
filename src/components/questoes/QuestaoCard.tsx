@@ -1,4 +1,5 @@
 import { useRouter } from 'expo-router';
+import type { ReactNode } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { rotaResumo } from '@/data/biblioteca';
 import { BANCAS } from '@/data/bancas';
@@ -13,6 +14,20 @@ import { Tag } from '../ui/Tag';
 
 const NOME_BANCA = new Map(BANCAS.map((b) => [b.id, b.nome]));
 const DIFICULDADE = ['', 'Fácil', 'Média', 'Difícil'];
+
+/** Trechos `**assim**` são os destaques (negrito/sublinhado) do caderno de prova: "o termo destacado…". */
+export function comDestaques(s: string): ReactNode {
+  if (!s.includes('**')) return s;
+  return s.split(/(\*\*[^*]+\*\*)/g).map((p, i) =>
+    p.length > 4 && p.startsWith('**') && p.endsWith('**') ? (
+      <Text key={i} className="font-bold underline">
+        {p.slice(2, -2)}
+      </Text>
+    ) : (
+      p
+    ),
+  );
+}
 
 /**
  * Uma questão do Treino/Simulado. `revelar` mostra gabarito e comentário (modo estudo ou correção).
@@ -61,13 +76,13 @@ export function QuestaoCard({
       {texto ? (
         <Toggle titulo={`📄 ${texto.titulo}`} subtitulo={texto.autoria} inicialAberto>
           <Text selectable className="text-[14px] leading-6 text-ink dark:text-ink-dark">
-            {texto.texto}
+            {comDestaques(texto.texto)}
           </Text>
         </Toggle>
       ) : null}
 
       <Text selectable className="mb-3 mt-1 text-[15px] leading-6 text-ink dark:text-ink-dark">
-        {questao.enunciado}
+        {comDestaques(questao.enunciado)}
       </Text>
 
       {questao.formato === 'multipla' ? (
@@ -82,7 +97,7 @@ export function QuestaoCard({
               className={`flex-row rounded-notion border px-3 py-2.5 ${estiloAlternativa(i)}`}
             >
               <Text className="mr-2 font-semibold text-ink dark:text-ink-dark">{letra(i)})</Text>
-              <Text className="flex-1 text-[15px] text-ink dark:text-ink-dark">{alt}</Text>
+              <Text className="flex-1 text-[15px] text-ink dark:text-ink-dark">{comDestaques(alt)}</Text>
             </Pressable>
           ))}
         </View>

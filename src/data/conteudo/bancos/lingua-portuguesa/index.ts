@@ -6,10 +6,12 @@ import { QUESTOES_GRAMATICA_1 } from './questoes-gramatica-1';
 import { QUESTOES_GRAMATICA_2 } from './questoes-gramatica-2';
 import { QUESTOES_LIVRO } from './questoes-livro';
 import { QUESTOES_LEITURA } from './questoes-leitura';
+import { QUESTOES_PROVA } from './questoes-prova';
 import { QUESTOES_REDACAO } from './questoes-redacao';
 import { QUESTOES_TEXTO } from './questoes-texto';
 import { RESUMOS } from './resumos';
 import { TEXTOS } from './textos';
+import { TEXTOS_PROVA } from './textos-prova';
 
 /**
  * Banco de Língua Portuguesa: 16 resumos, 8 textos-base, questões autorais (≈30% Certo/Errado no estilo Cebraspe)
@@ -18,8 +20,8 @@ import { TEXTOS } from './textos';
 const banco: BancoConteudo = {
   disciplinaId: 'lingua-portuguesa',
   resumos: RESUMOS,
-  questoes: [...QUESTOES_TEXTO, ...QUESTOES_LEITURA, ...QUESTOES_GRAMATICA_1, ...QUESTOES_GRAMATICA_2, ...QUESTOES_REDACAO, ...QUESTOES_LIVRO],
-  textos: TEXTOS,
+  questoes: [...QUESTOES_TEXTO, ...QUESTOES_LEITURA, ...QUESTOES_GRAMATICA_1, ...QUESTOES_GRAMATICA_2, ...QUESTOES_REDACAO, ...QUESTOES_LIVRO, ...QUESTOES_PROVA],
+  textos: [...TEXTOS, ...TEXTOS_PROVA],
   flashcards: [...FLASHCARDS_1, ...FLASHCARDS_2, ...FLASHCARDS_LIVRO],
 };
 export default banco;

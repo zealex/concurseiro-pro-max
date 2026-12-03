@@ -1,6 +1,6 @@
-# Provas de Medicina: da prova em PDF ao banco do app
+# Provas de concurso: da prova em PDF ao banco do app
 
-Fluxo para transformar provas reais de concurso (Clínico Geral, ESF, Plantonista, Perito, Legista, Médico do Trabalho) em questões dos bancos médicos. As regras editoriais estão em `docs/guia-de-conteudo.md`, seção 4.6.
+Fluxo para transformar provas reais de concurso (Clínico Geral, ESF, Plantonista, Perito, Legista, Médico do Trabalho) em questões dos bancos do app. As **específicas** vão para os bancos médicos; as **gerais** (Português, RLM, Matemática, Informática, legislação, conhecimentos gerais) vão para os bancos básicos. As regras editoriais estão em `docs/guia-de-conteudo.md`, seção 4.6.
 
 ## 1. Onde ficam os arquivos
 
@@ -8,7 +8,9 @@ Fluxo para transformar provas reais de concurso (Clínico Geral, ESF, Plantonist
 |---|---|---|
 | PDFs (caderno + gabarito definitivo) | `PROVAS MEDICINA/<origem>/<id>/` (origem: `_auto` ou `_manual`) | não (PDF de terceiros) |
 | Texto extraído e imagens de páginas escaneadas | `.cache/provas-medicina/<id>/` | não |
-| Transcrição revisada | `.cache/provas-medicina/<id>/questoes.json` | não |
+| Transcrição revisada (específicas) | `.cache/provas-medicina/<id>/questoes.json` | não |
+| Transcrição revisada (gerais + textos de apoio) | `.cache/provas-medicina/<id>/questoes-gerais.json` | não |
+| Prompt dos subagentes das gerais | `scripts/provas-medicina/prompt-gerais.md` | sim |
 | Ids permanentes das questões | `scripts/provas-medicina/ids.json` | **sim** |
 | Catálogo (provas, aproveitamento, descartes) | `docs/provas-medicina-catalogo.md` | sim |
 | Lista para baixar à mão | `docs/provas-medicina-pendentes.md` | sim |
@@ -28,8 +30,17 @@ Códigos de prova:
    - confere gabarito × caderno;
    - confere o gabarito contra a **diretriz vigente**;
    - confere o tema e melhora o comentário.
-5. **Emitir:** `npx tsx scripts/provas-medicina/emitir.ts`. Gera `bancos/<disciplina>/questoes-prova*.ts`, atualiza `ids.json` e o catálogo.
+5. **Emitir:** `npx tsx scripts/provas-medicina/emitir.ts`. Gera `bancos/<disciplina>/questoes-prova*.ts` e `textos-prova.ts`, atualiza `ids.json` e o catálogo. Um banco que recebe questões pela primeira vez precisa importar `QUESTOES_PROVA` e `TEXTOS_PROVA` no `index.ts`.
 6. **Validar:** `npm run conteudo:validar -- <disciplina>` e `npx vitest run`.
+
+### Seções gerais (`questoes-gerais.json`)
+
+- Transcritas por subagentes com o prompt `prompt-gerais.md`, que traz todas as regras (chave de gabarito provada pelas específicas, destaques com `**trecho**`, textos de apoio, `verificar` nas contas, temas `?novo:`).
+- Mesmo formato do `questoes.json`, mais `prova.gabaritoArquivo`, a lista `textos` (`{ id, titulo?, autoria?, fonte?, texto }`) e, por questão, `textoId` e `verificar` (expressão aritmética).
+- Os dois arquivos não podem repetir número e, juntos, cobrem do 1 ao último número da prova.
+- **Conferir antes de emitir:** `npx tsx scripts/provas-medicina/conferir-gerais.ts [ids…]`. Verifica cabeçalho, cobertura sem buracos, regras do emissor, textos, `verificar` e a fidelidade (trincas de palavras do enunciado encontradas no caderno).
+- Textos com 300 caracteres ou mais viram `TextoBase` (`tx-prova-<prova>-<t>`), deduplicados pelo conteúdo; os menores vão junto do enunciado.
+- O cartão de questão mostra `**trecho**` em negrito sublinhado: é o "termo destacado" do caderno.
 
 ## 3. Formato de `questoes.json`
 
@@ -92,7 +103,8 @@ Códigos de prova:
 Situação completa e pendências em [`docs/medicina-status.md`](../../docs/medicina-status.md). O que o emissor faz hoje:
 
 - **Entra no banco:** só prova com gabarito definitivo (pós-recursos), banca e ano confirmados no caderno ou no gabarito, questão com gabarito válido e alternativas distintas.
-- **Fica de fora (e aparece no catálogo com o motivo):** gabarito preliminar (marcar `"gabaritoPreliminar": true` no objeto `prova`); banca "Não identificada" ou ano nulo; alternativas repetidas; duplicatas, comparadas pelo texto inteiro.
+- **Fica de fora (e aparece no catálogo com o motivo):** gabarito preliminar (marcar `"gabaritoPreliminar": true` no objeto `prova`); banca "Não identificada" ou ano nulo; alternativas repetidas; duplicatas, comparadas pelo texto inteiro (com o texto de apoio). A duplicata só é registrada para questão válida: uma cópia ilegível não barra a boa.
+- **`ids.json` nunca perde entradas:** um id publicado não pode ser reaproveitado por outra questão.
 - **Não infira** banca a partir de e-mail, de domínio ou do palpite do catálogo. Se não estiver escrita no caderno ou no gabarito, é "Não identificada".
 - **Resumos e flashcards não são gerados aqui.** Eles são escritos à mão em `resumos-medicina.ts` e `flashcards-medicina.ts` de cada banco, e o `index.ts` precisa importá-los. Validar com `npm run conteudo:validar -- <disciplina>`.
 - **Transcrições e PDFs não vão para o git** (`.cache/provas-medicina/` e `PROVAS MEDICINA/`). Só o catálogo e os bancos são versionados.

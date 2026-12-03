@@ -14,7 +14,7 @@ export interface ResultadoValidacao {
 }
 
 /** Disciplinas cujas questões precisam de `fundamento` (artigo de lei/norma). */
-const DISCIPLINAS_DE_LEI = new Set([
+export const DISCIPLINAS_DE_LEI = new Set([
   'direito-constitucional',
   'direito-administrativo',
   'direito-penal',

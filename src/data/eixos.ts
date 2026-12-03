@@ -481,6 +481,7 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'srv-8112-disciplinar', nome: 'Lei 8.112: deveres, proibições, penalidades, sindicância e PAD' },
       { id: 'srv-estatutos-sul', nome: 'Estatutos dos servidores do PR, SC e RS' },
       { id: 'srv-municipal', nome: 'Estatuto municipal e Lei Orgânica: como estudar a lei do seu município' },
+      { id: 'srv-orgao', nome: 'Legislação do órgão ou entidade do edital (MP, Judiciário, estatais, agências) e estatutos de outros estados' },
       { id: 'srv-ebserh', nome: 'EBSERH: Lei 12.550/2011, estatuto social e código de ética' },
     ],
   },
@@ -543,6 +544,7 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'cg-politica', nome: 'Política e instituições' },
       { id: 'cg-tecnologia', nome: 'Tecnologia e inteligência artificial' },
       { id: 'cg-mundo', nome: 'Brasil e o mundo' },
+      { id: 'cg-etica-filosofia', nome: 'Ética, moral e filosofia (conhecimentos gerais)' },
     ],
   },
   {

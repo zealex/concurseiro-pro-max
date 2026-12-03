@@ -112,7 +112,7 @@ export default function CadernoDeErros() {
                     {e.temaId ? <Tag texto={getTema(e.temaId)?.tema.nome ?? e.temaId} /> : null}
                     {e.banca ? <Tag texto={e.banca} cor="gray" /> : null}
                   </Row>
-                  {e.enunciado ? <Txt className={e.resolvido ? 'line-through' : ''}>{e.enunciado}</Txt> : null}
+                  {e.enunciado ? <Txt className={e.resolvido ? 'line-through' : ''}>{e.enunciado.replace(/\*\*/g, '')}</Txt> : null}
                   {e.porqueErrei ? (
                     <Text className="mt-1 text-[13px] text-red-700 dark:text-red-300">❌ Por que errei: {e.porqueErrei}</Text>
                   ) : null}
