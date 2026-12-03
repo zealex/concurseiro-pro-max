@@ -39,6 +39,7 @@ Códigos de prova:
 - Mesmo formato do `questoes.json`, mais `prova.gabaritoArquivo`, a lista `textos` (`{ id, titulo?, autoria?, fonte?, texto }`) e, por questão, `textoId` e `verificar` (expressão aritmética).
 - Os dois arquivos não podem repetir número e, juntos, cobrem do 1 ao último número da prova.
 - **Conferir antes de emitir:** `npx tsx scripts/provas-medicina/conferir-gerais.ts [ids…]`. Verifica cabeçalho, cobertura sem buracos, regras do emissor, textos, `verificar` e a fidelidade (trincas de palavras do enunciado encontradas no caderno).
+- **Textos longos não são redigitados:** o JSON guarda `trechos` (arquivo, linhas e coluna do `NN-prova.txt`) e o `trechos.ts` monta o texto na leitura. É mais fiel e evita que a API bloqueie a reprodução de textos protegidos. Pré-visualização: `npx tsx scripts/provas-medicina/trechos.ts <id> <arquivo> <de> <ate> [colIni] [colFim] [--linhas]`.
 - Textos com 300 caracteres ou mais viram `TextoBase` (`tx-prova-<prova>-<t>`), deduplicados pelo conteúdo; os menores vão junto do enunciado.
 - O cartão de questão mostra `**trecho**` em negrito sublinhado: é o "termo destacado" do caderno.
 

@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 75/80 · descartes: desatualizada 66, anulada 140, duplicada 105, fora-do-escopo 22, imagem 88, ilegivel 3.
+**167 provas no banco** · específicas 5344/5763 · gerais 317/560 · descartes: desatualizada 66, anulada 153, duplicada 329, fora-do-escopo 22, imagem 88, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P091 | 2026 | Fundatec | GHC (Grupo Hospitalar Conceição/RS) | Médico (Medicina da Família e Comunidade) | 38/40 | — | anulada 1, imagem 1 |
 | P092 | 2026 | COPERVE | Universidade Federal de Santa Catarina (UFSC) | Médico-Medicina da Família e Comunidade | 24/25 | — | imagem 1 |
 | P118 | 2026 | Instituto Verbena (IV/UFG) | Prefeitura de Valparaíso de Goiás/GO | Médico Clínico Geral | 29/29 | — |  |
-| C001 | 2025 | Cebraspe | Agência Brasileira de Apoio à Gestão do SUS (AgSUS) | Médico | 19/20 | — | imagem 1 |
+| C001 | 2025 | Cebraspe | Agência Brasileira de Apoio à Gestão do SUS (AgSUS) | Médico | 19/20 | 19/20 | imagem 1, ilegivel 1 |
 | C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | — |  |
 | C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | — | imagem 1, anulada 2 |
 | C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | — | anulada 6, imagem 1 |
@@ -52,8 +52,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P108 | 2025 | Creative Group | Prefeitura de Marcos Parente/PI | Médico ESF | 10/10 | — |  |
 | P122 | 2025 | DECORP | Prefeitura de Rodrigues Alves/AC | Médico Clínico Geral | 10/10 | — |  |
 | C002 | 2024 | Cebraspe | Companhia de Água e Esgotos da Paraíba (CAGEPA) | Médico do Trabalho | 39/40 | 28/30 | imagem 1, anulada 2 |
-| C003 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Nacional Unificado – TSE) | Analista Judiciário – Medicina (Clínica Médica) | 64/70 | — | anulada 2, imagem 4 |
-| C004 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Unificado – TSE) | Analista Judiciário – Medicina do Trabalho | 67/70 | — | anulada 2, desatualizada 1 |
+| C003 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Nacional Unificado – TSE) | Analista Judiciário – Medicina (Clínica Médica) | 64/70 | 50/50 | anulada 2, imagem 4 |
+| C004 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Unificado – TSE) | Analista Judiciário – Medicina do Trabalho | 67/70 | 0/50 | anulada 2, desatualizada 1, duplicada 50 |
 | C023 | 2024 | Cebraspe | Ministério da Previdência Social | Perito Médico Federal | 56/63 | — | anulada 6, desatualizada 1 |
 | C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | — | imagem 8 |
 | C030 | 2024 | Cebraspe | Prefeitura Municipal de Cachoeiro de Itapemirim/ES | Médico – Clínico Geral | 39/40 | — | desatualizada 1 |
@@ -70,7 +70,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P045 | 2024 | FAU/Unicentro | Prefeitura Municipal de Prudentópolis/PR | Médico Clínico Geral | 20/20 | — |  |
 | P062 | 2024 | INAZ do Pará | Prefeitura de Capão Alto/SC | Médico Clínico Geral | 20/20 | — |  |
 | P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | — |  |
-| C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | — | desatualizada 1 |
+| C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | 48/50 | desatualizada 1, anulada 2 |
 | C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | — | imagem 2 |
 | C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | — |  |
 | C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | — | imagem 3 |
@@ -109,7 +109,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P070 | 2022 | IBFC | Prefeitura Municipal de Cuiabá/MT (Secretaria Municipal de Saúde) | Médico / Clínico Geral – Nível Superior | 33/35 | — | desatualizada 2 |
 | P075 | 2022 | FUNDEP | Prefeitura Municipal de Lavras/MG | Médico Clínico Geral (código 343) | 10/10 | — |  |
 | P102 | 2022 | IMPARH | Prefeitura de Fortaleza/CE | Médico Clínico Geral | 29/30 | — | anulada 1 |
-| C006 | 2021 | Cebraspe | Departamento Penitenciário Nacional (DEPEN) | Especialista Federal em Assistência à Execução Penal – Médico Clínico | 49/50 | — | desatualizada 1 |
+| C006 | 2021 | Cebraspe | Departamento Penitenciário Nacional (DEPEN) | Especialista Federal em Assistência à Execução Penal – Médico Clínico | 49/50 | 67/70 | desatualizada 1, anulada 3 |
 | C026 | 2021 | Cebraspe | Polícia Civil da Paraíba | Perito Oficial Médico-Legal (Área Geral) | 26/30 | — | anulada 4 |
 | C032 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina (Clínico-Geral) | 14/15 | — | imagem 1 |
 | C033 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina do Trabalho | 14/15 | — | duplicada 1 |
@@ -124,10 +124,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P033 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico Clínico Geral | 10/10 | — |  |
 | C016 | 2019 | Cebraspe | Hospital Universitário de Brasília (HUB/FUB) | Clínica Médica (Residência Médica) | 120/120 | — |  |
 | C046 | 2019 | Cebraspe | Tribunal de Justiça do Estado do Amazonas (TJ-AM) | Analista Judiciário – Especialidade: Médico do Trabalho | 80/80 | — |  |
-| C007 | 2018 | Cebraspe | EBSERH | Médico – Clínica Médica | 36/40 | — | anulada 1, desatualizada 3 |
-| C008 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Família e Comunidade | 38/40 | — | desatualizada 2 |
-| C009 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Emergência | 40/40 | — |  |
-| C010 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Urgência | 36/40 | — | imagem 3, desatualizada 1 |
+| C007 | 2018 | Cebraspe | EBSERH | Médico – Clínica Médica | 36/40 | 58/60 | anulada 3, desatualizada 3 |
+| C008 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Família e Comunidade | 38/40 | 0/60 | desatualizada 2, duplicada 58, anulada 2 |
+| C009 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Emergência | 40/40 | 0/60 | duplicada 58, anulada 2 |
+| C010 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Urgência | 36/40 | 0/60 | imagem 3, desatualizada 1, duplicada 58, anulada 2 |
 | C011 | 2018 | Cebraspe | EBSERH | Médico – Especialidade: Medicina do Trabalho | 39/40 | — | anulada 1 |
 | C019 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Médico – Emergência | 46/50 | — | anulada 2, imagem 2 |
 | C020 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Cargo 5: Médico – Especialidade: Clínica Médica | 27/50 | — | duplicada 18, anulada 2, desatualizada 1, imagem 2 |

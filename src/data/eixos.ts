@@ -289,6 +289,9 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'vigilancia-notificacao', nome: 'Vigilância e notificação compulsória' },
       { id: 'sus-financiamento', nome: 'Financiamento, planejamento e gestão do SUS (LC 141/2012, pactuação)' },
       { id: 'sus-politicas', nome: 'Políticas de saúde: PNH, Promoção da Saúde, Segurança do Paciente e outras' },
+      { id: 'sus-historia', nome: 'História das políticas de saúde no Brasil (sanitarismo, Reforma Sanitária, SUS)' },
+      { id: 'sus-sistemas-informacao', nome: 'Sistemas de informação em saúde (SIM, SINASC, SINAN, SIAB, CNES)' },
+      { id: 'sus-determinantes-sociais', nome: 'Determinantes sociais da saúde' },
     ],
   },
   {
@@ -433,6 +436,8 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'dc-organizacao-estado', nome: 'Organização do Estado: União, estados e municípios' },
       { id: 'dc-administracao-publica', nome: 'Administração pública na Constituição (arts. 37 a 41)' },
       { id: 'dc-poderes-controle', nome: 'Organização dos Poderes e controle de constitucionalidade (noções)' },
+      { id: 'dc-ordem-social', nome: 'Ordem social na Constituição (seguridade, educação, meio ambiente, família e idoso)' },
+      { id: 'dc-seguranca-publica', nome: 'Defesa do Estado e segurança pública (art. 144)' },
     ],
   },
   {
@@ -514,6 +519,7 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'lg-pcd', nome: 'Estatuto da Pessoa com Deficiência (Lei 13.146/2015)' },
       { id: 'lg-tortura-abuso', nome: 'Tortura (Lei 9.455/1997), abuso de autoridade (Lei 13.869/2019) e Protocolo de Istambul' },
       { id: 'lg-direitos-humanos', nome: 'Direitos humanos: DUDH e Convenção Americana (Pacto de San José)' },
+      { id: 'lg-seguranca-informacao', nome: 'Legislação de segurança da informação e crimes cibernéticos' },
     ],
   },
   {

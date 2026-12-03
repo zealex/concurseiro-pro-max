@@ -22,6 +22,7 @@ import { BANCAS } from '../../src/data/bancas';
 import { conferirCalculo, DISCIPLINAS_DE_LEI } from '../../src/data/conteudo/validar';
 import { DISCIPLINAS } from '../../src/data/eixos';
 import type { QuestaoTreino } from '../../src/data/types';
+import { montarTrechos, type OpcoesTrecho, type Trecho } from './trechos';
 
 export type MotivoDescarte = 'anulada' | 'imagem' | 'desatualizada' | 'fora-do-escopo' | 'duplicada' | 'ilegivel';
 
@@ -49,7 +50,11 @@ export interface TextoTranscrito {
   titulo?: string;
   autoria?: string;
   fonte?: string;
+  /** Texto digitado. Para textos longos, prefira `trechos` (copiados do caderno por script). */
   texto: string;
+  trechos?: Trecho[];
+  quebras?: OpcoesTrecho['quebras'];
+  substituir?: OpcoesTrecho['substituir'];
 }
 
 export interface CabecalhoProva {
@@ -115,7 +120,16 @@ export function lerProva(pasta: string): ProvaLida | null {
       }
     }
   }
-  const textos = new Map((ger?.textos ?? []).map((t) => [t.id, t]));
+  const textos = new Map(
+    (ger?.textos ?? []).map((t) => {
+      if (t.texto?.trim() || !t.trechos?.length) return [t.id, t];
+      try {
+        return [t.id, { ...t, texto: montarTrechos(pasta, t.trechos, t) }];
+      } catch (e) {
+        throw new Error(`${pasta}: texto ${t.id}: ${(e as Error).message}`);
+      }
+    }),
+  );
   const questoes: QuestaoLida[] = [];
   const numeros = new Set<number>();
   for (const [parte, t] of [['especifica', esp], ['geral', ger]] as const) {

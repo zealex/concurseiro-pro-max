@@ -66,7 +66,15 @@ geografia, inglês. Grave-as em `.cache/provas-medicina/<id>/questoes-gerais.jso
 - `textos` é **só para texto compartilhado** por duas ou mais questões. Citação, trecho ou frase que pertence a uma única questão fica no enunciado, como impressa, com a linha de autoria (P194 q21; F005 q1).
 - Texto usado por várias questões (Português, inglês, um caso compartilhado) vai **uma vez** em `textos`:
   `{ "id": "T1", "titulo"?, "autoria"?, "fonte"?, "texto" }`. As questões apontam com `"textoId": "T1"`.
-- `texto` vem completo e fiel, com parágrafos separados por `\n\n`. Glossário ou notas de rodapé do texto ficam no fim do próprio `texto`.
+- **Não redigite textos longos.** Para todo texto de apoio com mais de ~400 caracteres, use `trechos` no lugar de `texto`. O script copia o trecho direto do caderno: é mais fiel e evita bloqueio da API ao reproduzir textos protegidos.
+  1. Ache as linhas do texto no `NN-prova.txt` (números de linha da ferramenta Read). No layout em duas colunas, ache também a coluna de corte.
+  2. Pré-visualize: `npx tsx scripts/provas-medicina/trechos.ts <id> <arquivo> <de> <ate> [colIni] [colFim] [--linhas]`. Exemplo: `npx tsx scripts/provas-medicina/trechos.ts C005 03-prova.txt 25 58 0 68` monta o texto da coluna esquerda das linhas 25–58.
+  3. Grave no JSON: `"trechos": [{ "arquivo": "03-prova.txt", "de": 25, "ate": 58, "col": [0, 68] }]`. Use vários trechos para pular rodapé de página ou para seguir o texto na outra coluna ou página.
+  4. Opcionais: `"quebras": "linhas"` preserva cada linha (texto com linhas numeradas citadas nas questões). `"substituir": [["bem- estar", "bem-estar"]]` faz correções pontuais de extração.
+  - A linha de fonte ("Internet: <…> (com adaptações).") fica fora dos trechos, digitada em `fonte`.
+  - Não repita o texto no seu relatório.
+  - Página escaneada (sem texto no `.txt`): aí sim, digite o texto em `texto`.
+- O texto final tem parágrafos separados por `\n\n`. Glossário ou notas de rodapé do texto ficam no fim do próprio texto.
 - `titulo`: o título impresso, se houver. `autoria`: o autor ou veículo. `fonte`: a linha de referência ("Disponível em: … Acesso em: …", "(adaptado)"), como impressa.
 - Se as questões citam **linhas** do texto ("linha 12", "l. 5"), preserve as quebras de linha originais (`\n`) e os números de linha impressos na margem, para que a referência funcione.
 - Texto compartilhado curto (menos de 300 caracteres) também vai em `textos`: o emissor o junta ao enunciado de cada questão.
