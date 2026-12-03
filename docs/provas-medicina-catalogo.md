@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 1048/1555 · descartes: desatualizada 66, anulada 186, duplicada 535, fora-do-escopo 22, imagem 113, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 1277/1795 · descartes: desatualizada 66, anulada 194, duplicada 535, fora-do-escopo 22, imagem 116, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -25,8 +25,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C001 | 2025 | Cebraspe | Agência Brasileira de Apoio à Gestão do SUS (AgSUS) | Médico | 19/20 | 19/20 | imagem 1, ilegivel 1 |
 | C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 49/50 | anulada 1 |
 | C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | 49/50 | imagem 1, anulada 3 |
-| C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | — | anulada 6, imagem 1 |
-| C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | — | anulada 1, imagem 4 |
+| C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | 28/30 | anulada 8, imagem 1 |
+| C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | 50/50 | anulada 1, imagem 4 |
 | C051 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral) | 66/70 | — | desatualizada 1, anulada 3 |
 | C052 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Medicina do Trabalho) | 68/70 | — | anulada 2 |
 | F013 | 2025 | FGV | Assembleia Legislativa do Estado do Amazonas (ALE-AM) | Analista Legislativo – Médico Clínico Geral | 40/40 | — |  |
@@ -57,7 +57,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C023 | 2024 | Cebraspe | Ministério da Previdência Social | Perito Médico Federal | 56/63 | 55/57 | anulada 8, desatualizada 1 |
 | C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | 44/50 | imagem 8, anulada 6 |
 | C030 | 2024 | Cebraspe | Prefeitura Municipal de Cachoeiro de Itapemirim/ES | Médico – Clínico Geral | 39/40 | 60/60 | desatualizada 1 |
-| C041 | 2024 | Cebraspe | Superior Tribunal de Justiça (STJ) | Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica) | 65/70 | — | desatualizada 2, anulada 1, imagem 2 |
+| C041 | 2024 | Cebraspe | Superior Tribunal de Justiça (STJ) | Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica) | 65/70 | 46/50 | desatualizada 2, anulada 5, imagem 2 |
 | F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | — | desatualizada 1 |
 | F029 | 2024 | FGV | Assembleia Legislativa de Santa Catarina (ALESC) | Analista Legislativo III – Médico | 38/39 | — | desatualizada 1 |
 | F030 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico do Trabalho | 42/44 | — | anulada 1, desatualizada 1 |
@@ -74,7 +74,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | 28/30 | imagem 2, anulada 2 |
 | C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | 18/20 | imagem 1, anulada 1 |
 | C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | 0/20 | imagem 4, duplicada 18, anulada 1 |
-| C044 | 2023 | Cebraspe | Tribunal de Justiça do Espírito Santo (TJ-ES) | Analista Judiciário – Apoio Especializado – Medicina do Trabalho | 40/40 | — |  |
+| C044 | 2023 | Cebraspe | Tribunal de Justiça do Espírito Santo (TJ-ES) | Analista Judiciário – Apoio Especializado – Medicina do Trabalho | 40/40 | 76/80 | imagem 2, anulada 2 |
 | F032 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Clínico Geral | 38/40 | — | anulada 1, desatualizada 1 |
 | F033 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Emergencista Adulto | 30/40 | — | duplicada 9, anulada 1 |
 | F034 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Saúde da Família | 30/40 | — | duplicada 9, anulada 1 |
@@ -98,7 +98,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C014 | 2022 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 50/50 |  |
 | C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | 55/60 | anulada 6, imagem 1 |
 | C031 | 2022 | Cebraspe | Prefeitura de Maringá/PR | Médico Clínico Geral | 24/25 | 11/15 | anulada 4, imagem 1 |
-| C043 | 2022 | Cebraspe | Tribunal de Contas do Estado da Paraíba (TCE/PB) | Médico | 80/90 | — | anulada 5, imagem 5 |
+| C043 | 2022 | Cebraspe | Tribunal de Contas do Estado da Paraíba (TCE/PB) | Médico | 80/90 | 29/30 | anulada 5, imagem 6 |
 | C054 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina | 15/20 | — | imagem 4, anulada 1 |
 | C055 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina do Trabalho | 20/20 | — |  |
 | F001 | 2022 | FGV | TRT da 16ª Região | Analista Judiciário – Medicina | 36/40 | — | anulada 2, desatualizada 1, imagem 1 |

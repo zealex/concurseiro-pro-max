@@ -1,0 +1,62 @@
+import type { QuestaoTreino } from '../../../types';
+
+/** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
+export const QUESTOES_PROVA_02: QuestaoTreino[] = [
+  {
+    id: 'da-responsabilidade-qprova-0009',
+    temaId: 'da-responsabilidade',
+    formato: 'multipla',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    enunciado: 'Segundo a Lei n.º 12.846/2013, o processo administrativo para a apuração da responsabilidade de pessoa jurídica pela prática de ato de improbidade administrativa deve concluir-se, a partir do marco inicial, no prazo de',
+    alternativas: [
+      'A 3 meses, improrrogável.',
+      'B 90 dias, improrrogável.',
+      'C 90 dias, prorrogável.',
+      'D 6 meses, improrrogável.',
+      'E 180 dias, prorrogável.',
+    ],
+    correta: 4,
+    comentario: 'Correta. A Lei 12.846/2013 fixa em 180 dias o prazo para concluir o processo administrativo de responsabilização, contado do marco inicial previsto na lei, e admite prorrogação. As alternativas com 90 dias, 3 meses ou 6 meses não correspondem ao prazo legal, e as que dizem improrrogável contrariam a possibilidade de prorrogação. A questão exige conhecer o prazo exato e a regra de prorrogação.',
+    fundamento: 'Lei 12.846/2013, art. 15',
+    origem: { banca: 'Cebraspe', orgao: 'Ministério Público do Estado de Rondônia (MPE/RO)', cargo: 'Cargo 9: Médico', ano: 2023, numero: 29 },
+  },
+  {
+    id: 'da-responsabilidade-qprova-0010',
+    temaId: 'da-responsabilidade',
+    formato: 'multipla',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    enunciado: 'A responsabilidade civil do Estado impõe que',
+    alternativas: [
+      'a ilicitude do agente seja um ato antijurídico.',
+      'o ato de improbidade seja crime próprio de servidor público.',
+      'a prescrição quinquenal contra a fazenda pública restrinja-se a pessoas jurídicas de direito público da administração direta e indireta.',
+      'seja confirmado o nexo causal entre o fato administrativo e o dano provocado pela conduta, para a comprovação da responsabilidade objetiva do Estado.',
+      'a ação regressiva contra servidor que cause ilícito e aja com dolo ou culpa seja imprescritível.',
+    ],
+    correta: 3,
+    comentario: 'Na responsabilidade objetiva do Estado (CF, art. 37, §6º), a vítima precisa provar o dano e o nexo causal entre a atuação administrativa e o prejuízo, sem demonstrar culpa do agente. Por isso D é a correta. A exige ilicitude, requisito que a responsabilidade objetiva não impõe, pois se apoia no risco administrativo. B exige crime próprio, o que não é pressuposto da responsabilidade civil. E é errada porque a imprescritibilidade do ressarcimento (CF, art. 37, §5º) vale para o dano causado com dolo, e não para culpa.',
+    fundamento: 'CF/88, art. 37, §6º',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Civil da Paraíba', cargo: 'Perito Oficial Médico-Legal (Área Geral)', ano: 2021, numero: 39 },
+  },
+  {
+    id: 'da-responsabilidade-qprova-0011',
+    temaId: 'da-responsabilidade',
+    formato: 'multipla',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    enunciado: 'No que diz respeito à responsabilidade civil do Estado no direito brasileiro, assinale a opção correta.',
+    alternativas: [
+      'Não há possibilidade de responsabilidade civil do Estado por omissão.',
+      'Segundo a teoria do dano imediato, a responsabilidade civil se estabelece em relação aos efeitos diretos e imediatos causados pela conduta do agente para atribuição de responsabilidade objetiva do Estado.',
+      'No direito brasileiro, adota-se a teoria da culpa integral como fundamento para a caracterização da responsabilidade civil do Estado.',
+      'A culpa concorrente da vítima é causa excludente de responsabilidade civil do Estado.',
+      'É prescindível a análise da culpa da vítima para a demonstração da responsabilidade civil do Estado, haja vista que esta é objetiva, ou seja, independente de dolo ou culpa.',
+    ],
+    correta: 1,
+    comentario: 'A letra B está certa: a responsabilidade objetiva do Estado (CF/88, art. 37, § 6º) exige nexo entre a conduta e o dano, e a jurisprudência usa a teoria do dano direto e imediato para delimitá-lo. A alternativa A erra porque a omissão admite responsabilização, em regra subjetiva. C erra ao falar em culpa integral: a teoria brasileira é a do risco administrativo, que admite excludentes. D confunde a culpa concorrente, que reduz a indenização, com excludente. E erra porque a culpa exclusiva da vítima afasta o nexo, e por isso sua análise é necessária.',
+    fundamento: 'CF/88, art. 37, § 6º',
+    origem: { banca: 'Cebraspe', orgao: 'Tribunal de Contas do Estado de Minas Gerais (TCE/MG)', cargo: 'Médico', ano: 2025, numero: 15 },
+  },
+];
