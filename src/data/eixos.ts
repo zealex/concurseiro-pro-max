@@ -438,6 +438,8 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'dc-poderes-controle', nome: 'Organização dos Poderes e controle de constitucionalidade (noções)' },
       { id: 'dc-ordem-social', nome: 'Ordem social na Constituição (seguridade, educação, meio ambiente, família e idoso)' },
       { id: 'dc-seguranca-publica', nome: 'Defesa do Estado e segurança pública (art. 144)' },
+      { id: 'dc-poder-constituinte', nome: 'Poder constituinte e rigidez da Constituição' },
+      { id: 'dc-classificacao-constituicoes', nome: 'Classificação das constituições (rígida, flexível, escrita, dogmática)' },
     ],
   },
   {
@@ -486,6 +488,7 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'srv-8112-disciplinar', nome: 'Lei 8.112: deveres, proibições, penalidades, sindicância e PAD' },
       { id: 'srv-estatutos-sul', nome: 'Estatutos dos servidores do PR, SC e RS' },
       { id: 'srv-municipal', nome: 'Estatuto municipal e Lei Orgânica: como estudar a lei do seu município' },
+      { id: 'srv-programa-gestao', nome: 'Programa de Gestão e desempenho (IN 65/2020) e avaliação de servidores' },
       { id: 'srv-orgao', nome: 'Legislação do órgão ou entidade do edital (MP, Judiciário, estatais, agências) e estatutos de outros estados' },
       { id: 'srv-ebserh', nome: 'EBSERH: Lei 12.550/2011, estatuto social e código de ética' },
     ],

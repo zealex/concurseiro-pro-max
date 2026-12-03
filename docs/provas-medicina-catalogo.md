@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 317/560 · descartes: desatualizada 66, anulada 153, duplicada 329, fora-do-escopo 22, imagem 88, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 466/770 · descartes: desatualizada 66, anulada 156, duplicada 387, fora-do-escopo 22, imagem 88, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P092 | 2026 | COPERVE | Universidade Federal de Santa Catarina (UFSC) | Médico-Medicina da Família e Comunidade | 24/25 | — | imagem 1 |
 | P118 | 2026 | Instituto Verbena (IV/UFG) | Prefeitura de Valparaíso de Goiás/GO | Médico Clínico Geral | 29/29 | — |  |
 | C001 | 2025 | Cebraspe | Agência Brasileira de Apoio à Gestão do SUS (AgSUS) | Médico | 19/20 | 19/20 | imagem 1, ilegivel 1 |
-| C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | — |  |
+| C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 49/50 | anulada 1 |
 | C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | — | imagem 1, anulada 2 |
 | C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | — | anulada 6, imagem 1 |
 | C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | — | anulada 1, imagem 4 |
@@ -95,7 +95,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P113 | 2023 | FEPESE | Prefeitura de São Carlos/SC | Médico Clínico Geral I | 25/25 | — |  |
 | P114 | 2023 | Instituto Bahia | Prefeitura de Olho d'Água Grande/AL | Médico PSF | 15/15 | — |  |
 | P115 | 2023 | Prefeitura Municipal de Bauru | Prefeitura de Bauru/SP | Médico Clínico | 36/40 | — | imagem 1, desatualizada 2, anulada 1 |
-| C014 | 2022 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | — |  |
+| C014 | 2022 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 50/50 |  |
 | C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | — | anulada 2 |
 | C031 | 2022 | Cebraspe | Prefeitura de Maringá/PR | Médico Clínico Geral | 24/25 | — | anulada 1 |
 | C043 | 2022 | Cebraspe | Tribunal de Contas do Estado da Paraíba (TCE/PB) | Médico | 80/90 | — | anulada 5, imagem 5 |
@@ -128,7 +128,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C008 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Família e Comunidade | 38/40 | 0/60 | desatualizada 2, duplicada 58, anulada 2 |
 | C009 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Emergência | 40/40 | 0/60 | duplicada 58, anulada 2 |
 | C010 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Urgência | 36/40 | 0/60 | imagem 3, desatualizada 1, duplicada 58, anulada 2 |
-| C011 | 2018 | Cebraspe | EBSERH | Médico – Especialidade: Medicina do Trabalho | 39/40 | — | anulada 1 |
+| C011 | 2018 | Cebraspe | EBSERH | Médico – Especialidade: Medicina do Trabalho | 39/40 | 0/60 | anulada 3, duplicada 58 |
 | C019 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Médico – Emergência | 46/50 | — | anulada 2, imagem 2 |
 | C020 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Cargo 5: Médico – Especialidade: Clínica Médica | 27/50 | — | duplicada 18, anulada 2, desatualizada 1, imagem 2 |
 | C025 | 2018 | Cebraspe | Polícia Civil do Estado do Maranhão | Médico Legista | 35/37 | — | anulada 2 |
@@ -136,7 +136,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C049 | 2017 | Cebraspe | Tribunal Regional Eleitoral da Bahia (TRE-BA) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Geral) | 36/40 | — | imagem 1, anulada 2, desatualizada 1 |
 | C050 | 2017 | Cebraspe | Tribunal Regional Eleitoral de Pernambuco (TRE-PE) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina do Trabalho | 36/40 | — | imagem 3, fora-do-escopo 1 |
 | C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | — | imagem 2, desatualizada 1 |
-| C013 | 2016 | Cebraspe | Fundação Universidade de Brasília (UnB) | Médico – Área: Clínica | 68/70 | — | imagem 2 |
+| C013 | 2016 | Cebraspe | Fundação Universidade de Brasília (UnB) | Médico – Área: Clínica | 68/70 | 50/50 | imagem 2 |
 | C038 | 2016 | Cebraspe | Secretaria de Defesa Social de Pernambuco | Médico Legista | 62/70 | — | anulada 8 |
 | F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | — | anulada 1, desatualizada 3, fora-do-escopo 4 |
 | F021 | 2016 | FGV | Prefeitura de Paulínia/SP | Médico Plantonista (Clínico) | 31/38 | — | imagem 4, desatualizada 3 |
