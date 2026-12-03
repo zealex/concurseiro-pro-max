@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 803/1150 · descartes: desatualizada 66, anulada 173, duplicada 406, fora-do-escopo 22, imagem 95, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 952/1385 · descartes: desatualizada 66, anulada 180, duplicada 469, fora-do-escopo 22, imagem 111, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C004 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Unificado – TSE) | Analista Judiciário – Medicina do Trabalho | 67/70 | 0/50 | anulada 2, desatualizada 1, duplicada 50 |
 | C023 | 2024 | Cebraspe | Ministério da Previdência Social | Perito Médico Federal | 56/63 | 55/57 | anulada 8, desatualizada 1 |
 | C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | 44/50 | imagem 8, anulada 6 |
-| C030 | 2024 | Cebraspe | Prefeitura Municipal de Cachoeiro de Itapemirim/ES | Médico – Clínico Geral | 39/40 | — | desatualizada 1 |
+| C030 | 2024 | Cebraspe | Prefeitura Municipal de Cachoeiro de Itapemirim/ES | Médico – Clínico Geral | 39/40 | 60/60 | desatualizada 1 |
 | C041 | 2024 | Cebraspe | Superior Tribunal de Justiça (STJ) | Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica) | 65/70 | — | desatualizada 2, anulada 1, imagem 2 |
 | F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | — | desatualizada 1 |
 | F029 | 2024 | FGV | Assembleia Legislativa de Santa Catarina (ALESC) | Analista Legislativo III – Médico | 38/39 | — | desatualizada 1 |
@@ -96,8 +96,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P114 | 2023 | Instituto Bahia | Prefeitura de Olho d'Água Grande/AL | Médico PSF | 15/15 | — |  |
 | P115 | 2023 | Prefeitura Municipal de Bauru | Prefeitura de Bauru/SP | Médico Clínico | 36/40 | — | imagem 1, desatualizada 2, anulada 1 |
 | C014 | 2022 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 50/50 |  |
-| C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | — | anulada 2 |
-| C031 | 2022 | Cebraspe | Prefeitura de Maringá/PR | Médico Clínico Geral | 24/25 | — | anulada 1 |
+| C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | 55/60 | anulada 6, imagem 1 |
+| C031 | 2022 | Cebraspe | Prefeitura de Maringá/PR | Médico Clínico Geral | 24/25 | 11/15 | anulada 4, imagem 1 |
 | C043 | 2022 | Cebraspe | Tribunal de Contas do Estado da Paraíba (TCE/PB) | Médico | 80/90 | — | anulada 5, imagem 5 |
 | C054 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina | 15/20 | — | imagem 4, anulada 1 |
 | C055 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina do Trabalho | 20/20 | — |  |
@@ -111,10 +111,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P102 | 2022 | IMPARH | Prefeitura de Fortaleza/CE | Médico Clínico Geral | 29/30 | — | anulada 1 |
 | C006 | 2021 | Cebraspe | Departamento Penitenciário Nacional (DEPEN) | Especialista Federal em Assistência à Execução Penal – Médico Clínico | 49/50 | 67/70 | desatualizada 1, anulada 3 |
 | C026 | 2021 | Cebraspe | Polícia Civil da Paraíba | Perito Oficial Médico-Legal (Área Geral) | 26/30 | 47/50 | anulada 7 |
-| C032 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina (Clínico-Geral) | 14/15 | — | imagem 1 |
-| C033 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina do Trabalho | 14/15 | — | duplicada 1 |
-| C034 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Programa de Saúde da Família (PSF) | 13/15 | — | imagem 1, duplicada 1 |
-| C035 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Serviços de Verificação de Óbito (SVO) | 15/15 | — |  |
+| C032 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina (Clínico-Geral) | 14/15 | 22/25 | imagem 4 |
+| C033 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina do Trabalho | 14/15 | 0/25 | duplicada 23, imagem 3 |
+| C034 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Programa de Saúde da Família (PSF) | 13/15 | 1/25 | imagem 5, duplicada 21 |
+| C035 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Serviços de Verificação de Óbito (SVO) | 15/15 | 0/25 | duplicada 21, imagem 4 |
 | C039 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Clínica Médica | 68/70 | — | imagem 1, anulada 1 |
 | C040 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Medicina do Trabalho | 70/70 | — |  |
 | P103 | 2021 | OMNI | Prefeitura de São Bento do Sapucaí/SP | Médico Clínico Geral | 10/10 | — |  |

@@ -16,4 +16,11 @@ export const TEXTOS_PROVA: TextoBase[] = [
     dominioPublico: false,
     texto: 'Considere que, em sede de juízo de admissibilidade pela autoridade competente, o pedido de livramento condicional somente seja deferido caso o condenado cumpra três requisitos: não ser reincidente em crime doloso, ter bons antecedentes e ter cumprido mais de um terço da pena. Para avaliação da possibilidade de livramento condicional, um levantamento realizado entre os 300 condenados cumprindo pena em certa unidade prisional revelou que:\n\n• 220 condenados não são reincidentes em crime doloso;\n• 180 têm bons antecedentes;\n• 160 cumpriram mais de um terço da pena;\n• 170 não são reincidentes em crime doloso e têm bons antecedentes;\n• 150 não são reincidentes em crime doloso e cumpriram mais de um terço da pena;\n• 130 têm bons antecedentes e cumpriram mais de um terço da pena.',
   },
+  {
+    id: 'tx-prova-c029-t2',
+    titulo: 'Texto da prova Cebraspe · Polícia Científica de Alagoas (POLC/AL) · 2022',
+    autoria: 'Autoria não informada no caderno de prova',
+    dominioPublico: false,
+    texto: 'Uma equipe de três agentes da polícia científica (Ana, Bruna e Carla), com especialidades distintas (papiloscopia, biomedicina e engenharia de software) e tempos de experiência diferentes (16, 19 e 22 anos), foi designada para investigar uma cena de crime. Sabe-se que Carla não é a papiloscopista e tem 16 anos de experiência, a biomédica tem 22 anos de experiência e Ana não é engenheira de software e não tem 22 anos de experiência.',
+  },
 ];
