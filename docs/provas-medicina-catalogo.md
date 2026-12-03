@@ -3,18 +3,18 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 1623/2235 · descartes: desatualizada 67, anulada 213, duplicada 604, fora-do-escopo 22, imagem 120, ilegivel 5.
+**167 provas no banco** · específicas 5344/5763 · gerais 1795/2475 · descartes: desatualizada 67, anulada 215, duplicada 668, fora-do-escopo 22, imagem 122, ilegivel 5.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
 | F003 | 2026 | FGV | Prefeitura de Macaé/RJ | Médico da Estratégia Saúde da Família (ESF) | 49/50 | 30/30 | desatualizada 1 |
-| F004 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico | 37/40 | — | anulada 3 |
-| F005 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico do Trabalho | 40/40 | 20/20 |  |
-| F006 | 2026 | FGV | EBSERH | Médico – Clínica Médica | 43/45 | — | anulada 2 |
-| F007 | 2026 | FGV | EBSERH | Médico – Medicina de Emergência | 29/45 | — | duplicada 15, desatualizada 1 |
-| F008 | 2026 | FGV | EBSERH | Médico – Medicina do Trabalho | 26/45 | — | duplicada 15, fora-do-escopo 3, anulada 1 |
-| F009 | 2026 | FGV | EBSERH | Médico – Medicina Preventiva e Social | 29/45 | — | duplicada 15, desatualizada 1 |
-| F010 | 2026 | FGV | AMAZUL (Amazônia Azul Tecnologias de Defesa S.A.) | Analista em Desenvolvimento de Tecnologia Nuclear e Defesa – Médico do Trabalho | 23/30 | — | fora-do-escopo 6, desatualizada 1 |
+| F004 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico | 37/40 | 20/20 | anulada 3 |
+| F005 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico do Trabalho | 40/40 | 0/20 | duplicada 20 |
+| F006 | 2026 | FGV | EBSERH | Médico – Clínica Médica | 43/45 | 15/15 | anulada 2 |
+| F007 | 2026 | FGV | EBSERH | Médico – Medicina de Emergência | 29/45 | 0/15 | duplicada 30, desatualizada 1 |
+| F008 | 2026 | FGV | EBSERH | Médico – Medicina do Trabalho | 26/45 | 0/15 | duplicada 30, fora-do-escopo 3, anulada 1 |
+| F009 | 2026 | FGV | EBSERH | Médico – Medicina Preventiva e Social | 29/45 | 1/15 | duplicada 29, desatualizada 1 |
+| F010 | 2026 | FGV | AMAZUL (Amazônia Azul Tecnologias de Defesa S.A.) | Analista em Desenvolvimento de Tecnologia Nuclear e Defesa – Médico do Trabalho | 23/30 | 30/30 | fora-do-escopo 6, desatualizada 1 |
 | P026 | 2026 | FEPESE | Prefeitura de Caxambu do Sul/SC | Médico ESF (S09) | 10/10 | — |  |
 | P040 | 2026 | AMEOSC | Prefeitura de São João do Oeste/SC | Médico da Estratégia de Saúde da Família | 20/20 | — |  |
 | P080 | 2026 | CPCON/UEPB | Prefeitura de Cuité/PB | Médico Clínico Geral | 15/15 | — |  |
@@ -29,8 +29,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | 50/50 | anulada 1, imagem 4 |
 | C051 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral) | 66/70 | 50/50 | desatualizada 1, anulada 3 |
 | C052 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Medicina do Trabalho) | 68/70 | 0/50 | anulada 2, duplicada 50 |
-| F013 | 2025 | FGV | Assembleia Legislativa do Estado do Amazonas (ALE-AM) | Analista Legislativo – Médico Clínico Geral | 40/40 | — |  |
-| F017 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Clínica Médica | 34/40 | — | desatualizada 2, imagem 4 |
+| F013 | 2025 | FGV | Assembleia Legislativa do Estado do Amazonas (ALE-AM) | Analista Legislativo – Médico Clínico Geral | 40/40 | 38/40 | imagem 1, anulada 1 |
+| F017 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Clínica Médica | 34/40 | 39/40 | desatualizada 2, imagem 4, anulada 1 |
 | F018 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Perito em Medicina do Trabalho | 33/35 | — | anulada 1, ilegivel 1 |
 | F019 | 2025 | FGV | TRT da 24ª Região | Analista Judiciário – Área Apoio Especializado – Medicina | 29/30 | — | imagem 1 |
 | P004 | 2025 | Fundatec | Prefeitura de Agudo/RS | Médico Clínico Geral | 11/13 | — | anulada 2 |
@@ -103,8 +103,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C055 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina do Trabalho | 20/20 | 0/20 | duplicada 19, anulada 1 |
 | F001 | 2022 | FGV | TRT da 16ª Região | Analista Judiciário – Medicina | 36/40 | 36/40 | anulada 2, desatualizada 2, imagem 3, ilegivel 1 |
 | F002 | 2022 | FGV | TRT da 13ª Região | Analista Judiciário – Medicina | 39/40 | 29/30 | imagem 1, anulada 1 |
-| F011 | 2022 | FGV | TJDFT (Tribunal de Justiça do Distrito Federal e dos Territórios) | Analista Judiciário – Medicina do Trabalho | 35/40 | — | desatualizada 2, anulada 1, fora-do-escopo 2 |
-| F012 | 2022 | FGV | Polícia Militar do Amazonas | Oficial de Saúde PM – Médico Clínico Geral | 49/50 | — | anulada 1 |
+| F011 | 2022 | FGV | TJDFT (Tribunal de Justiça do Distrito Federal e dos Territórios) | Analista Judiciário – Medicina do Trabalho | 35/40 | 20/20 | desatualizada 2, anulada 1, fora-do-escopo 2 |
+| F012 | 2022 | FGV | Polícia Militar do Amazonas | Oficial de Saúde PM – Médico Clínico Geral | 49/50 | 29/30 | anulada 1, imagem 1 |
 | P052 | 2022 | UNIOESTE | Prefeitura de Ramilândia/PR | Médico Clínico Geral | 23/25 | — | anulada 2 |
 | P070 | 2022 | IBFC | Prefeitura Municipal de Cuiabá/MT (Secretaria Municipal de Saúde) | Médico / Clínico Geral – Nível Superior | 33/35 | — | desatualizada 2 |
 | P075 | 2022 | FUNDEP | Prefeitura Municipal de Lavras/MG | Médico Clínico Geral (código 343) | 10/10 | — |  |

@@ -493,6 +493,20 @@ export const TEXTOS_PROVA: TextoBase[] = [
     texto: '“A caminhada regular fortalece o músculo do coração, melhora a circulação do sangue e contribui para a redução da pressão arterial. Com o tempo, o corpo se torna mais eficiente no transporte de oxigênio e nutrientes para os tecidos, o que diminui a sobrecarga sobre todo o sistema cardiovascular. Pessoas que caminham diariamente apresentam menor risco de infarto, derrame e outras complicações relacionadas ao coração. Esse benefício aparece mesmo em caminhadas de intensidade leve a moderada, sem necessidade de correr ou fazer exercícios de alto impacto.”',
   },
   {
+    id: 'tx-prova-f010-t1',
+    titulo: 'Por não estarem distraídos',
+    autoria: 'Clarice Lispector',
+    dominioPublico: false,
+    texto: 'Havia a levíssima embriaguez de andarem juntos, a alegria como quando se sente a garganta um pouco seca e se vê que por admiração se estava de boca entreaberta: eles respiravam de antemão o ar que estava à frente, e ter esta sede era a própria água deles. Andavam por ruas e ruas falando e rindo, falavam e riam para dar matéria e peso à levíssima embriaguez que era a alegria da sede deles. Por causa de carros e pessoas, às vezes eles se tocavam, e ao toque – a sede é a graça, mas as águas são uma beleza de escuras – e ao toque brilhava o brilho da água deles, a boca ficando um pouco mais seca de admiração. Como eles admiravam estarem juntos! Até que tudo se transformou em não. Tudo se transformou em não quando eles quiseram essa mesma alegria deles. Então a grande dança dos erros. O cerimonial das palavras desacertadas. Ele procurava e não via, ela não via que ele não vira, ela que estava ali, no entanto. No entanto, ele que estava ali. Tudo errou, e havia a grande poeira das ruas, e quanto mais erravam, mais com aspereza queriam, sem um sorriso. Tudo só porque tinham prestado atenção, só porque não estavam bastante distraídos. Só porque, de súbitos, exigentes e duros, quiseram ter o que já tinham. Tudo porque quiseram dar um nome; porque quiseram ser, eles que eram. Foram então aprender que, não se estando distraído, o telefone não toca, e é preciso sair de casa para que a carta chegue, e quando o telefone finalmente toca, o deserto da espera já cortou os fios. Tudo, tudo por não estarem mais distraídos.',
+  },
+  {
+    id: 'tx-prova-f017-t1',
+    titulo: 'Texto da prova FGV · Ministério Público da União (MPU) · 2025',
+    autoria: 'Autoria não informada no caderno de prova',
+    dominioPublico: false,
+    texto: '“O problema em matéria de audição vem do fato de que o cérebro é um órgão muito rápido e que se pensa muito mais depressa do que se fala. Assim que escutamos uma pessoa, solicitamos ao cérebro que trabalhe muito mais lentamente em comparação com sua capacidade. Entretanto, não chegamos realmente a reduzir a velocidade do cérebro; enquanto registramos as palavras transmitidas pelo emissor, o cérebro continua a tratar as centenas de palavras e a fazer associações de ideias. Em outros termos, quando escutamos, nos resta algum tempo livre para pensar. É o emprego desse tempo livre que torna a escuta boa ou má”.',
+  },
+  {
     id: 'tx-prova-p194-t1',
     titulo: 'Texto da prova FURB · Prefeitura de Gaspar/SC · 2020',
     autoria: 'Prefeitura Municipal de Gaspar — Disponível em: https://www.gaspar.sc.gov.br/noticias/index/ver/codMapaItem/20033/codNoticia/597926. Acesso em: 17 jan. 2020. [modificado]',
