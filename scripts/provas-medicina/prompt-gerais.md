@@ -89,7 +89,11 @@ geografia, inglês. Grave-as em `.cache/provas-medicina/<id>/questoes-gerais.jso
   - Legislação municipal (Lei Orgânica, estatuto do município): `srv-municipal`.
   - Norma própria do órgão ou entidade do concurso (lei orgânica do MP, regimento de tribunal, estatuto de estatal, resolução de agência reguladora) e estatuto de servidor de estado fora do Sul: `srv-orgao`.
   - Constituição Estadual: o tema de Direito Constitucional do assunto cobrado (ex.: `dc-administracao-publica`), com fundamento `Constituição do Estado de <UF>, art. N`.
-  - História e geografia do município: `reg-municipio`. Estados do Sul: `reg-pr-*`, `reg-sc-*`, `reg-rs-*`.
+  - História e geografia regionais (matéria "História e Geografia regionais"), sempre com a UF ou região no nome do tema:
+    - Sul: `reg-pr-*`, `reg-sc-*`, `reg-rs-*`;
+    - Norte: `reg-to-*` (Tocantins), `cg-amazonia-geografia` e `cg-amazonia-historia` (Amazônia e Rondônia);
+    - qualquer UF: `reg-municipio` (Lei Orgânica, história e dados do município do edital).
+    - Estado não listado acima: `?novo:reg-<uf>-<assunto>|<UF> · <Região>: <assunto>`, com o nome no mesmo padrão ("Nordeste · Bahia: história"). O coordenador cria.
   - Atualidades: `cg-*`. Ética, moral e filosofia: `cg-etica-filosofia`.
   - Se nenhum tema serve, use `"?novo:<id-sugerido>|<nome do tema>"` (ex.: `"?novo:cg-historia-brasil|História do Brasil"`). O coordenador cria o tema ou reclassifica.
 - `dificuldade`: 1 = direta, 2 = aplica uma regra, 3 = combina regras ou tem pegadinha.

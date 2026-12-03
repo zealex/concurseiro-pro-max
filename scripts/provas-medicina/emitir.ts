@@ -328,6 +328,12 @@ function main(): void {
   // Arquivos por disciplina.
   const porDisc = new Map<string, QuestaoFinal[]>();
   for (const f of finais) porDisc.set(f.disciplinaId, [...(porDisc.get(f.disciplinaId) ?? []), f]);
+  // Bancos que já têm questoes-prova.ts mas ficaram sem questões nesta emissão (ex.: questão mudou de matéria):
+  // esvazia em vez de deixar as questões antigas no app. O index.ts continua válido.
+  for (const d of readdirSync(BANCOS)) {
+    if (porDisc.has(d) || !existsSync(join(BANCOS, d, 'questoes-prova.ts'))) continue;
+    porDisc.set(d, []);
+  }
   for (const [disc, lista] of porDisc) {
     const dir = join(BANCOS, disc);
     mkdirSync(dir, { recursive: true });

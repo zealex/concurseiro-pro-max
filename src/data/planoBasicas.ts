@@ -30,7 +30,7 @@ const ROTULO: Record<string, string> = {
   'servidor-publico': 'Servidor público',
   'etica-publica': 'Ética e transparência',
   'legislacao-geral': 'Legislação',
-  'regionais-sul': 'História e Geografia do Sul',
+  'regionais-sul': 'História e Geografia regionais',
   'conhecimentos-gerais': 'Atualidades',
   'redacao-discursiva': 'Discursiva',
   criminalistica: 'Criminalística',
