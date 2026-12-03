@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 952/1385 · descartes: desatualizada 66, anulada 180, duplicada 469, fora-do-escopo 22, imagem 111, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 1048/1555 · descartes: desatualizada 66, anulada 186, duplicada 535, fora-do-escopo 22, imagem 113, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -72,8 +72,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | — |  |
 | C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | 48/50 | desatualizada 1, anulada 2 |
 | C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | 28/30 | imagem 2, anulada 2 |
-| C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | — |  |
-| C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | — | imagem 3 |
+| C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | 18/20 | imagem 1, anulada 1 |
+| C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | 0/20 | imagem 4, duplicada 18, anulada 1 |
 | C044 | 2023 | Cebraspe | Tribunal de Justiça do Espírito Santo (TJ-ES) | Analista Judiciário – Apoio Especializado – Medicina do Trabalho | 40/40 | — |  |
 | F032 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Clínico Geral | 38/40 | — | anulada 1, desatualizada 1 |
 | F033 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Emergencista Adulto | 30/40 | — | duplicada 9, anulada 1 |
@@ -115,8 +115,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C033 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina do Trabalho | 14/15 | 0/25 | duplicada 23, imagem 3 |
 | C034 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Programa de Saúde da Família (PSF) | 13/15 | 1/25 | imagem 5, duplicada 21 |
 | C035 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Serviços de Verificação de Óbito (SVO) | 15/15 | 0/25 | duplicada 21, imagem 4 |
-| C039 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Clínica Médica | 68/70 | — | imagem 1, anulada 1 |
-| C040 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Medicina do Trabalho | 70/70 | — |  |
+| C039 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Clínica Médica | 68/70 | 48/50 | imagem 1, anulada 3 |
+| C040 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Medicina do Trabalho | 70/70 | 0/50 | duplicada 48, anulada 2 |
 | P103 | 2021 | OMNI | Prefeitura de São Bento do Sapucaí/SP | Médico Clínico Geral | 10/10 | — |  |
 | C017 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 97/100 | — | anulada 3 |
 | C018 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 87/100 | — | anulada 5, desatualizada 1, imagem 7 |
@@ -137,7 +137,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C050 | 2017 | Cebraspe | Tribunal Regional Eleitoral de Pernambuco (TRE-PE) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina do Trabalho | 36/40 | — | imagem 3, fora-do-escopo 1 |
 | C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | — | imagem 2, desatualizada 1 |
 | C013 | 2016 | Cebraspe | Fundação Universidade de Brasília (UnB) | Médico – Área: Clínica | 68/70 | 50/50 | imagem 2 |
-| C038 | 2016 | Cebraspe | Secretaria de Defesa Social de Pernambuco | Médico Legista | 62/70 | — | anulada 8 |
+| C038 | 2016 | Cebraspe | Secretaria de Defesa Social de Pernambuco | Médico Legista | 62/70 | 30/30 | anulada 8 |
 | F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | — | anulada 1, desatualizada 3, fora-do-escopo 4 |
 | F021 | 2016 | FGV | Prefeitura de Paulínia/SP | Médico Plantonista (Clínico) | 31/38 | — | imagem 4, desatualizada 3 |
 | C048 | 2015 | Cebraspe | Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Médica) | 55/60 | — | imagem 3, desatualizada 1, anulada 1 |

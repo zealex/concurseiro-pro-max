@@ -23,4 +23,11 @@ export const TEXTOS_PROVA: TextoBase[] = [
     dominioPublico: false,
     texto: 'Uma equipe de três agentes da polícia científica (Ana, Bruna e Carla), com especialidades distintas (papiloscopia, biomedicina e engenharia de software) e tempos de experiência diferentes (16, 19 e 22 anos), foi designada para investigar uma cena de crime. Sabe-se que Carla não é a papiloscopista e tem 16 anos de experiência, a biomédica tem 22 anos de experiência e Ana não é engenheira de software e não tem 22 anos de experiência.',
   },
+  {
+    id: 'tx-prova-c038-t5',
+    titulo: 'Texto da prova Cebraspe · Secretaria de Defesa Social de Pernambuco · 2016',
+    autoria: 'Autoria não informada no caderno de prova',
+    dominioPublico: false,
+    texto: 'Considere as seguintes proposições para responder às próximas três questões.\n\nP1: Se há investigação ou o suspeito é flagrado cometendo delito, então há punição de criminosos.\n\nP2: Se há punição de criminosos, os níveis de violência não tendem a aumentar.\n\nP3: Se os níveis de violência não tendem a aumentar, a população não faz justiça com as próprias mãos.',
+  },
 ];
