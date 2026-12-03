@@ -1,5 +1,6 @@
 import type { BancoConteudo } from '../../../types';
 import { FLASHCARDS } from './flashcards';
+import { QUESTOES_1 } from './questoes-1';
 import { QUESTOES_PROVA } from './questoes-prova';
 import { RESUMOS } from './resumos';
 import { TEXTOS_PROVA } from './textos-prova';
@@ -11,7 +12,7 @@ import { TEXTOS_PROVA } from './textos-prova';
 const banco: BancoConteudo = {
   disciplinaId: 'conhecimentos-gerais',
   resumos: RESUMOS,
-  questoes: QUESTOES_PROVA,
+  questoes: [...QUESTOES_1, ...QUESTOES_PROVA],
   textos: TEXTOS_PROVA,
   flashcards: FLASHCARDS,
 };

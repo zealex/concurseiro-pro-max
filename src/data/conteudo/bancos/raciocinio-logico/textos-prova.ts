@@ -30,4 +30,18 @@ export const TEXTOS_PROVA: TextoBase[] = [
     dominioPublico: false,
     texto: 'Considere as seguintes proposições para responder às próximas três questões.\n\nP1: Se há investigação ou o suspeito é flagrado cometendo delito, então há punição de criminosos.\n\nP2: Se há punição de criminosos, os níveis de violência não tendem a aumentar.\n\nP3: Se os níveis de violência não tendem a aumentar, a população não faz justiça com as próprias mãos.',
   },
+  {
+    id: 'tx-prova-c051-t2',
+    titulo: 'Texto da prova Cebraspe · Tribunal Regional Federal da 6ª Região (TRF-6) · 2025',
+    autoria: 'Autoria não informada no caderno de prova',
+    dominioPublico: false,
+    texto: 'Em uma reunião na qual se discutia a distribuição de recursos financeiros para diferentes setores de um tribunal, João propôs que o setor jurídico deveria receber a maior parte dos recursos, argumentando o seguinte:\n\n— O setor jurídico é o mais importante do tribunal, pois lida diretamente com as decisões judiciais. Sem recursos adequados, não poderemos garantir a eficiência e a qualidade dessas decisões. Logo, é essencial priorizar esse setor em detrimento dos demais.\n\nMaria, porém, contra-argumentou:\n\n— Mas João, priorizar o setor jurídico sem considerar as demandas operacionais dos outros setores pode prejudicar o funcionamento do tribunal como um todo. Precisamos de dados e de critérios objetivos para tomar essa decisão.',
+  },
+  {
+    id: 'tx-prova-c051-t3',
+    titulo: 'Texto da prova Cebraspe · Tribunal Regional Federal da 6ª Região (TRF-6) · 2025',
+    autoria: 'Autoria não informada no caderno de prova',
+    dominioPublico: false,
+    texto: 'Durante uma análise de desempenho, um diretor de secretaria de uma vara judiciária apresentou os seguintes dados em seu relatório de gestão:\n\nI o número de processos finalizados no último trimestre aumentou 30%.\n\nII o índice de satisfação dos servidores diminuiu 15% no mesmo período.\n\nNesse relatório, o diretor concluiu:\n\n“O aumento da produtividade demonstra que nosso planejamento foi eficiente. Não há necessidade de ajustes operacionais.”\n\nAo ler essa conclusão, o juiz responsável pela vara em questão ponderou o seguinte:\n\n“Embora a produtividade tenha aumentado, a queda na satisfação dos servidores pode indicar problemas no ambiente de trabalho. Precisamos investigar essa relação antes de considerarmos o planejamento eficiente.”',
+  },
 ];

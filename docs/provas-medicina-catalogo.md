@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 1277/1795 · descartes: desatualizada 66, anulada 194, duplicada 535, fora-do-escopo 22, imagem 116, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 1469/1995 · descartes: desatualizada 66, anulada 200, duplicada 535, fora-do-escopo 22, imagem 118, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | 49/50 | imagem 1, anulada 3 |
 | C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | 28/30 | anulada 8, imagem 1 |
 | C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | 50/50 | anulada 1, imagem 4 |
-| C051 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral) | 66/70 | — | desatualizada 1, anulada 3 |
+| C051 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral) | 66/70 | 50/50 | desatualizada 1, anulada 3 |
 | C052 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Medicina do Trabalho) | 68/70 | — | anulada 2 |
 | F013 | 2025 | FGV | Assembleia Legislativa do Estado do Amazonas (ALE-AM) | Analista Legislativo – Médico Clínico Geral | 40/40 | — |  |
 | F017 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Clínica Médica | 34/40 | — | desatualizada 2, imagem 4 |
@@ -120,10 +120,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P103 | 2021 | OMNI | Prefeitura de São Bento do Sapucaí/SP | Médico Clínico Geral | 10/10 | — |  |
 | C017 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 97/100 | — | anulada 3 |
 | C018 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 87/100 | — | anulada 5, desatualizada 1, imagem 7 |
-| C047 | 2020 | Cebraspe | Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ) | Analista Judiciário – Assistencial – Médico | 32/32 | — |  |
+| C047 | 2020 | Cebraspe | Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ) | Analista Judiciário – Assistencial – Médico | 32/32 | 18/20 | anulada 2 |
 | P033 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico Clínico Geral | 10/10 | — |  |
 | C016 | 2019 | Cebraspe | Hospital Universitário de Brasília (HUB/FUB) | Clínica Médica (Residência Médica) | 120/120 | — |  |
-| C046 | 2019 | Cebraspe | Tribunal de Justiça do Estado do Amazonas (TJ-AM) | Analista Judiciário – Especialidade: Médico do Trabalho | 80/80 | — |  |
+| C046 | 2019 | Cebraspe | Tribunal de Justiça do Estado do Amazonas (TJ-AM) | Analista Judiciário – Especialidade: Médico do Trabalho | 80/80 | 40/40 |  |
 | C007 | 2018 | Cebraspe | EBSERH | Médico – Clínica Médica | 36/40 | 58/60 | anulada 3, desatualizada 3 |
 | C008 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Família e Comunidade | 38/40 | 0/60 | desatualizada 2, duplicada 58, anulada 2 |
 | C009 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Emergência | 40/40 | 0/60 | duplicada 58, anulada 2 |
@@ -133,14 +133,14 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C020 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Cargo 5: Médico – Especialidade: Clínica Médica | 27/50 | 11/30 | duplicada 37, anulada 2, desatualizada 1, imagem 2 |
 | C025 | 2018 | Cebraspe | Polícia Civil do Estado do Maranhão | Médico Legista | 35/37 | 23/23 | anulada 2 |
 | C028 | 2017 | Cebraspe | Polícia Militar do Maranhão | 1º Tenente PM – Médico | 57/60 | 50/60 | anulada 4, imagem 9 |
-| C049 | 2017 | Cebraspe | Tribunal Regional Eleitoral da Bahia (TRE-BA) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Geral) | 36/40 | — | imagem 1, anulada 2, desatualizada 1 |
-| C050 | 2017 | Cebraspe | Tribunal Regional Eleitoral de Pernambuco (TRE-PE) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina do Trabalho | 36/40 | — | imagem 3, fora-do-escopo 1 |
+| C049 | 2017 | Cebraspe | Tribunal Regional Eleitoral da Bahia (TRE-BA) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Geral) | 36/40 | 18/20 | imagem 1, anulada 4, desatualizada 1 |
+| C050 | 2017 | Cebraspe | Tribunal Regional Eleitoral de Pernambuco (TRE-PE) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina do Trabalho | 36/40 | 18/20 | imagem 5, fora-do-escopo 1 |
 | C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | — | imagem 2, desatualizada 1 |
 | C013 | 2016 | Cebraspe | Fundação Universidade de Brasília (UnB) | Médico – Área: Clínica | 68/70 | 50/50 | imagem 2 |
 | C038 | 2016 | Cebraspe | Secretaria de Defesa Social de Pernambuco | Médico Legista | 62/70 | 30/30 | anulada 8 |
 | F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | — | anulada 1, desatualizada 3, fora-do-escopo 4 |
 | F021 | 2016 | FGV | Prefeitura de Paulínia/SP | Médico Plantonista (Clínico) | 31/38 | — | imagem 4, desatualizada 3 |
-| C048 | 2015 | Cebraspe | Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Médica) | 55/60 | — | imagem 3, desatualizada 1, anulada 1 |
+| C048 | 2015 | Cebraspe | Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Médica) | 55/60 | 48/50 | imagem 3, desatualizada 1, anulada 3 |
 | F022 | 2015 | FGV | Tribunal de Justiça do Piauí (TJPI) | Analista Judiciário – Apoio Especializado – Médico | 37/40 | — | anulada 2, desatualizada 1 |
 | F023 | 2015 | FGV | Tribunal de Contas do Estado de Sergipe (TCE-SE) | Médico | 27/30 | — | desatualizada 3 |
 | F024 | 2015 | FGV | Tribunal de Justiça de Santa Catarina (TJSC) | Médico | 36/40 | — | imagem 1, desatualizada 3 |
