@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 466/770 · descartes: desatualizada 66, anulada 156, duplicada 387, fora-do-escopo 22, imagem 88, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 634/967 · descartes: desatualizada 66, anulada 166, duplicada 406, fora-do-escopo 22, imagem 88, ilegivel 4.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -54,8 +54,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C002 | 2024 | Cebraspe | Companhia de Água e Esgotos da Paraíba (CAGEPA) | Médico do Trabalho | 39/40 | 28/30 | imagem 1, anulada 2 |
 | C003 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Nacional Unificado – TSE) | Analista Judiciário – Medicina (Clínica Médica) | 64/70 | 50/50 | anulada 2, imagem 4 |
 | C004 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Unificado – TSE) | Analista Judiciário – Medicina do Trabalho | 67/70 | 0/50 | anulada 2, desatualizada 1, duplicada 50 |
-| C023 | 2024 | Cebraspe | Ministério da Previdência Social | Perito Médico Federal | 56/63 | — | anulada 6, desatualizada 1 |
-| C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | — | imagem 8 |
+| C023 | 2024 | Cebraspe | Ministério da Previdência Social | Perito Médico Federal | 56/63 | 55/57 | anulada 8, desatualizada 1 |
+| C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | 44/50 | imagem 8, anulada 6 |
 | C030 | 2024 | Cebraspe | Prefeitura Municipal de Cachoeiro de Itapemirim/ES | Médico – Clínico Geral | 39/40 | — | desatualizada 1 |
 | C041 | 2024 | Cebraspe | Superior Tribunal de Justiça (STJ) | Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica) | 65/70 | — | desatualizada 2, anulada 1, imagem 2 |
 | F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | — | desatualizada 1 |
@@ -71,7 +71,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P062 | 2024 | INAZ do Pará | Prefeitura de Capão Alto/SC | Médico Clínico Geral | 20/20 | — |  |
 | P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | — |  |
 | C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | 48/50 | desatualizada 1, anulada 2 |
-| C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | — | imagem 2 |
+| C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | 28/30 | imagem 2, anulada 2 |
 | C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | — |  |
 | C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | — | imagem 3 |
 | C044 | 2023 | Cebraspe | Tribunal de Justiça do Espírito Santo (TJ-ES) | Analista Judiciário – Apoio Especializado – Medicina do Trabalho | 40/40 | — |  |
@@ -129,8 +129,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C009 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Emergência | 40/40 | 0/60 | duplicada 58, anulada 2 |
 | C010 | 2018 | Cebraspe | EBSERH | Médico – Medicina de Urgência | 36/40 | 0/60 | imagem 3, desatualizada 1, duplicada 58, anulada 2 |
 | C011 | 2018 | Cebraspe | EBSERH | Médico – Especialidade: Medicina do Trabalho | 39/40 | 0/60 | anulada 3, duplicada 58 |
-| C019 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Médico – Emergência | 46/50 | — | anulada 2, imagem 2 |
-| C020 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Cargo 5: Médico – Especialidade: Clínica Médica | 27/50 | — | duplicada 18, anulada 2, desatualizada 1, imagem 2 |
+| C019 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Médico – Emergência | 46/50 | 30/30 | anulada 2, imagem 2 |
+| C020 | 2018 | Cebraspe | Instituto Hospital de Base do Distrito Federal (IHBDF) | Cargo 5: Médico – Especialidade: Clínica Médica | 27/50 | 11/30 | duplicada 37, anulada 2, desatualizada 1, imagem 2 |
 | C025 | 2018 | Cebraspe | Polícia Civil do Estado do Maranhão | Médico Legista | 35/37 | — | anulada 2 |
 | C028 | 2017 | Cebraspe | Polícia Militar do Maranhão | 1º Tenente PM – Médico | 57/60 | — | anulada 1, imagem 2 |
 | C049 | 2017 | Cebraspe | Tribunal Regional Eleitoral da Bahia (TRE-BA) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Geral) | 36/40 | — | imagem 1, anulada 2, desatualizada 1 |
