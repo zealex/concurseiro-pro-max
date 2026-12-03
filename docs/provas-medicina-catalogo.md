@@ -3,11 +3,11 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 1469/1995 · descartes: desatualizada 66, anulada 200, duplicada 535, fora-do-escopo 22, imagem 118, ilegivel 4.
+**167 provas no banco** · específicas 5344/5763 · gerais 1623/2235 · descartes: desatualizada 67, anulada 213, duplicada 604, fora-do-escopo 22, imagem 120, ilegivel 5.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
-| F003 | 2026 | FGV | Prefeitura de Macaé/RJ | Médico da Estratégia Saúde da Família (ESF) | 49/50 | — | desatualizada 1 |
+| F003 | 2026 | FGV | Prefeitura de Macaé/RJ | Médico da Estratégia Saúde da Família (ESF) | 49/50 | 30/30 | desatualizada 1 |
 | F004 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico | 37/40 | — | anulada 3 |
 | F005 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico do Trabalho | 40/40 | 20/20 |  |
 | F006 | 2026 | FGV | EBSERH | Médico – Clínica Médica | 43/45 | — | anulada 2 |
@@ -28,7 +28,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | 28/30 | anulada 8, imagem 1 |
 | C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | 50/50 | anulada 1, imagem 4 |
 | C051 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral) | 66/70 | 50/50 | desatualizada 1, anulada 3 |
-| C052 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Medicina do Trabalho) | 68/70 | — | anulada 2 |
+| C052 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Medicina do Trabalho) | 68/70 | 0/50 | anulada 2, duplicada 50 |
 | F013 | 2025 | FGV | Assembleia Legislativa do Estado do Amazonas (ALE-AM) | Analista Legislativo – Médico Clínico Geral | 40/40 | — |  |
 | F017 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Clínica Médica | 34/40 | — | desatualizada 2, imagem 4 |
 | F018 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Perito em Medicina do Trabalho | 33/35 | — | anulada 1, ilegivel 1 |
@@ -99,10 +99,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | 55/60 | anulada 6, imagem 1 |
 | C031 | 2022 | Cebraspe | Prefeitura de Maringá/PR | Médico Clínico Geral | 24/25 | 11/15 | anulada 4, imagem 1 |
 | C043 | 2022 | Cebraspe | Tribunal de Contas do Estado da Paraíba (TCE/PB) | Médico | 80/90 | 29/30 | anulada 5, imagem 6 |
-| C054 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina | 15/20 | — | imagem 4, anulada 1 |
-| C055 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina do Trabalho | 20/20 | — |  |
-| F001 | 2022 | FGV | TRT da 16ª Região | Analista Judiciário – Medicina | 36/40 | — | anulada 2, desatualizada 1, imagem 1 |
-| F002 | 2022 | FGV | TRT da 13ª Região | Analista Judiciário – Medicina | 39/40 | — | imagem 1 |
+| C054 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina | 15/20 | 31/40 | imagem 4, anulada 10 |
+| C055 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina do Trabalho | 20/20 | 0/20 | duplicada 19, anulada 1 |
+| F001 | 2022 | FGV | TRT da 16ª Região | Analista Judiciário – Medicina | 36/40 | 36/40 | anulada 2, desatualizada 2, imagem 3, ilegivel 1 |
+| F002 | 2022 | FGV | TRT da 13ª Região | Analista Judiciário – Medicina | 39/40 | 29/30 | imagem 1, anulada 1 |
 | F011 | 2022 | FGV | TJDFT (Tribunal de Justiça do Distrito Federal e dos Territórios) | Analista Judiciário – Medicina do Trabalho | 35/40 | — | desatualizada 2, anulada 1, fora-do-escopo 2 |
 | F012 | 2022 | FGV | Polícia Militar do Amazonas | Oficial de Saúde PM – Médico Clínico Geral | 49/50 | — | anulada 1 |
 | P052 | 2022 | UNIOESTE | Prefeitura de Ramilândia/PR | Médico Clínico Geral | 23/25 | — | anulada 2 |
@@ -135,7 +135,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C028 | 2017 | Cebraspe | Polícia Militar do Maranhão | 1º Tenente PM – Médico | 57/60 | 50/60 | anulada 4, imagem 9 |
 | C049 | 2017 | Cebraspe | Tribunal Regional Eleitoral da Bahia (TRE-BA) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Geral) | 36/40 | 18/20 | imagem 1, anulada 4, desatualizada 1 |
 | C050 | 2017 | Cebraspe | Tribunal Regional Eleitoral de Pernambuco (TRE-PE) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina do Trabalho | 36/40 | 18/20 | imagem 5, fora-do-escopo 1 |
-| C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | — | imagem 2, desatualizada 1 |
+| C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | 28/30 | imagem 2, desatualizada 1, anulada 2 |
 | C013 | 2016 | Cebraspe | Fundação Universidade de Brasília (UnB) | Médico – Área: Clínica | 68/70 | 50/50 | imagem 2 |
 | C038 | 2016 | Cebraspe | Secretaria de Defesa Social de Pernambuco | Médico Legista | 62/70 | 30/30 | anulada 8 |
 | F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | — | anulada 1, desatualizada 3, fora-do-escopo 4 |

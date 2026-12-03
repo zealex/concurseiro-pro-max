@@ -129,4 +129,22 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     fundamento: 'Doutrina: Cadastro Nacional de Estabelecimentos de Saúde (CNES)',
     origem: { banca: 'Cebraspe', orgao: 'EBSERH', cargo: 'Médico – Clínica Médica', ano: 2018, numero: 54 },
   },
+  {
+    id: 'epi-indicadores-qprova-0048',
+    temaId: 'epi-indicadores',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'A conquista de uma maior expectativa de vida para a sociedade altera a ocorrência populacional das Doenças Crônicas Não Transmissíveis (DCNTs).\nCom relação ao tema, analise os itens a seguir.\nI. O envelhecimento aumenta a ocorrência de DCNTs na população, dado que essas doenças são as principais causas de morte e incapacidade entre os idosos.\nII. O envelhecimento populacional reduz a prevalência de DCNTs, pois os idosos tendem a adotar hábitos de vida mais saudáveis do que os adultos jovens.\nIII. O envelhecimento populacional, ao lado do sedentarismo e da obesidade, constitui um dos principais fatores para o aumento da ocorrência das DCNTs no Brasil.\nEstá correto o que se afirma em',
+    alternativas: [
+      'III, apenas.',
+      'I e II, apenas.',
+      'I e III, apenas.',
+      'II e III, apenas.',
+      'I, II e III.',
+    ],
+    correta: 2,
+    comentario: 'O envelhecimento aumenta a ocorrência das DCNTs, porque elas são as principais causas de morte e incapacidade entre os idosos (I, correto), e, junto com sedentarismo e obesidade, é um dos principais fatores de aumento dessas doenças no Brasil (III, correto). O item II é falso: hábitos mais saudáveis não reduzem a prevalência, que cresce com a idade. Por isso a alternativa C, I e III, é a correta.',
+    origem: { banca: 'FGV', orgao: 'Prefeitura de Macaé/RJ', cargo: 'Médico da Estratégia Saúde da Família (ESF)', ano: 2026, numero: 25 },
+  },
 ];

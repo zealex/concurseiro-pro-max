@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_04: QuestaoTreino[] = [
   {
+    id: 'cm-zoonoses-qprova-0017',
+    temaId: 'cm-zoonoses',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'O Centro de Vigilância Epidemiológica do Estado de São Paulo registrou, até junho/2023, 19 casos de febre maculosa, com 9 óbitos. Nenhum caso foi notificado na cidade de São José dos Campos. Em relação aos aspectos clínicos da febre maculosa brasileira (FMB), avalie as afirmativas a seguir. I. O período de incubação da FMB é em média de sete dias – podendo variar de 2 a 14 dias. II. O início costuma ser abrupto e os sintomas são inespecíficos (febre, em geral alta; cefaleia; mialgia intensa; náuseas; vômitos). III. Entre o segundo e o sexto dia da doença, surge o exantema maculo-papular, podendo acometer região palmar e plantar em 50% a 80% dos pacientes. Está correto o que se afirma em',
+    alternativas: [
+      'I, apenas.',
+      'I e II, apenas.',
+      'II e III, apenas.',
+      'I e III, apenas.',
+      'I, II e III.',
+    ],
+    correta: 4,
+    comentario: 'As três afirmativas descrevem corretamente a FMB: incubação média de sete dias, variando de 2 a 14 (I), início abrupto com sintomas inespecíficos (II), e exantema maculopapular entre o segundo e o sexto dia, com acometimento palmoplantar frequente (III). A resposta é E, pois nenhuma afirmativa está errada.',
+    origem: { banca: 'FGV', orgao: 'Prefeitura de São José dos Campos/SP', cargo: 'Médico Saúde da Família', ano: 2023, numero: 59 },
+  },
+  {
     id: 'cm-zoonoses-qprova-0018',
     temaId: 'cm-zoonoses',
     formato: 'multipla',
