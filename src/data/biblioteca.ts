@@ -44,6 +44,9 @@ export const DISCIPLINAS_BASICAS: Disciplina[] = [
   ...DISCIPLINAS.filter((d) => d.id === 'criminalistica'),
 ];
 
+/** Disciplinas médicas (clínica, SUS, perícia, medicina legal): seção "Medicina" da Biblioteca. Criminalística fica em básicas. */
+export const DISCIPLINAS_MEDICINA: Disciplina[] = DISCIPLINAS.filter((d) => d.eixo !== 'basicos' && d.id !== 'criminalistica');
+
 export const EMOJI_DISCIPLINA: Record<string, string> = {
   'lingua-portuguesa': '✍️',
   matematica: '🔢',
@@ -60,4 +63,27 @@ export const EMOJI_DISCIPLINA: Record<string, string> = {
   'conhecimentos-gerais': '📰',
   'redacao-discursiva': '📝',
   criminalistica: '🔬',
+  'clinica-medica': '🩺',
+  infectologia: '🦠',
+  urgencia: '🚑',
+  'aps-ciclos': '🏥',
+  pediatria: '🧒',
+  'ginecologia-obstetricia': '🤰',
+  'cirurgia-geral': '✂️',
+  sus: '🇧🇷',
+  epidemiologia: '📊',
+  'etica-medica': '📘',
+  'pericia-medica': '🧾',
+  previdenciaria: '💰',
+  nrs: '🦺',
+  'clinica-ocupacional': '🏭',
+  toxicologia: '☣️',
+  'ml-geral': '🧪',
+  traumatologia: '🩹',
+  asfixiologia: '🫁',
+  tanatologia: '⚰️',
+  sexologia: '🧬',
+  antropologia: '🦴',
+  psicopatologia: '🧠',
+  'direito-penal-processual': '⚖️',
 };

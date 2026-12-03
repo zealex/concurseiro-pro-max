@@ -2,12 +2,12 @@ import { useRouter } from 'expo-router';
 import { ChevronRight } from 'lucide-react-native';
 import { Pressable, Text, View } from 'react-native';
 import { Muted, PressableRow, ProgressBar, Screen, Section } from '@/components/ui';
-import { DISCIPLINAS_BASICAS, EMOJI_DISCIPLINA, rotaDisciplina } from '@/data/biblioteca';
+import { DISCIPLINAS_BASICAS, DISCIPLINAS_MEDICINA, EMOJI_DISCIPLINA, rotaDisciplina } from '@/data/biblioteca';
 import { temBanco } from '@/data/conteudo/carregar';
 import { CHEAT_SHEETS } from '@/data/cheatSheets';
 import { GUIAS_FASES, rotaGuia } from '@/data/guiasFases';
 import { CHECKLISTS, totalItens } from '@/data/checklistsLeiSeca';
-import { EIXO_LABEL } from '@/data/types';
+import { EIXO_LABEL, EIXOS } from '@/data/types';
 import { useChecklistStore } from '@/store/useChecklistStore';
 import { useCores } from '@/theme/cores';
 
@@ -49,6 +49,37 @@ export default function Biblioteca() {
             </Pressable>
           ))}
         </View>
+      </Section>
+
+      <Section titulo="Medicina">
+        {EIXOS.filter((e) => e !== 'basicos').map((e) => {
+          const ds = DISCIPLINAS_MEDICINA.filter((d) => d.eixo === e);
+          if (!ds.length) return null;
+          return (
+            <View key={e} className="mb-4">
+              <Muted className="mb-2">{EIXO_LABEL[e]}</Muted>
+              <View className="flex-row flex-wrap gap-2">
+                {ds.map((d) => (
+                  <Pressable
+                    key={d.id}
+                    onPress={() => router.push(rotaDisciplina(d.id))}
+                    className="min-w-[240px] flex-1 flex-row items-center rounded-notion border border-line p-3 hover:bg-hover dark:border-line-dark dark:hover:bg-hover-dark"
+                    accessibilityRole="link"
+                  >
+                    <Text className="mr-3 text-[22px]">{EMOJI_DISCIPLINA[d.id] ?? '📚'}</Text>
+                    <View className="flex-1">
+                      <Text className="text-[15px] font-medium text-ink dark:text-ink-dark">{d.nome}</Text>
+                      <Muted>
+                        {d.temas.length} temas · resumos, questões de prova e flashcards
+                      </Muted>
+                    </View>
+                    <ChevronRight size={16} color={cores.fraco} />
+                  </Pressable>
+                ))}
+              </View>
+            </View>
+          );
+        })}
       </Section>
 
       <View className="gap-6 lg:flex-row">
