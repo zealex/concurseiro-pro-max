@@ -86,3 +86,13 @@ Códigos de prova:
 - Tabela simples que dá para escrever em linha ("Hb 9,2 g/dL; VCM 68 fL; ferritina 8 ng/mL") pode entrar. Figura não entra (`descarte: imagem`).
 - Página escaneada: leia o PNG em `.cache/provas-medicina/<id>/` (ferramenta Read).
 - Provas com vários tipos ou gabaritos (Tipo 1, Tipo 2…): use o gabarito do **mesmo tipo** do caderno transcrito.
+
+## Estado e regras de emissão (03/12/2026)
+
+Situação completa e pendências em [`docs/medicina-status.md`](../../docs/medicina-status.md). O que o emissor faz hoje:
+
+- **Entra no banco:** só prova com gabarito definitivo (pós-recursos), banca e ano confirmados no caderno ou no gabarito, questão com gabarito válido e alternativas distintas.
+- **Fica de fora (e aparece no catálogo com o motivo):** gabarito preliminar (marcar `"gabaritoPreliminar": true` no objeto `prova`); banca "Não identificada" ou ano nulo; alternativas repetidas; duplicatas, comparadas pelo texto inteiro.
+- **Não infira** banca a partir de e-mail, de domínio ou do palpite do catálogo. Se não estiver escrita no caderno ou no gabarito, é "Não identificada".
+- **Resumos e flashcards não são gerados aqui.** Eles são escritos à mão em `resumos-medicina.ts` e `flashcards-medicina.ts` de cada banco, e o `index.ts` precisa importá-los. Validar com `npm run conteudo:validar -- <disciplina>`.
+- **Transcrições e PDFs não vão para o git** (`.cache/provas-medicina/` e `PROVAS MEDICINA/`). Só o catálogo e os bancos são versionados.

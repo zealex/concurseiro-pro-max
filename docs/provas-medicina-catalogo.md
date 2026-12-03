@@ -2,7 +2,7 @@
 
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 
-**168 provas** · 5806 questões específicas transcritas · **5386 aproveitadas** · descartes: desatualizada 66, anulada 139, duplicada 105, fora-do-escopo 22, imagem 85, ilegivel 3.
+**167 provas** · 5763 questões específicas transcritas · **5344 aproveitadas** · descartes: desatualizada 66, anulada 138, duplicada 105, fora-do-escopo 22, imagem 85, ilegivel 3.
 
 | Código | Ano | Banca | Órgão | Cargo | Questões | Aproveitadas | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -156,7 +156,6 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P136 | 2018 | NUCEPE (Uespi) | Polícia Civil do Piauí | Perito Médico Legista de 3ª Classe (Médico Legista) | 30 | 24 | anulada 6 |
 | P148 | 2017 | Fundatec | Instituto-Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 25 | 23 | anulada 2 |
 | P157 | 2017 | IBEG | Instituto de Previdência dos Servidores Públicos de Viana/ES (IPREVI) | Médico Perito Previdenciário | 14 | 12 | imagem 2 |
-| P128 | 2015 | Universa | Polícia Técnico-Científica do Estado de Goiás (SEGPLAN) | Médico Legista de 3.ª Classe | 43 | 42 | anulada 1 |
 | P147 | 2014 | FUNCAB | Secretaria de Estado da Segurança Pública de Sergipe (SSP/SE) | Perito Médico-Legal (3ª classe) | 16 | 15 | desatualizada 1 |
 | P158 | 2014 | FUNCAB | Instituto de Previdência dos Servidores do Estado do Espírito Santo (IPAJM/ES) | Médico Perito | 25 | 24 | anulada 1 |
 | P129 | 2013 | MAKIYAMA | Prefeitura de Jundiaí/SP | Médico Legista | 18 | 18 |  |

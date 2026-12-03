@@ -185,6 +185,39 @@ Todo banco passou por um autor e por um revisor independente, que resolveu os ga
 
 O validador também exige uma cobertura mínima **por tema**: resumo, mais pelo menos 4 questões e 4 flashcards. A exceção são Atualidades (só flashcards) e Redação (só resumo).
 
+### 7.1 Matérias médicas (publicado em 03/12/2026)
+
+Bancos das 23 disciplinas médicas, mais Criminalística (que já existia). Questões de prova são as aproveitadas dos PDFs (ver [`medicina-status.md`](medicina-status.md)); autorais só em Criminalística. Os números vêm da validação dos bancos.
+
+| Disciplina | Eixo | Resumos | Questões de prova | Questões autorais | Flashcards |
+|---|---|---:|---:|---:|---:|
+| APS, Saúde Mental e Ciclos de Vida | Clínica e urgência | 6 | 295 | 0 | 75 |
+| Cirurgia Geral | Clínica e urgência | 3 | 31 | 0 | 48 |
+| Clínica Médica por sistemas | Clínica e urgência | 14 | 2005 | 0 | 246 |
+| Ginecologia e Obstetrícia | Clínica e urgência | 5 | 64 | 0 | 76 |
+| Infectologia e Doenças de Notificação | Clínica e urgência | 4 | 385 | 0 | 70 |
+| Pediatria | Clínica e urgência | 4 | 36 | 0 | 53 |
+| Urgência e Emergência (plantão) | Clínica e urgência | 4 | 362 | 0 | 61 |
+| Epidemiologia | SUS, epidemiologia e ética | 2 | 125 | 0 | 36 |
+| Ética Médica e Documentos | SUS, epidemiologia e ética | 3 | 106 | 0 | 45 |
+| Legislação do SUS e Políticas de Saúde | SUS, epidemiologia e ética | 10 | 489 | 0 | 137 |
+| Doenças Relacionadas ao Trabalho | Perícia, previdência e trabalho | 6 | 339 | 0 | 94 |
+| Legislação Previdenciária, Assistencial e Trabalhista | Perícia, previdência e trabalho | 6 | 111 | 0 | 90 |
+| Normas Regulamentadoras essenciais | Perícia, previdência e trabalho | 10 | 277 | 0 | 125 |
+| Perícia Médica (INSS, RPPS e servidor) | Perícia, previdência e trabalho | 8 | 138 | 0 | 109 |
+| Toxicologia Ocupacional | Perícia, previdência e trabalho | 5 | 152 | 0 | 71 |
+| Antropologia Forense | Medicina legal | 1 | 27 | 0 | 16 |
+| Asfixiologia Forense | Medicina legal | 3 | 24 | 0 | 44 |
+| Direito Penal e Processual Penal aplicados | Medicina legal | 4 | 34 | 0 | 65 |
+| Medicina Legal — Fundamentos | Medicina legal | 3 | 36 | 0 | 39 |
+| Noções de Criminalística | Medicina legal | 5 | 19 | 40 | 46 |
+| Psicopatologia e Toxicologia Forense | Medicina legal | 3 | 37 | 0 | 44 |
+| Sexologia Forense | Medicina legal | 4 | 50 | 0 | 52 |
+| Tanatologia Forense | Medicina legal | 3 | 79 | 0 | 39 |
+| Traumatologia Forense | Medicina legal | 4 | 123 | 0 | 60 |
+| **Total (24 bancos)** | | **120** | **5344** | **40** | **1741** |
+
+
 ## 8. Fontes aceitas
 
 | Assunto | Fontes |

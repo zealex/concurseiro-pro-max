@@ -1,5 +1,7 @@
 # Provas de Medicina para baixar à mão
 
+> **Status (03/12/2026): lista processada.** Os downloads foram feitos e as provas transcritas. A situação de cada uma (entrou no banco, ficou de fora e por quê, ou falta gabarito) está em [`provas-medicina-catalogo.md`](provas-medicina-catalogo.md). Esta lista fica como registro dos links de origem.
+
 Estes sites não deixam o robô baixar: o PCI Concursos pede captcha, e Fundatec, Objetiva, FEPESE, FURB, AOCP, IBFC e Vunesp bloqueiam o acesso automático. Cada link abaixo abre uma página do PCI com **o caderno da prova e o gabarito**.
 
 ## Como baixar
