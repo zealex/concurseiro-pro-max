@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 1962/2702 · descartes: desatualizada 67, anulada 221, duplicada 706, fora-do-escopo 22, imagem 138, ilegivel 5.
+**167 provas no banco** · específicas 5344/5763 · gerais 2170/2917 · descartes: desatualizada 67, anulada 222, duplicada 706, fora-do-escopo 22, imagem 144, ilegivel 5.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -58,8 +58,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | 44/50 | imagem 8, anulada 6 |
 | C030 | 2024 | Cebraspe | Prefeitura Municipal de Cachoeiro de Itapemirim/ES | Médico – Clínico Geral | 39/40 | 60/60 | desatualizada 1 |
 | C041 | 2024 | Cebraspe | Superior Tribunal de Justiça (STJ) | Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica) | 65/70 | 46/50 | desatualizada 2, anulada 5, imagem 2 |
-| F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | — | desatualizada 1 |
-| F029 | 2024 | FGV | Assembleia Legislativa de Santa Catarina (ALESC) | Analista Legislativo III – Médico | 38/39 | — | desatualizada 1 |
+| F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | 39/40 | desatualizada 1, anulada 1 |
+| F029 | 2024 | FGV | Assembleia Legislativa de Santa Catarina (ALESC) | Analista Legislativo III – Médico | 38/39 | 39/40 | desatualizada 1, imagem 1 |
 | F030 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico do Trabalho | 42/44 | — | anulada 1, desatualizada 1 |
 | F031 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico | 28/34 | — | anulada 5, desatualizada 1 |
 | P010 | 2024 | Fundatec | Prefeitura de Monte Castelo/SC | Médico (Clínico Geral) | 30/30 | — |  |
@@ -143,10 +143,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C048 | 2015 | Cebraspe | Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Médica) | 55/60 | 48/50 | imagem 3, desatualizada 1, anulada 3 |
 | F022 | 2015 | FGV | Tribunal de Justiça do Piauí (TJPI) | Analista Judiciário – Apoio Especializado – Médico | 37/40 | 53/60 | anulada 2, desatualizada 1, imagem 7 |
 | F023 | 2015 | FGV | Tribunal de Contas do Estado de Sergipe (TCE-SE) | Médico | 27/30 | 35/40 | desatualizada 3, imagem 5 |
-| F024 | 2015 | FGV | Tribunal de Justiça de Santa Catarina (TJSC) | Médico | 36/40 | — | imagem 1, desatualizada 3 |
-| F025 | 2015 | FGV | Tribunal de Justiça do Estado da Bahia (TJBA) | Analista Judiciário – Área de Apoio Especializado – Medicina | 27/30 | — | anulada 1, desatualizada 2 |
-| F026 | 2014 | FGV | Tribunal de Justiça do Estado de Goiás (TJGO) | Analista Judiciário – Área Especializada – Médico Clínico | 22/25 | — | anulada 2, desatualizada 1 |
-| F027 | 2014 | FGV | Câmara Municipal do Recife/PE | Médico | 28/30 | — | anulada 2 |
+| F024 | 2015 | FGV | Tribunal de Justiça de Santa Catarina (TJSC) | Médico | 36/40 | 26/30 | imagem 5, desatualizada 3 |
+| F025 | 2015 | FGV | Tribunal de Justiça do Estado da Bahia (TJBA) | Analista Judiciário – Área de Apoio Especializado – Medicina | 27/30 | 40/40 | anulada 1, desatualizada 2 |
+| F026 | 2014 | FGV | Tribunal de Justiça do Estado de Goiás (TJGO) | Analista Judiciário – Área Especializada – Médico Clínico | 22/25 | 25/25 | anulada 2, desatualizada 1 |
+| F027 | 2014 | FGV | Câmara Municipal do Recife/PE | Médico | 28/30 | 39/40 | anulada 2, imagem 1 |
 | P117 | 2022 | METROCAPITAL Soluções | Prefeitura Municipal de Nova Odessa/SP | Médico Clínico Geral Mensalista | 19/20 | — | desatualizada 1 |
 | P153 | 2026 | FUNDATEC | IPE Prev/RS | Perito e Auditor Médico | 19/20 | — | ilegivel 1 |
 | P124 | 2025 | Instituto Ágata | Prefeitura de Terra Santa/PA | Médico Clínico Geral | 10/10 | — |  |
