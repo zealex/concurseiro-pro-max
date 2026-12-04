@@ -3,6 +3,17 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_16: QuestaoTreino[] = [
   {
+    id: 'cm-respiratoria-qprova-0172',
+    temaId: 'cm-respiratoria',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    enunciado: 'No que se refere a doenças respiratórias, julgue os itens seguintes.\n\nEstá indicada a internação dos pacientes com exacerbação de doença pulmonar obstrutiva crônica que apresentem insuficiência respiratória aguda grave, hipoxemia refratária, acidose respiratória com hipercapnia, falta de condições socioeconômicas para a realização de tratamento em domicílio e doença pulmonar obstrutiva crônica em estágios avançados.',
+    gabaritoCE: true,
+    comentario: 'Certo. Pelo GOLD e pela SBPT, a internação na exacerbação da DPOC é indicada em caso de sintomas graves ou insuficiência respiratória aguda, hipoxemia que não melhora, acidose respiratória hipercápnica, DPOC grave de base, comorbidades importantes, falha do tratamento inicial e falta de suporte domiciliar ou social para tratar em casa.',
+    origem: { banca: 'Cebraspe', orgao: 'EBSERH', cargo: 'Médico – Medicina de Urgência', ano: 2018, numero: 97 },
+  },
+  {
     id: 'cm-respiratoria-qprova-0173',
     temaId: 'cm-respiratoria',
     formato: 'certo-errado',
@@ -1791,16 +1802,5 @@ export const QUESTOES_PROVA_16: QuestaoTreino[] = [
     gabaritoCE: false,
     comentario: 'Está errado. Na artrite aguda monoarticular, como a gota, o tratamento usa anti-inflamatório, colchicina ou glicocorticoide sistêmico ou intra-articular, conforme as contraindicações. O glicocorticoide intra-articular é uma opção eficaz, mas não é o tratamento mais eficaz de forma exclusiva, e o item desconsidera a causa e a necessidade de artrocentese.',
     origem: { banca: 'Cebraspe', orgao: 'Tribunal de Contas do Estado da Paraíba (TCE/PB)', cargo: 'Médico', ano: 2022, numero: 78 },
-  },
-  {
-    id: 'cm-reumato-qprova-0086',
-    temaId: 'cm-reumato',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 1,
-    enunciado: 'Um paciente com 40 anos de idade procurou um serviço de pronto-socorro e informou que apresentava, havia um dia, quadro clínico constituído por artrite em tornozelo esquerdo com intensa dor local. Ele negou histórico de traumatismo no local, febre, sudorese e calafrios, e afirmou que tal sintomatologia havia se apresentado um dia após sua participação em um churrasco de confraternização da firma onde trabalha. Com relação ao caso clínico hipotético apresentado, julgue os próximos itens. A presença de forte dor ao toque e de incapacidade funcional da articulação afetada é um significativo sinal de gota.',
-    gabaritoCE: true,
-    comentario: 'Está certo. Na gota, a dor intensa ao toque e a incapacidade funcional da articulação afetada, com início súbito, são características marcantes do quadro, com articulação inflamada e quente. Esses achados, junto com a hiperuricemia, orientam o diagnóstico, que é confirmado pela identificação de cristais no líquido sinovial.',
-    origem: { banca: 'Cebraspe', orgao: 'Tribunal de Contas do Estado da Paraíba (TCE/PB)', cargo: 'Médico', ano: 2022, numero: 79 },
   },
 ];

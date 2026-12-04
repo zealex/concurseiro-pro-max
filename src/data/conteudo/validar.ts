@@ -50,7 +50,8 @@ const IDS_BANCAS = new Set(BANCAS.map((b) => b.id));
 
 /** Primeiro número de um texto em formato brasileiro ("R$ 1.234,56" → 1234.56; "12,5%" → 12.5). */
 export function numeroDoTexto(texto: string): { valor: number; casas: number } | null {
-  const m = texto.replace(/−/g, '-').match(/-?\d{1,3}(?:\.\d{3})+(?:,\d+)?|-?\d+(?:,\d+)?/);
+  // Travessão (–) e sinal de menos (−) valem como negativo: o caderno usa qualquer um dos dois.
+  const m = texto.replace(/[−–]/g, '-').match(/-?\d{1,3}(?:\.\d{3})+(?:,\d+)?|-?\d+(?:,\d+)?/);
   if (!m) return null;
   const bruto = m[0];
   const casas = bruto.includes(',') ? bruto.split(',')[1]!.length : 0;

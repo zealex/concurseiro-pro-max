@@ -3,6 +3,17 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_12: QuestaoTreino[] = [
   {
+    id: 'cm-pneumonia-tb-qprova-0020',
+    temaId: 'cm-pneumonia-tb',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    enunciado: 'Um paciente com 45 anos de idade, natural do Rio de Janeiro, comparece ao atendimento com queixa principal de tosse. Apresenta um quadro de tosse há mais de 1 mês, que ocorre inicialmente somente pela manhã e atualmente com maior frequência, com expectoração amarelo-esverdeada. Associado a esse sintoma apresenta febre, que ocorre geralmente no período vespertino e que já dura duas semanas, além de uma fadiga fora do habitual. Na semana anterior foi ao pronto-socorro, tendo-lhe sido receitados amoxicilina e clavulanato por 7 dias. Contudo, não apresentou melhora significativa. Paciente relata estar sedentário e não estar tratando de modo adequado a diabetes, o que resultou em aumento recente da medicação. O paciente nega sintomas de vias aéreas superiores e dispneia e sibilos. Possui antecedentes pessoais como diabetes tipo 2 e é ex-tabagista 20 maços/ano. Informa fazer uso de metformina e glicazida. O exame físico evidencia paciente acianótico, anictérico, corado, hidratado, orientado em tempo e espaço. Outros dados relevantes: IMC 38; ritmo cardíaco regular em 2 tempos, sem sopros, FC 95 bpm, PA 130 mmHg × 80 mmHg; sons respiratórios presentes bilaterais, crepitação pulmonar em região infraclavicular direita. Apresenta expansibilidade ligeiramente reduzida em hemitórax direito, percussão submaciça em região infraclavicular direita, frêmito tóraco-vocal aumentado em região infraclavicular direita, ausência de esforço respiratório, FR 20 irpm, SpO2 94% a.a. Considerando o caso clínico apresentado, julgue os itens que se seguem. O diagnóstico principal para o caso é tuberculose, uma vez que o paciente é natural de um estado endêmico para doença e apresenta diabetes como um fator de risco para tuberculose pós-primária, além de os sintomas serem compatíveis e não ter havido melhora com amoxicilina/clavulanato.',
+    gabaritoCE: true,
+    comentario: 'Tosse prolongada, febre vespertina, fadiga, falha ao antibiótico e diabetes, em paciente de área endêmica, colocam a tuberculose pós-primária como hipótese principal. O diabetes aumenta o risco de tuberculose, e a ausência de resposta a amoxicilina-clavulanato reforça a suspeita. O item é correto e a conduta é investigar com baciloscopia, cultura e radiografia, sem depender da confirmação para iniciar a avaliação.',
+    origem: { banca: 'Cebraspe', orgao: 'Tribunal Regional Federal da 6ª Região (TRF-6)', cargo: 'Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral)', ano: 2025, numero: 104 },
+  },
+  {
     id: 'cm-pneumonia-tb-qprova-0021',
     temaId: 'cm-pneumonia-tb',
     formato: 'certo-errado',
@@ -1841,21 +1852,5 @@ export const QUESTOES_PROVA_12: QuestaoTreino[] = [
     comentario: 'A alternativa A é a correta: a hipomagnesemia e a hipomagnesúria favorecem cálculos de oxalato e fosfato de cálcio, pois o magnésio inibe a cristalização. A litíase afeta homens com maior frequência, o sódio aumenta a calciúria, e os cálculos de estruvita são ligados a bactérias produtoras de urease, como o Proteus, e não à E. coli. Para cálculos acima de 2 cm, a litotripsia perde eficácia e a ureteroscopia ou a nefrolitotripsia são preferíveis.',
     fundamento: 'Diretrizes de litíase urinária (AUA)',
     origem: { banca: 'Fundatec', orgao: 'GHC (Grupo Hospitalar Conceição/RS)', cargo: 'Médico (Medicina da Família e Comunidade)', ano: 2026, numero: 18 },
-  },
-  {
-    id: 'cm-renal-gastro-qprova-0015',
-    temaId: 'cm-renal-gastro',
-    formato: 'multipla',
-    dificuldade: 1,
-    enunciado: 'Leia o caso a seguir. Homem idoso, 69 anos, com doença renal crônica (TFG: 47 mL/min/1,73 m²), apresenta anemia normocrômica e normocítica (Hb 10,2 g/dL, VCM 90 fL, HCM 30 pg, CHCM 33 g/dL), assintomático, com taxas de reticulócitos, vitamina B12, ácido fólico, ferritina e índice de saturação de transferrina normais. O tratamento indicado, nesse caso, é',
-    alternativas: [
-      'suplementação com ferro via oral.',
-      'suplementação com ferro intravenoso.',
-      'transfusão sanguínea.',
-      'monitorização com exames apenas.',
-    ],
-    correta: 3,
-    comentario: 'A anemia assintomática da doença renal crônica, com hemoglobina de 10,2 g/dL e marcadores de deficiência normais, não tem indicação de transfusão nem de ferro, e costuma ser apenas monitorada. A eritropoetina é considerada em níveis mais baixos de hemoglobina. Por isso a alternativa D é a correta, já que não há deficiência de ferro, B12 ou folato a corrigir.',
-    origem: { banca: 'Instituto Verbena (IV/UFG)', orgao: 'Prefeitura de Valparaíso de Goiás/GO', cargo: 'Médico Clínico Geral', ano: 2026, numero: 44 },
   },
 ];

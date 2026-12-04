@@ -3,6 +3,17 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_14: QuestaoTreino[] = [
   {
+    id: 'cm-renal-gastro-qprova-0135',
+    temaId: 'cm-renal-gastro',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    enunciado: 'Acerca das doenças glomerulares, julgue os próximos itens.\nA doença antimembrana basal glomerular é uma nefrite iniciada por um autoanticorpo circulante dirigido contra um antígeno localizado no domínio NCℓ da cadeia alfa 3 do colágeno tipo IV, o que geralmente resulta em depósitos lineares de IgG na membrana basal no exame de imunofluorescência.',
+    gabaritoCE: true,
+    comentario: 'Certo. A doença antimembrana basal glomerular é causada por autoanticorpos contra o domínio NC1 da cadeia alfa 3 do colágeno tipo IV. A imunofluorescência mostra depósitos lineares de IgG ao longo da membrana basal glomerular, padrão que a diferencia de outras glomerulonefrites. O item descreve corretamente a doença.',
+    origem: { banca: 'Cebraspe', orgao: 'Hospital Universitário de Brasília (HUB/UnB)', cargo: 'Residência médica (pré-requisito em Clínica Médica)', ano: 2020, numero: 89 },
+  },
+  {
     id: 'cm-renal-gastro-qprova-0136',
     temaId: 'cm-renal-gastro',
     formato: 'certo-errado',
@@ -1693,21 +1704,5 @@ export const QUESTOES_PROVA_14: QuestaoTreino[] = [
     correta: 2,
     comentario: 'A relação VEF1/CVF abaixo de 0,70 após broncodilatador confirma obstrução ao fluxo aéreo, e o estadiamento de gravidade se faz pelo VEF1 pós-broncodilatador. Com 47% do previsto, o paciente está na faixa de 30% a 49%, que é GOLD 3. A GOLD 2 exige VEF1 entre 50% e 79%, a GOLD 4 exige VEF1 abaixo de 30%, e a GOLD 1 começa em 80% do previsto. Os sintomas e as exacerbações entram na classificação de grupos (ABE), não no grau de gravidade funcional.',
     origem: { banca: 'Creative Group', orgao: 'Prefeitura de Marcos Parente/PI', cargo: 'Médico ESF', ano: 2025, numero: 34 },
-  },
-  {
-    id: 'cm-respiratoria-qprova-0051',
-    temaId: 'cm-respiratoria',
-    formato: 'multipla',
-    dificuldade: 2,
-    enunciado: 'Relativamente ao manejo ambulatorial da DPOC estável, analise: I. vacina pneumocócica conjugada reduz exacerbações. II. broncodilatador de longa ação com corticoide inalatório é primeira escolha em GOLD A 2023. III. reabilitação pulmonar melhora tolerância ao exercício. IV. parar de fumar é a intervenção com maior impacto em sobrevida. Estão CORRETAS as afirmativas:',
-    alternativas: [
-      'I e II, apenas.',
-      'III e IV, apenas.',
-      'I, II e IV, apenas.',
-      'I, II, III e IV, apenas.',
-    ],
-    correta: 1,
-    comentario: 'Na DPOC estável, a reabilitação pulmonar melhora a tolerância ao exercício e a cessação do tabagismo é a intervenção de maior impacto na sobrevida, por isso III e IV estão corretas. A vacina pneumocócica não tem efeito bem estabelecido sobre exacerbações, e em GOLD A o tratamento inicial é broncodilatador de curta ou longa ação, não a associação com corticoide inalatório. Assim, a alternativa B é a correta.',
-    origem: { banca: 'DECORP', orgao: 'Prefeitura de Rodrigues Alves/AC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 28 },
   },
 ];

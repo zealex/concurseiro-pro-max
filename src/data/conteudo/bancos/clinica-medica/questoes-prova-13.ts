@@ -3,6 +3,22 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_13: QuestaoTreino[] = [
   {
+    id: 'cm-renal-gastro-qprova-0015',
+    temaId: 'cm-renal-gastro',
+    formato: 'multipla',
+    dificuldade: 1,
+    enunciado: 'Leia o caso a seguir. Homem idoso, 69 anos, com doença renal crônica (TFG: 47 mL/min/1,73 m²), apresenta anemia normocrômica e normocítica (Hb 10,2 g/dL, VCM 90 fL, HCM 30 pg, CHCM 33 g/dL), assintomático, com taxas de reticulócitos, vitamina B12, ácido fólico, ferritina e índice de saturação de transferrina normais. O tratamento indicado, nesse caso, é',
+    alternativas: [
+      'suplementação com ferro via oral.',
+      'suplementação com ferro intravenoso.',
+      'transfusão sanguínea.',
+      'monitorização com exames apenas.',
+    ],
+    correta: 3,
+    comentario: 'A anemia assintomática da doença renal crônica, com hemoglobina de 10,2 g/dL e marcadores de deficiência normais, não tem indicação de transfusão nem de ferro, e costuma ser apenas monitorada. A eritropoetina é considerada em níveis mais baixos de hemoglobina. Por isso a alternativa D é a correta, já que não há deficiência de ferro, B12 ou folato a corrigir.',
+    origem: { banca: 'Instituto Verbena (IV/UFG)', orgao: 'Prefeitura de Valparaíso de Goiás/GO', cargo: 'Médico Clínico Geral', ano: 2026, numero: 44 },
+  },
+  {
     id: 'cm-renal-gastro-qprova-0016',
     temaId: 'cm-renal-gastro',
     formato: 'multipla',
@@ -1683,16 +1699,5 @@ export const QUESTOES_PROVA_13: QuestaoTreino[] = [
     gabaritoCE: true,
     comentario: 'Certo. A hiperglicemia reduz o sódio sérico por efeito osmótico, que puxa água do espaço intracelular para o extracelular, a chamada hiponatremia translocacional. Em paciente com rebaixamento do sensório, a glicemia deve ser medida, pois pode explicar parte da queda do sódio. O item está correto.',
     origem: { banca: 'Cebraspe', orgao: 'Hospital Universitário de Brasília (HUB/UnB)', cargo: 'Residência médica (pré-requisito em Clínica Médica)', ano: 2020, numero: 65 },
-  },
-  {
-    id: 'cm-renal-gastro-qprova-0135',
-    temaId: 'cm-renal-gastro',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    enunciado: 'Acerca das doenças glomerulares, julgue os próximos itens.\nA doença antimembrana basal glomerular é uma nefrite iniciada por um autoanticorpo circulante dirigido contra um antígeno localizado no domínio NCℓ da cadeia alfa 3 do colágeno tipo IV, o que geralmente resulta em depósitos lineares de IgG na membrana basal no exame de imunofluorescência.',
-    gabaritoCE: true,
-    comentario: 'Certo. A doença antimembrana basal glomerular é causada por autoanticorpos contra o domínio NC1 da cadeia alfa 3 do colágeno tipo IV. A imunofluorescência mostra depósitos lineares de IgG ao longo da membrana basal glomerular, padrão que a diferencia de outras glomerulonefrites. O item descreve corretamente a doença.',
-    origem: { banca: 'Cebraspe', orgao: 'Hospital Universitário de Brasília (HUB/UnB)', cargo: 'Residência médica (pré-requisito em Clínica Médica)', ano: 2020, numero: 89 },
   },
 ];

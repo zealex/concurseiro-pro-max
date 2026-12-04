@@ -3,6 +3,18 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_09: QuestaoTreino[] = [
   {
+    id: 'cm-ic-arritmias-qprova-0047',
+    temaId: 'cm-ic-arritmias',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 3,
+    enunciado: 'A síndrome de insuficiência cardíaca congestiva é considerada cardiopatia grave caso se observem sinais de disfunção ventricular, tontura, síncope, precordialgia, fração de ejeção < 50%, bem como dilatação e hipocontratilidade ventricular verificadas no estudo hemodinâmico ou ecocardiograma.',
+    gabaritoCE: false,
+    comentario: 'Errado. A caracterização de cardiopatia grave para fins de isenção depende de critérios objetivos da norma específica (Portaria Interministerial MPAS/MS 2.998/2001), e não de qualquer sinal ou sintoma isolado, como tontura ou precordialgia. Sinais inespecíficos não bastam para o enquadramento. Por isso a generalização do item foi considerada incorreta pela banca.',
+    fundamento: 'Portaria Interministerial MPAS/MS 2.998/2001',
+    origem: { banca: 'Cebraspe', orgao: 'Ministério da Previdência Social', cargo: 'Perito Médico Federal', ano: 2024, numero: 62 },
+  },
+  {
     id: 'cm-ic-arritmias-qprova-0048',
     temaId: 'cm-ic-arritmias',
     formato: 'certo-errado',
@@ -1697,16 +1709,5 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     gabaritoCE: false,
     comentario: 'O teste de Apley avalia a mobilidade do ombro e não é específico para a tendinite do infraespinhal, que se avalia por testes de rotação externa resistida, como o de Patte. Um teste positivo não indica, por si, a lesão desse músculo. O item atribui ao teste uma especificidade que ele não tem, por isso está errado.',
     origem: { banca: 'Cebraspe', orgao: 'Fundação Universidade de Brasília (FUB)', cargo: 'Médico – Área: Trabalho', ano: 2025, numero: 87 },
-  },
-  {
-    id: 'cm-musculoesqueletico-qprova-0008',
-    temaId: 'cm-musculoesqueletico',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    enunciado: 'João tem 46 anos de idade e trabalha há 10 anos em uma linha de montagem. Enquanto exerce suas atividades, ele permanece por períodos longos em uma posição que acarreta manutenção da abdução do membro superior direito, realizando movimentos que requerem aplicação de força. Certa vez, João compareceu ao ambulatório de saúde ocupacional de sua empresa com queixa de dor latejante e profunda no ombro direito, de pequena intensidade, iniciada havia algumas semanas. Ao exame, apresentava dor na face lateral de ombro direito e região escapular homolateral, que piorava à abdução de 60° a 120° e à rotação externa do membro superior direito. Não havia atrofia muscular ou limitação relevante de movimentação do ombro.\n\nO quadro descrito sugere acometimento do músculo supraespinhal direito.',
-    gabaritoCE: true,
-    comentario: 'A dor em arco, que piora entre 60 e 120 graus de abdução, com dor à rotação externa, é o padrão clássico da tendinopatia do supraespinhal por compressão subacromial. O quadro descrito é compatível com esse acometimento, por isso o item está correto.',
-    origem: { banca: 'Cebraspe', orgao: 'Fundação Universidade de Brasília (FUB)', cargo: 'Médico – Área: Trabalho', ano: 2025, numero: 88 },
   },
 ];

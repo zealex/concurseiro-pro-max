@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_11: QuestaoTreino[] = [
   {
+    id: 'cm-neuro-qprova-0085',
+    temaId: 'cm-neuro',
+    formato: 'multipla',
+    estilo: 'vunesp',
+    dificuldade: 2,
+    enunciado: 'A presença de neuropatia periférica está associada, com maior frequência, a deficiência de',
+    alternativas: [
+      'tiamina.',
+      'vitamina D.',
+      'vitamina C.',
+      'piridoxina.',
+      'ácido fólico.',
+    ],
+    correta: 3,
+    comentario: 'A resposta é a D, conforme o gabarito oficial: a deficiência de piridoxina (vitamina B6) é causa clássica de neuropatia periférica sensitiva, ao lado da B12 e, em contextos de alcoolismo, da tiamina. A vitamina D tem pouca relação com neuropatia, a vitamina C se associa ao escorbuto, e o ácido fólico se associa à anemia megaloblástica, não à neuropatia. A questão admite mais de uma deficiência como causa, o que pode justificar revisão.',
+    origem: { banca: 'VUNESP', orgao: 'Prefeitura Municipal de Pindamonhangaba/SP', cargo: 'Médico Ambulatorial em Clínicas Básicas e Especialidades – Clínico Geral', ano: 2023, numero: 38 },
+  },
+  {
     id: 'cm-neuro-qprova-0086',
     temaId: 'cm-neuro',
     formato: 'multipla',
@@ -1695,16 +1713,5 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
     gabaritoCE: false,
     comentario: 'Tosse por mais de um mês, febre vespertina prolongada, fadiga e falha ao antibiótico, em paciente ex-tabagista e diabético, não são típicos de pneumonia simples. Esse quadro exige suspeita de tuberculose, que deve ser investigada com baciloscopia e cultura, e não atribuído a derrame complicado. Por isso o item está errado: a falha terapêutica não se explica pela pneumonia, e a hipótese principal deve ser reavaliada.',
     origem: { banca: 'Cebraspe', orgao: 'Tribunal Regional Federal da 6ª Região (TRF-6)', cargo: 'Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral)', ano: 2025, numero: 103 },
-  },
-  {
-    id: 'cm-pneumonia-tb-qprova-0020',
-    temaId: 'cm-pneumonia-tb',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    enunciado: 'Um paciente com 45 anos de idade, natural do Rio de Janeiro, comparece ao atendimento com queixa principal de tosse. Apresenta um quadro de tosse há mais de 1 mês, que ocorre inicialmente somente pela manhã e atualmente com maior frequência, com expectoração amarelo-esverdeada. Associado a esse sintoma apresenta febre, que ocorre geralmente no período vespertino e que já dura duas semanas, além de uma fadiga fora do habitual. Na semana anterior foi ao pronto-socorro, tendo-lhe sido receitados amoxicilina e clavulanato por 7 dias. Contudo, não apresentou melhora significativa. Paciente relata estar sedentário e não estar tratando de modo adequado a diabetes, o que resultou em aumento recente da medicação. O paciente nega sintomas de vias aéreas superiores e dispneia e sibilos. Possui antecedentes pessoais como diabetes tipo 2 e é ex-tabagista 20 maços/ano. Informa fazer uso de metformina e glicazida. O exame físico evidencia paciente acianótico, anictérico, corado, hidratado, orientado em tempo e espaço. Outros dados relevantes: IMC 38; ritmo cardíaco regular em 2 tempos, sem sopros, FC 95 bpm, PA 130 mmHg × 80 mmHg; sons respiratórios presentes bilaterais, crepitação pulmonar em região infraclavicular direita. Apresenta expansibilidade ligeiramente reduzida em hemitórax direito, percussão submaciça em região infraclavicular direita, frêmito tóraco-vocal aumentado em região infraclavicular direita, ausência de esforço respiratório, FR 20 irpm, SpO2 94% a.a. Considerando o caso clínico apresentado, julgue os itens que se seguem. O diagnóstico principal para o caso é tuberculose, uma vez que o paciente é natural de um estado endêmico para doença e apresenta diabetes como um fator de risco para tuberculose pós-primária, além de os sintomas serem compatíveis e não ter havido melhora com amoxicilina/clavulanato.',
-    gabaritoCE: true,
-    comentario: 'Tosse prolongada, febre vespertina, fadiga, falha ao antibiótico e diabetes, em paciente de área endêmica, colocam a tuberculose pós-primária como hipótese principal. O diabetes aumenta o risco de tuberculose, e a ausência de resposta a amoxicilina-clavulanato reforça a suspeita. O item é correto e a conduta é investigar com baciloscopia, cultura e radiografia, sem depender da confirmação para iniciar a avaliação.',
-    origem: { banca: 'Cebraspe', orgao: 'Tribunal Regional Federal da 6ª Região (TRF-6)', cargo: 'Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral)', ano: 2025, numero: 104 },
   },
 ];

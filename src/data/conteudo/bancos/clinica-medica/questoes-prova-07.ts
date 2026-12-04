@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_07: QuestaoTreino[] = [
   {
+    id: 'cm-gastro-hepato-qprova-0123',
+    temaId: 'cm-gastro-hepato',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 1,
+    enunciado: 'Campina Grande polo industrial e tecnológico do estado da Paraíba, notável por seu centro universitário, apresenta uma população adulta com altas taxas de infecção pelo Helicobacter pylori (HP).\n[Helicobacter pylori em indivíduos procedentes de Campina Grande ... (Tese de Doutorado: Basilio, ILD - 2017)].\nNo Brasil, os principais fatores de risco para aquisição do HP são',
+    alternativas: [
+      'baixa implementação de controle de qualidade em bancos de sangue e baixo nível socioeconômico.',
+      'relação sexual não protegida e baixos índices de vacinação contra o HP.',
+      'saneamento básico inadequado e baixo nível socioeconômico.',
+      'baixos índices de vacinação contra o rotavírus e baixa implementação de controle de qualidade em bancos de sangue.',
+      'controle precário dos reservatórios de água e baixos índices de vacinação contra HP.',
+    ],
+    correta: 2,
+    comentario: 'O H. pylori é adquirido sobretudo na infância, por transmissão oral-oral e fecal-oral, favorecida por aglomeração domiciliar, saneamento básico precário e baixo nível socioeconômico, o que explica a alta prevalência no Brasil. Não há transmissão relevante por transfusão nem por via sexual. Não existe vacina disponível contra o H. pylori, e a vacina do rotavírus não tem relação com essa infecção.',
+    origem: { banca: 'FGV', orgao: 'TRT da 13ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 63 },
+  },
+  {
     id: 'cm-gastro-hepato-qprova-0124',
     temaId: 'cm-gastro-hepato',
     formato: 'multipla',
@@ -1699,16 +1717,5 @@ export const QUESTOES_PROVA_07: QuestaoTreino[] = [
     correta: 0,
     comentario: 'Em criança assintomática, bem nutrida e com desenvolvimento normal, o hemograma de rotina não tem indicação de rastreamento populacional, e a solicitação pode ser dispensada, por isso a A é a conduta mais adequada. A hemoglobina de 12,5 g/dL está na faixa de normalidade para essa idade, e não indica anemia, o que invalida a B, que usa um limiar de 13 g/dL. Ferro profilático (C) e exames em série (D) não se justificam sem sintomas ou fatores de risco, e o encaminhamento à hematologia (E) seria desnecessário.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Camaçari/BA', cargo: 'Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF)', ano: 2023, numero: 41 },
-  },
-  {
-    id: 'cm-hemato-qprova-0038',
-    temaId: 'cm-hemato',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 1,
-    enunciado: 'Maria, com 45 anos de idade, compareceu ao ambulatório queixando-se de fadiga, cefaleia, irritabilidade e queda acentuada de cabelos. Disse que apresentava quadro de hipermenorreia havia cerca de 18 meses. Informou ter dois filhos adultos.\n\nCom relação à situação hipotética apresentada, julgue os itens que se seguem.\n\nNo caso descrito, devem ser solicitados hemograma completo e dosagem de ferritina.',
-    gabaritoCE: true,
-    comentario: 'Gabarito C. Diante de hipermenorreia com sintomas de anemia, o hemograma completo confirma e classifica a anemia, e a ferritina avalia os estoques de ferro. Esses dois exames formam a base da propedêutica inicial. A afirmativa está correta, e o distrator seria indicar apenas exames de imagem ou marcadores de inflamação.',
-    origem: { banca: 'Cebraspe', orgao: 'Tribunal de Justiça do Espírito Santo (TJ-ES)', cargo: 'Analista Judiciário – Apoio Especializado – Medicina do Trabalho', ano: 2023, numero: 59 },
   },
 ];

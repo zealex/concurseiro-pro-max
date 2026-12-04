@@ -3,6 +3,22 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_15: QuestaoTreino[] = [
   {
+    id: 'cm-respiratoria-qprova-0051',
+    temaId: 'cm-respiratoria',
+    formato: 'multipla',
+    dificuldade: 2,
+    enunciado: 'Relativamente ao manejo ambulatorial da DPOC estável, analise: I. vacina pneumocócica conjugada reduz exacerbações. II. broncodilatador de longa ação com corticoide inalatório é primeira escolha em GOLD A 2023. III. reabilitação pulmonar melhora tolerância ao exercício. IV. parar de fumar é a intervenção com maior impacto em sobrevida. Estão CORRETAS as afirmativas:',
+    alternativas: [
+      'I e II, apenas.',
+      'III e IV, apenas.',
+      'I, II e IV, apenas.',
+      'I, II, III e IV, apenas.',
+    ],
+    correta: 1,
+    comentario: 'Na DPOC estável, a reabilitação pulmonar melhora a tolerância ao exercício e a cessação do tabagismo é a intervenção de maior impacto na sobrevida, por isso III e IV estão corretas. A vacina pneumocócica não tem efeito bem estabelecido sobre exacerbações, e em GOLD A o tratamento inicial é broncodilatador de curta ou longa ação, não a associação com corticoide inalatório. Assim, a alternativa B é a correta.',
+    origem: { banca: 'DECORP', orgao: 'Prefeitura de Rodrigues Alves/AC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 28 },
+  },
+  {
     id: 'cm-respiratoria-qprova-0052',
     temaId: 'cm-respiratoria',
     formato: 'multipla',
@@ -1651,16 +1667,5 @@ export const QUESTOES_PROVA_15: QuestaoTreino[] = [
     gabaritoCE: false,
     comentario: 'Errado. Como o nome diz, a DPOC tem padrão obstrutivo, com VEF1/CVF < 0,70 após broncodilatador, e não restritivo. A limitação ao fluxo aéreo é persistente e decorre da resposta inflamatória a partículas e gases nocivos, sobretudo tabaco, fumaça de biomassa e poeiras ocupacionais, não às condições climáticas (GOLD; SBPT).',
     origem: { banca: 'Cebraspe', orgao: 'EBSERH', cargo: 'Médico – Medicina de Urgência', ano: 2018, numero: 96 },
-  },
-  {
-    id: 'cm-respiratoria-qprova-0172',
-    temaId: 'cm-respiratoria',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 1,
-    enunciado: 'No que se refere a doenças respiratórias, julgue os itens seguintes.\n\nEstá indicada a internação dos pacientes com exacerbação de doença pulmonar obstrutiva crônica que apresentem insuficiência respiratória aguda grave, hipoxemia refratária, acidose respiratória com hipercapnia, falta de condições socioeconômicas para a realização de tratamento em domicílio e doença pulmonar obstrutiva crônica em estágios avançados.',
-    gabaritoCE: true,
-    comentario: 'Certo. Pelo GOLD e pela SBPT, a internação na exacerbação da DPOC é indicada em caso de sintomas graves ou insuficiência respiratória aguda, hipoxemia que não melhora, acidose respiratória hipercápnica, DPOC grave de base, comorbidades importantes, falha do tratamento inicial e falta de suporte domiciliar ou social para tratar em casa.',
-    origem: { banca: 'Cebraspe', orgao: 'EBSERH', cargo: 'Médico – Medicina de Urgência', ano: 2018, numero: 97 },
   },
 ];

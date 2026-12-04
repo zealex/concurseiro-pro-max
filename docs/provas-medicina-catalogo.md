@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 2276/3129 · descartes: desatualizada 67, anulada 230, duplicada 798, fora-do-escopo 22, imagem 150, ilegivel 5.
+**167 provas no banco** · específicas 5344/5763 · gerais 2422/3342 · descartes: desatualizada 67, anulada 233, duplicada 857, fora-do-escopo 22, imagem 154, ilegivel 6.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -33,9 +33,9 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F017 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Clínica Médica | 34/40 | 39/40 | desatualizada 2, imagem 4, anulada 1 |
 | F018 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Perito em Medicina do Trabalho | 33/35 | 6/45 | anulada 2, ilegivel 1, duplicada 38 |
 | F019 | 2025 | FGV | TRT da 24ª Região | Analista Judiciário – Área Apoio Especializado – Medicina | 29/30 | 28/30 | imagem 2, anulada 1 |
-| P004 | 2025 | Fundatec | Prefeitura de Agudo/RS | Médico Clínico Geral | 11/13 | — | anulada 2 |
-| P005 | 2025 | Fundatec | Prefeitura de Porto Mauá/RS | Médico Clínico Geral | 9/10 | — | anulada 1 |
-| P006 | 2025 | Fundatec | Prefeitura de Xangri-Lá/RS | Médico Clínico Geral | 18/20 | — | anulada 2 |
+| P004 | 2025 | Fundatec | Prefeitura de Agudo/RS | Médico Clínico Geral | 11/13 | 26/27 | anulada 2, imagem 1 |
+| P005 | 2025 | Fundatec | Prefeitura de Porto Mauá/RS | Médico Clínico Geral | 9/10 | 29/30 | anulada 1, imagem 1 |
+| P006 | 2025 | Fundatec | Prefeitura de Xangri-Lá/RS | Médico Clínico Geral | 18/20 | 36/40 | anulada 3, ilegivel 1, imagem 2 |
 | P007 | 2025 | Fundatec | Prefeitura de Bento Gonçalves/RS | Médico Generalista | 10/10 | — |  |
 | P027 | 2025 | FEPESE | Prefeitura de Brusque/SC | Médico Clínico Geral | 19/19 | — |  |
 | P028 | 2025 | FEPESE | Prefeitura de Campos Novos/SC | Médico Clínico Geral | 18/18 | — |  |
@@ -79,10 +79,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F033 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Emergencista Adulto | 30/40 | 0/30 | duplicada 37, anulada 2, imagem 1 |
 | F034 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Saúde da Família | 30/40 | 0/30 | duplicada 36, anulada 2, imagem 2 |
 | F035 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Especialidade Medicina – Clínica Geral | 29/30 | 40/40 | anulada 1 |
-| F036 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Medicina do Trabalho | 29/30 | — | fora-do-escopo 1 |
-| F037 | 2023 | FGV | Polícia Militar do Acre | 2º Tenente Estagiário da Saúde – Clínico Geral | 24/24 | — |  |
-| F038 | 2023 | FGV | FHEMIG | Médico – Clínica Médica | 22/25 | — | anulada 2, desatualizada 1 |
-| F039 | 2023 | FGV | Fundação Hospitalar do Estado de Minas Gerais (FHEMIG) | Médico (MED) – Medicina de Emergência (Nível III) | 18/25 | — | duplicada 7 |
+| F036 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Medicina do Trabalho | 29/30 | 0/40 | fora-do-escopo 1, duplicada 40 |
+| F037 | 2023 | FGV | Polícia Militar do Acre | 2º Tenente Estagiário da Saúde – Clínico Geral | 24/24 | 36/36 |  |
+| F038 | 2023 | FGV | FHEMIG | Médico – Clínica Médica | 22/25 | 19/20 | anulada 3, desatualizada 1 |
+| F039 | 2023 | FGV | Fundação Hospitalar do Estado de Minas Gerais (FHEMIG) | Médico (MED) – Medicina de Emergência (Nível III) | 18/25 | 0/20 | duplicada 26, anulada 1 |
 | P011 | 2023 | FUNDATEC | Prefeitura de Casca/RS | Médico Clínico Geral | 11/11 | — |  |
 | P024 | 2023 | Objetiva Concursos | Prefeitura de Lavras do Sul/RS | Médico Clínico Geral | 14/14 | — |  |
 | P025 | 2023 | Objetiva Concursos | Prefeitura de Diamante D'Oeste/PR | Médico Clínico Geral | 10/10 | — |  |

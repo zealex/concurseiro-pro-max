@@ -3,6 +3,17 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_10: QuestaoTreino[] = [
   {
+    id: 'cm-musculoesqueletico-qprova-0008',
+    temaId: 'cm-musculoesqueletico',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    enunciado: 'João tem 46 anos de idade e trabalha há 10 anos em uma linha de montagem. Enquanto exerce suas atividades, ele permanece por períodos longos em uma posição que acarreta manutenção da abdução do membro superior direito, realizando movimentos que requerem aplicação de força. Certa vez, João compareceu ao ambulatório de saúde ocupacional de sua empresa com queixa de dor latejante e profunda no ombro direito, de pequena intensidade, iniciada havia algumas semanas. Ao exame, apresentava dor na face lateral de ombro direito e região escapular homolateral, que piorava à abdução de 60° a 120° e à rotação externa do membro superior direito. Não havia atrofia muscular ou limitação relevante de movimentação do ombro.\n\nO quadro descrito sugere acometimento do músculo supraespinhal direito.',
+    gabaritoCE: true,
+    comentario: 'A dor em arco, que piora entre 60 e 120 graus de abdução, com dor à rotação externa, é o padrão clássico da tendinopatia do supraespinhal por compressão subacromial. O quadro descrito é compatível com esse acometimento, por isso o item está correto.',
+    origem: { banca: 'Cebraspe', orgao: 'Fundação Universidade de Brasília (FUB)', cargo: 'Médico – Área: Trabalho', ano: 2025, numero: 88 },
+  },
+  {
     id: 'cm-musculoesqueletico-qprova-0009',
     temaId: 'cm-musculoesqueletico',
     formato: 'certo-errado',
@@ -1834,23 +1845,5 @@ export const QUESTOES_PROVA_10: QuestaoTreino[] = [
     correta: 3,
     comentario: 'A resposta é a D: a aura visual é o sintoma mais comum da enxaqueca com aura e costuma preceder a cefaleia em cerca de uma hora, geralmente entre 5 e 60 minutos. Hipoacusia e zumbido são raros como aura, a vertigem não é o sintoma típico, e as parestesias, embora possam ocorrer, não têm o padrão de tempo descrito pela alternativa C.',
     origem: { banca: 'VUNESP', orgao: 'Prefeitura Municipal de Pindamonhangaba/SP', cargo: 'Médico Ambulatorial em Clínicas Básicas e Especialidades – Clínico Geral', ano: 2023, numero: 29 },
-  },
-  {
-    id: 'cm-neuro-qprova-0085',
-    temaId: 'cm-neuro',
-    formato: 'multipla',
-    estilo: 'vunesp',
-    dificuldade: 2,
-    enunciado: 'A presença de neuropatia periférica está associada, com maior frequência, a deficiência de',
-    alternativas: [
-      'tiamina.',
-      'vitamina D.',
-      'vitamina C.',
-      'piridoxina.',
-      'ácido fólico.',
-    ],
-    correta: 3,
-    comentario: 'A resposta é a D, conforme o gabarito oficial: a deficiência de piridoxina (vitamina B6) é causa clássica de neuropatia periférica sensitiva, ao lado da B12 e, em contextos de alcoolismo, da tiamina. A vitamina D tem pouca relação com neuropatia, a vitamina C se associa ao escorbuto, e o ácido fólico se associa à anemia megaloblástica, não à neuropatia. A questão admite mais de uma deficiência como causa, o que pode justificar revisão.',
-    origem: { banca: 'VUNESP', orgao: 'Prefeitura Municipal de Pindamonhangaba/SP', cargo: 'Médico Ambulatorial em Clínicas Básicas e Especialidades – Clínico Geral', ano: 2023, numero: 38 },
   },
 ];

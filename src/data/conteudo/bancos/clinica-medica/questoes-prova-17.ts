@@ -3,6 +3,17 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_17: QuestaoTreino[] = [
   {
+    id: 'cm-reumato-qprova-0086',
+    temaId: 'cm-reumato',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    enunciado: 'Um paciente com 40 anos de idade procurou um serviço de pronto-socorro e informou que apresentava, havia um dia, quadro clínico constituído por artrite em tornozelo esquerdo com intensa dor local. Ele negou histórico de traumatismo no local, febre, sudorese e calafrios, e afirmou que tal sintomatologia havia se apresentado um dia após sua participação em um churrasco de confraternização da firma onde trabalha. Com relação ao caso clínico hipotético apresentado, julgue os próximos itens. A presença de forte dor ao toque e de incapacidade funcional da articulação afetada é um significativo sinal de gota.',
+    gabaritoCE: true,
+    comentario: 'Está certo. Na gota, a dor intensa ao toque e a incapacidade funcional da articulação afetada, com início súbito, são características marcantes do quadro, com articulação inflamada e quente. Esses achados, junto com a hiperuricemia, orientam o diagnóstico, que é confirmado pela identificação de cristais no líquido sinovial.',
+    origem: { banca: 'Cebraspe', orgao: 'Tribunal de Contas do Estado da Paraíba (TCE/PB)', cargo: 'Médico', ano: 2022, numero: 79 },
+  },
+  {
     id: 'cm-reumato-qprova-0087',
     temaId: 'cm-reumato',
     formato: 'certo-errado',

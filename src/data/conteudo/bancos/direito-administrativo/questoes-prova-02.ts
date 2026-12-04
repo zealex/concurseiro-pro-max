@@ -3,6 +3,25 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'da-poderes-qprova-0010',
+    temaId: 'da-poderes',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 1,
+    enunciado: 'Os agentes administrativos gozam de uma série de prerrogativas de direito público que permitem ao Estado alcançar os fins a que se destina. Nesse contexto de poderes administrativos, é correto afirmar que o poder:',
+    alternativas: [
+      'discricionário possibilita ao administrador adotar qualquer postura com base em seu interesse particular, desde que alegue atender à finalidade pública;',
+      'regulamentar está relacionado à prerrogativa da Administração de editar atos gerais para complementar as leis e permitir a sua efetiva aplicação;',
+      'de polícia é exclusivamente exercido pelas forças de segurança pública, tais como as polícias militar e civil na esfera estadual;',
+      'soberano é titularizado temporariamente pelo Chefe do Poder Executivo, enquanto estiver no efetivo exercício do mandato eletivo;',
+      'jurisdicional é exercido pelo Chefe do Poder Executivo, nos casos que envolvam questões administrativas afetas à sua esfera de poder.',
+    ],
+    correta: 1,
+    comentario: 'O poder regulamentar permite à Administração editar atos gerais, como decretos, para complementar a lei e viabilizar sua aplicação, o que torna B a correta. O poder discricionário não autoriza agir por interesse particular (A), e o poder de polícia não é exclusivo das polícias (C). O poder soberano não é temporário (D), e a função jurisdicional não cabe ao Chefe do Executivo (E).',
+    fundamento: 'Doutrina: poder regulamentar (edição de atos gerais para complementar a lei)',
+    origem: { banca: 'FGV', orgao: 'Tribunal de Justiça de Santa Catarina (TJSC)', cargo: 'Médico', ano: 2015, numero: 25 },
+  },
+  {
     id: 'da-poderes-qprova-0011',
     temaId: 'da-poderes',
     formato: 'multipla',

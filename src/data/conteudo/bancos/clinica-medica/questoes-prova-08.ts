@@ -3,6 +3,17 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_08: QuestaoTreino[] = [
   {
+    id: 'cm-hemato-qprova-0038',
+    temaId: 'cm-hemato',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    enunciado: 'Maria, com 45 anos de idade, compareceu ao ambulatório queixando-se de fadiga, cefaleia, irritabilidade e queda acentuada de cabelos. Disse que apresentava quadro de hipermenorreia havia cerca de 18 meses. Informou ter dois filhos adultos.\n\nCom relação à situação hipotética apresentada, julgue os itens que se seguem.\n\nNo caso descrito, devem ser solicitados hemograma completo e dosagem de ferritina.',
+    gabaritoCE: true,
+    comentario: 'Gabarito C. Diante de hipermenorreia com sintomas de anemia, o hemograma completo confirma e classifica a anemia, e a ferritina avalia os estoques de ferro. Esses dois exames formam a base da propedêutica inicial. A afirmativa está correta, e o distrator seria indicar apenas exames de imagem ou marcadores de inflamação.',
+    origem: { banca: 'Cebraspe', orgao: 'Tribunal de Justiça do Espírito Santo (TJ-ES)', cargo: 'Analista Judiciário – Apoio Especializado – Medicina do Trabalho', ano: 2023, numero: 59 },
+  },
+  {
     id: 'cm-hemato-qprova-0039',
     temaId: 'cm-hemato',
     formato: 'certo-errado',
@@ -1852,17 +1863,5 @@ export const QUESTOES_PROVA_08: QuestaoTreino[] = [
     correta: 2,
     comentario: 'Síncope ao esforço, sem pródromos, com sopro sistólico em borda esternal esquerda e ECG com HVE e inversão de T sugere cardiomiopatia hipertrófica obstrutiva. É síncope de alto risco de morte súbita, que exige observação e ecocardiograma imediato. Glicemia já foi normal, não é quadro benigno nem vasovagal (tilt-test) e não há critérios para crise convulsiva.',
     origem: { banca: 'Cebraspe', orgao: 'Companhia de Água e Esgotos da Paraíba (CAGEPA)', cargo: 'Médico do Trabalho', ano: 2024, numero: 40 },
-  },
-  {
-    id: 'cm-ic-arritmias-qprova-0047',
-    temaId: 'cm-ic-arritmias',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 3,
-    enunciado: 'A síndrome de insuficiência cardíaca congestiva é considerada cardiopatia grave caso se observem sinais de disfunção ventricular, tontura, síncope, precordialgia, fração de ejeção < 50%, bem como dilatação e hipocontratilidade ventricular verificadas no estudo hemodinâmico ou ecocardiograma.',
-    gabaritoCE: false,
-    comentario: 'Errado. A caracterização de cardiopatia grave para fins de isenção depende de critérios objetivos da norma específica (Portaria Interministerial MPAS/MS 2.998/2001), e não de qualquer sinal ou sintoma isolado, como tontura ou precordialgia. Sinais inespecíficos não bastam para o enquadramento. Por isso a generalização do item foi considerada incorreta pela banca.',
-    fundamento: 'Portaria Interministerial MPAS/MS 2.998/2001',
-    origem: { banca: 'Cebraspe', orgao: 'Ministério da Previdência Social', cargo: 'Perito Médico Federal', ano: 2024, numero: 62 },
   },
 ];

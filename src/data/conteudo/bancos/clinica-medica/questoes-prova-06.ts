@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_06: QuestaoTreino[] = [
   {
+    id: 'cm-gastro-hepato-qprova-0003',
+    temaId: 'cm-gastro-hepato',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'Avalie o caso a seguir.\nPaciente de 50 anos, sexo masculino, tabagista de 1 maço de cigarro ao dia por 20 anos, etilista, IMC 30 kg/m2, com queixa de dor epigástrica com irradiação retroesternal, regurgitação, com piora pós-prandial, cerca de 4 vezes por semana há 6 meses. Faz uso de antiácidos e de famotidina irregularmente com melhora parcial. Nega perda de peso ou outros sintomas associados. Faz uso de anlodipino para tratamento de hipertensão arterial sistêmica e faz uso frequente de anti-inflamatórios por cefaleia. Foi submetido à endoscopia digestiva alta que veio normal; a pesquisa de Helicobacter Pylori realizada pelo endoscopista foi positiva.\nSobre o caso apresentado, assinale a opção que indica a principal hipótese diagnóstica do paciente.',
+    alternativas: [
+      'Neoplasia gástrica.',
+      'Esofagite eosinofílica.',
+      'Doença do refluxo gastroesofágico.',
+      'Úlcera duodenal por Helicobacter pylori.',
+      'Úlcera gástrica por uso de anti-inflamatórios.',
+    ],
+    correta: 2,
+    comentario: 'Pirose ou dor retroesternal com regurgitação, piora pós-prandial, frequência de 2 ou mais vezes por semana e fatores de risco (obesidade, tabaco, álcool, anlodipino, que relaxa o esfíncter esofágico inferior) definem DRGE. Endoscopia normal não exclui a doença: a maioria tem a forma não erosiva. Úlcera, péptica ou por AINE, e neoplasia seriam vistas na endoscopia. O H. pylori é achado incidental, e a esofagite eosinofílica cursa com disfagia e impactação alimentar.',
+    origem: { banca: 'FGV', orgao: 'Ministério Público do Estado do Espírito Santo', cargo: 'Agente Especializado – Médico', ano: 2026, numero: 24 },
+  },
+  {
     id: 'cm-gastro-hepato-qprova-0004',
     temaId: 'cm-gastro-hepato',
     formato: 'multipla',
@@ -1844,23 +1862,5 @@ export const QUESTOES_PROVA_06: QuestaoTreino[] = [
     correta: 3,
     comentario: 'O controle de erradicação, feito pelo menos 4 semanas após os antibióticos e 2 semanas sem IBP, usa preferencialmente o teste respiratório com ureia marcada (C13) ou o antígeno fecal monoclonal, ambos não invasivos e de alta acurácia. A sorologia permanece positiva por meses após a cura e não serve para controle. O teste da urease e a biópsia dependem de endoscopia, ou seja, são invasivos.',
     origem: { banca: 'FGV', orgao: 'TRT da 16ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 53 },
-  },
-  {
-    id: 'cm-gastro-hepato-qprova-0123',
-    temaId: 'cm-gastro-hepato',
-    formato: 'multipla',
-    estilo: 'fgv',
-    dificuldade: 1,
-    enunciado: 'Campina Grande polo industrial e tecnológico do estado da Paraíba, notável por seu centro universitário, apresenta uma população adulta com altas taxas de infecção pelo Helicobacter pylori (HP).\n[Helicobacter pylori em indivíduos procedentes de Campina Grande ... (Tese de Doutorado: Basilio, ILD - 2017)].\nNo Brasil, os principais fatores de risco para aquisição do HP são',
-    alternativas: [
-      'baixa implementação de controle de qualidade em bancos de sangue e baixo nível socioeconômico.',
-      'relação sexual não protegida e baixos índices de vacinação contra o HP.',
-      'saneamento básico inadequado e baixo nível socioeconômico.',
-      'baixos índices de vacinação contra o rotavírus e baixa implementação de controle de qualidade em bancos de sangue.',
-      'controle precário dos reservatórios de água e baixos índices de vacinação contra HP.',
-    ],
-    correta: 2,
-    comentario: 'O H. pylori é adquirido sobretudo na infância, por transmissão oral-oral e fecal-oral, favorecida por aglomeração domiciliar, saneamento básico precário e baixo nível socioeconômico, o que explica a alta prevalência no Brasil. Não há transmissão relevante por transfusão nem por via sexual. Não existe vacina disponível contra o H. pylori, e a vacina do rotavírus não tem relação com essa infecção.',
-    origem: { banca: 'FGV', orgao: 'TRT da 13ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 63 },
   },
 ];
