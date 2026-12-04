@@ -563,6 +563,8 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'reg-rs-geografia', nome: 'Sul · Rio Grande do Sul: geografia e economia' },
       { id: 'reg-ma-historia', nome: 'Nordeste · Maranhão: história' },
       { id: 'reg-ma-geografia', nome: 'Nordeste · Maranhão: geografia' },
+      { id: 'reg-mt-historia', nome: 'Centro-Oeste · Mato Grosso: história' },
+      { id: 'reg-mt-geografia', nome: 'Centro-Oeste · Mato Grosso: geografia e economia' },
       { id: 'reg-go-historia', nome: 'Centro-Oeste · Goiás: história' },
       { id: 'reg-go-geografia', nome: 'Centro-Oeste · Goiás: geografia e economia' },
       { id: 'reg-pe-geografia', nome: 'Nordeste · Pernambuco: geografia e economia' },

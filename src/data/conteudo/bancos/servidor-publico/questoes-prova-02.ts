@@ -3,6 +3,18 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'srv-orgao-qprova-0022',
+    temaId: 'srv-orgao',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    enunciado: 'É meta prevista na Política Nacional de Atenção às Mulheres em Situação de Privação de Liberdade e Egressas do Sistema Prisional\na autorização da presença de acompanhante, devidamente cadastrado junto ao estabelecimento prisional, durante o trabalho de parto, o parto e o pós-parto imediato.',
+    gabaritoCE: true,
+    comentario: 'Certo. A PNAMPE prevê, entre suas metas, autorizar a presença de acompanhante cadastrado no estabelecimento durante o trabalho de parto, o parto e o pós-parto imediato, em consonância com a Lei 11.108/2005, que assegura esse direito a toda parturiente no SUS.',
+    fundamento: 'Portaria Interministerial MJ/SPM 210/2014 (PNAMPE) (dispositivo cobrado no enunciado)',
+    origem: { banca: 'Cebraspe', orgao: 'Departamento Penitenciário Nacional (DEPEN)', cargo: 'Especialista Federal em Assistência à Execução Penal – Médico Clínico', ano: 2021, numero: 98 },
+  },
+  {
     id: 'srv-orgao-qprova-0023',
     temaId: 'srv-orgao',
     formato: 'certo-errado',
@@ -1638,24 +1650,5 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     comentario: 'Pelo gabarito, a resposta é B: o fundo integra a estrutura do MPES, e seu conselho reúne integrantes da Instituição, do Poder Executivo e de associações. A norma que institui o fundo não está no caderno, então a alternativa segue a chave oficial. As demais alternativas atribuem ao fundo uma autonomia, uma vinculação ou uma composição do conselho que não correspondem ao gabarito, como a presidência do Procurador-Geral de Justiça e a participação sem direito a voto.',
     fundamento: 'Lei estadual que institui o Fundo Estadual de Reparação de Interesses Difusos Lesados (dispositivo cobrado no enunciado)',
     origem: { banca: 'FGV', orgao: 'Ministério Público do Estado do Espírito Santo', cargo: 'Agente Especializado – Médico', ano: 2026, numero: 19 },
-  },
-  {
-    id: 'srv-orgao-qprova-0142',
-    temaId: 'srv-orgao',
-    formato: 'multipla',
-    estilo: 'fgv',
-    dificuldade: 1,
-    enunciado: 'De acordo com a Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, a investidura em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha o funcionário sofrido em sua capacidade física ou mental, apurada por junta médica oficial, é denominada',
-    alternativas: [
-      'aproveitamento.',
-      'reintegração.',
-      'readmissão.',
-      'readaptação.',
-      'transferência.',
-    ],
-    correta: 3,
-    comentario: 'A readaptação é a investidura do servidor em cargo com atribuições compatíveis com a limitação física ou mental, apurada por junta médica oficial (D). O aproveitamento é o retorno de servidor em disponibilidade, a reintegração é a volta ao cargo após anulação de demissão, a readmissão é o retorno após demissão, e a transferência é a mudança de cargo de mesmo nível. Nenhuma delas tem como base a limitação de saúde do servidor.',
-    fundamento: 'Lei 1.762/1986 (Estatuto dos Servidores Públicos do Estado do Amazonas) (dispositivo cobrado no enunciado)',
-    origem: { banca: 'FGV', orgao: 'Assembleia Legislativa do Estado do Amazonas (ALE-AM)', cargo: 'Analista Legislativo – Médico Clínico Geral', ano: 2025, numero: 35 },
   },
 ];

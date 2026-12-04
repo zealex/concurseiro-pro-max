@@ -1,0 +1,53 @@
+import type { QuestaoTreino } from '../../../types';
+
+/** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
+export const QUESTOES_PROVA_02: QuestaoTreino[] = [
+  {
+    id: 'quim-geral-qprova-0001',
+    temaId: 'quim-geral',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    textoBaseId: 'tx-prova-c028-t6',
+    enunciado: 'Considerando essas informações e sabendo que o número atômico do carbono é igual a 6, julgue os itens que se seguem.\nEntre os produtos da reação química apresentada, podem ser identificadas uma substância iônica e duas substâncias moleculares; entre as substâncias moleculares, uma é polar e, a outra, apolar.',
+    gabaritoCE: false,
+    comentario: 'Errado. Os produtos são K2S, que é iônico, N2 e CO2, que são moleculares. As duas moleculares são apolares: o N2 é uma molécula formada por átomos iguais, e o CO2 é linear, com dipolos de ligação que se cancelam. Como nenhuma das duas é polar, o item está errado ao afirmar que uma delas é polar. A dificuldade está em aplicar a geometria molecular ao CO2.',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 53 },
+  },
+  {
+    id: 'quim-geral-qprova-0002',
+    temaId: 'quim-geral',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    textoBaseId: 'tx-prova-c028-t6',
+    enunciado: 'Considerando essas informações e sabendo que o número atômico do carbono é igual a 6, julgue os itens que se seguem.\nUm átomo neutro do isótopo de carbono-12, no estado fundamental, apresenta, em seu núcleo, 6 prótons e 6 nêutrons; além disso, apresenta 6 elétrons na região extranuclear.',
+    gabaritoCE: true,
+    comentario: 'Certo. O carbono tem número atômico 6, logo um átomo neutro tem 6 prótons e 6 elétrons. O isótopo carbono-12 tem número de massa 12, e 12 − 6 = 6 nêutrons. No estado fundamental, os elétrons ocupam a região extranuclear, como o item afirma. Cada informação é uma conta direta a partir do número atômico e do número de massa.',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 54 },
+  },
+  {
+    id: 'quim-geral-qprova-0003',
+    temaId: 'quim-geral',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    textoBaseId: 'tx-prova-c028-t6',
+    enunciado: 'Considerando essas informações e sabendo que o número atômico do carbono é igual a 6, julgue os itens que se seguem.\nA menor soma de coeficientes estequiométricos inteiros que permitem balancear a equação química apresentada é igual a 8.',
+    gabaritoCE: false,
+    comentario: 'Errado. Balanceando a equação com os menores coeficientes inteiros, obtém-se 2 KNO3 + S + 3 C → K2S + N2 + 3 CO2. A soma é 2 + 1 + 3 + 1 + 1 + 3 = 11, e não 8. Conferindo: K (2 = 2), N (2 = 2), O (6 = 6), S (1 = 1) e C (3 = 3). Por isso o valor afirmado pelo item está errado.',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 55 },
+  },
+  {
+    id: 'quim-geral-qprova-0004',
+    temaId: 'quim-geral',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    textoBaseId: 'tx-prova-c028-t6',
+    enunciado: 'Considerando essas informações e sabendo que o número atômico do carbono é igual a 6, julgue os itens que se seguem.\nO KNO3 é um sal inorgânico resultante da reação de neutralização entre o hidróxido de potássio e o ácido nítrico.',
+    gabaritoCE: true,
+    comentario: 'Certo. O KNO3 é formado pela neutralização entre a base KOH (hidróxido de potássio) e o ácido HNO3 (nítrico): KOH + HNO3 → KNO3 + H2O. É um sal inorgânico, sem carbono na fórmula. O item descreve corretamente a origem do sal que o texto chama de salitre.',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 56 },
+  },
+];

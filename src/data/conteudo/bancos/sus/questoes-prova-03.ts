@@ -3,6 +3,25 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_03: QuestaoTreino[] = [
   {
+    id: 'pnab-qprova-0034',
+    temaId: 'pnab',
+    formato: 'multipla',
+    estilo: 'fepese',
+    dificuldade: 2,
+    enunciado: 'Identifique abaixo as afirmativas verdadeiras ( V ) e as falsas ( F ) acerca da constituição e funcionamento das equipes Multiprofissionais (eMulti) na Atenção Primária à Saúde.\n\n( ) São consideradas eMulti equipes compostas por profissionais de saúde de diferentes áreas de conhecimento que atuam de maneira complementar e integrada às demais equipes da Atenção Primária à Saúde - APS.\n\n( ) Dentre as funções da eMulti estão o atendimento compartilhado entre profissionais e equipes e a oferta de ações de saúde à distância.\n\n( ) Todas as equipes eMulti poderão realizar trabalho colaborativo com as equipes vinculadas, desde que a integração e troca de informações sejam exclusivamente de forma presencial, não sendo permitido trabalho remoto.\n\n( ) As eMulti são classificadas em 3 modalidades de acordo com a carga horária de equipe, vinculação e composição profissional: equipe Multiprofissional Ampliada - eMulti Ampliada; equipe Multiprofissional Complementar - eMulti Complementar; e equipe Multiprofissional Estratégica - eMulti Estratégica.\n\nAssinale a alternativa que indica a sequência correta, de cima para baixo.',
+    alternativas: [
+      'V • V • V • V',
+      'V • V • F • V',
+      'V • F • V • F',
+      'V • F • F • V',
+      'F • V • F • V',
+    ],
+    correta: 1,
+    comentario: 'A sequência correta é V • V • F • V. As duas primeiras afirmativas descrevem as eMulti como equipes multiprofissionais que atuam de forma complementar à APS, com funções que incluem o atendimento compartilhado e ações à distância, conforme a PNAB (Portaria GM/MS 2.436/2017). A terceira é falsa, pois o trabalho colaborativo não se limita ao presencial. A quarta é verdadeira, pois a norma organiza as eMulti em modalidades. Por isso a alternativa B é a correta.',
+    fundamento: 'Portaria GM/MS 2.436/2017 (PNAB), seção das Equipes Multiprofissionais',
+    origem: { banca: 'FEPESE', orgao: 'Prefeitura de Concórdia/SC', cargo: 'Médico Generalista 35h', ano: 2024, numero: 21 },
+  },
+  {
     id: 'pnab-qprova-0035',
     temaId: 'pnab',
     formato: 'multipla',
@@ -2061,23 +2080,5 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
     comentario: 'Pelo gabarito oficial, o item é errado. A Lei 11.107/2005 condiciona o repasse de recursos ao consórcio público a contrato de rateio, instrumento que define a parcela de cada ente consorciado. O item impõe a proporção populacional como critério, e o gabarito não a reconhece. Conferir o texto da lei antes de usar, porque a regra depende do contrato de rateio de cada consórcio. A questão cobra o instrumento de financiamento, e não uma regra de proporção.',
     fundamento: 'Lei 11.107/2005, art. 8º',
     origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 14 },
-  },
-  {
-    id: 'sus-financiamento-qprova-0037',
-    temaId: 'sus-financiamento',
-    formato: 'multipla',
-    estilo: 'cebraspe',
-    dificuldade: 3,
-    enunciado: 'Tendo como referência a Norma Operacional da Assistência à Saúde, assinale a opção que apresenta uma responsabilidade atribuída exclusivamente ao Ministério da Saúde em relação às diretrizes de ações de alta complexidade.',
-    alternativas: [
-      'regulação dos serviços de alta complexidade',
-      'garantia de acesso aos procedimentos de alta complexidade',
-      'controle do cadastro nacional de prestadores de serviços de alta complexidade',
-      'delimitação da área de abrangência dos serviços de alta complexidade.',
-    ],
-    correta: 2,
-    comentario: 'A C está correta, pelo gabarito: o controle do cadastro nacional de prestadores de alta complexidade é a atribuição que a norma reserva ao Ministério da Saúde. Pelo gabarito, as demais alternativas não são atribuições exclusivas do ministério. A norma não é citada por artigo no enunciado, então a conferência fica pendente.',
-    fundamento: 'Norma Operacional da Assistência à Saúde (dispositivo cobrado no enunciado)',
-    origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Estância/SE', cargo: 'Médico – Área: Medicina (Clínico-Geral)', ano: 2021, numero: 24 },
   },
 ];

@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 2170/2917 · descartes: desatualizada 67, anulada 222, duplicada 706, fora-do-escopo 22, imagem 144, ilegivel 5.
+**167 provas no banco** · específicas 5344/5763 · gerais 2276/3129 · descartes: desatualizada 67, anulada 230, duplicada 798, fora-do-escopo 22, imagem 150, ilegivel 5.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -60,8 +60,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C041 | 2024 | Cebraspe | Superior Tribunal de Justiça (STJ) | Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica) | 65/70 | 46/50 | desatualizada 2, anulada 5, imagem 2 |
 | F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | 39/40 | desatualizada 1, anulada 1 |
 | F029 | 2024 | FGV | Assembleia Legislativa de Santa Catarina (ALESC) | Analista Legislativo III – Médico | 38/39 | 39/40 | desatualizada 1, imagem 1 |
-| F030 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico do Trabalho | 42/44 | — | anulada 1, desatualizada 1 |
-| F031 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico | 28/34 | — | anulada 5, desatualizada 1 |
+| F030 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico do Trabalho | 42/44 | 33/36 | anulada 3, desatualizada 1, imagem 1 |
+| F031 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico | 28/34 | 5/46 | anulada 8, desatualizada 1, duplicada 37, imagem 1 |
 | P010 | 2024 | Fundatec | Prefeitura de Monte Castelo/SC | Médico (Clínico Geral) | 30/30 | — |  |
 | P013 | 2024 | FUNDATEC | Prefeitura de Vila Maria/RS | Médico Clínico Geral 20h | 12/13 | — | desatualizada 1 |
 | P030 | 2024 | FEPESE | Prefeitura de Concórdia/SC | Médico Generalista 35h | 15/15 | — |  |
@@ -75,10 +75,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | 18/20 | imagem 1, anulada 1 |
 | C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | 0/20 | imagem 4, duplicada 18, anulada 1 |
 | C044 | 2023 | Cebraspe | Tribunal de Justiça do Espírito Santo (TJ-ES) | Analista Judiciário – Apoio Especializado – Medicina do Trabalho | 40/40 | 76/80 | imagem 2, anulada 2 |
-| F032 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Clínico Geral | 38/40 | — | anulada 1, desatualizada 1 |
-| F033 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Emergencista Adulto | 30/40 | — | duplicada 9, anulada 1 |
-| F034 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Saúde da Família | 30/40 | — | duplicada 9, anulada 1 |
-| F035 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Especialidade Medicina – Clínica Geral | 29/30 | — | anulada 1 |
+| F032 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Clínico Geral | 38/40 | 28/30 | anulada 2, desatualizada 1, imagem 1 |
+| F033 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Emergencista Adulto | 30/40 | 0/30 | duplicada 37, anulada 2, imagem 1 |
+| F034 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Saúde da Família | 30/40 | 0/30 | duplicada 36, anulada 2, imagem 2 |
+| F035 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Especialidade Medicina – Clínica Geral | 29/30 | 40/40 | anulada 1 |
 | F036 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Medicina do Trabalho | 29/30 | — | fora-do-escopo 1 |
 | F037 | 2023 | FGV | Polícia Militar do Acre | 2º Tenente Estagiário da Saúde – Clínico Geral | 24/24 | — |  |
 | F038 | 2023 | FGV | FHEMIG | Médico – Clínica Médica | 22/25 | — | anulada 2, desatualizada 1 |

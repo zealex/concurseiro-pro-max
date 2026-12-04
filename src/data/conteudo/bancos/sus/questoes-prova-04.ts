@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_04: QuestaoTreino[] = [
   {
+    id: 'sus-financiamento-qprova-0037',
+    temaId: 'sus-financiamento',
+    formato: 'multipla',
+    estilo: 'cebraspe',
+    dificuldade: 3,
+    enunciado: 'Tendo como referência a Norma Operacional da Assistência à Saúde, assinale a opção que apresenta uma responsabilidade atribuída exclusivamente ao Ministério da Saúde em relação às diretrizes de ações de alta complexidade.',
+    alternativas: [
+      'regulação dos serviços de alta complexidade',
+      'garantia de acesso aos procedimentos de alta complexidade',
+      'controle do cadastro nacional de prestadores de serviços de alta complexidade',
+      'delimitação da área de abrangência dos serviços de alta complexidade.',
+    ],
+    correta: 2,
+    comentario: 'A C está correta, pelo gabarito: o controle do cadastro nacional de prestadores de alta complexidade é a atribuição que a norma reserva ao Ministério da Saúde. Pelo gabarito, as demais alternativas não são atribuições exclusivas do ministério. A norma não é citada por artigo no enunciado, então a conferência fica pendente.',
+    fundamento: 'Norma Operacional da Assistência à Saúde (dispositivo cobrado no enunciado)',
+    origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Estância/SE', cargo: 'Médico – Área: Medicina (Clínico-Geral)', ano: 2021, numero: 24 },
+  },
+  {
     id: 'sus-financiamento-qprova-0038',
     temaId: 'sus-financiamento',
     formato: 'multipla',
@@ -2063,24 +2081,5 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     comentario: 'Gabarito D. A Lei 9.836/1999 determina que o modelo de atenção à saúde indígena contemple assistência, educação sanitária, saneamento, nutrição, habitação, meio ambiente e demarcação de terras. A alternativa D omite a demarcação de terras ao dizer que ela deve ser excluída, o que a torna incorreta. As demais refletem a lei: atuação complementar de outros entes, descentralização e financiamento pela União com recursos próprios.',
     fundamento: 'Lei 9.836/1999 (arts. 19-A a 19-E da Lei 8.080/1990)',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Foz do Iguaçu/PR', cargo: 'Médico Legista', ano: 2019, numero: 25 },
-  },
-  {
-    id: 'sus-politicas-qprova-0110',
-    temaId: 'sus-politicas',
-    formato: 'multipla',
-    estilo: 'fundatec',
-    dificuldade: 1,
-    enunciado: 'O Subsistema de Atendimento e Internação Domiciliar, no âmbito do Sistema Único de Saúde, estabelece que essas ações só poderão ser realizadas por indicação _____________________, com expressa concordância ____________________ e de ________________. Assinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.',
-    alternativas: [
-      'médica – do paciente – sua família',
-      'de fisioterapeuta – do responsável pelo paciente menor – sua família',
-      'da comissão municipal de saúde – do paciente – sua família',
-      'de fisioterapeuta – da comissão municipal de saúde – responsável pelo paciente',
-      'da comissão municipal de saúde – da secretaria municipal de saúde – paciente capaz',
-    ],
-    correta: 0,
-    comentario: 'Gabarito A. A internação domiciliar no SUS, regulada pela Lei 10.424/2002, exige indicação médica e a expressa concordância do paciente e de sua família. As demais alternativas trocam o profissional que indica, por fisioterapeuta ou comissão, ou excluem a família, o que contraria a exigência legal de que a indicação seja médica.',
-    fundamento: 'Lei 10.424/2002 (atendimento e internação domiciliares no SUS)',
-    origem: { banca: 'Fundatec', orgao: 'Prefeitura de Foz do Iguaçu/PR', cargo: 'Médico Legista', ano: 2019, numero: 26 },
   },
 ];
