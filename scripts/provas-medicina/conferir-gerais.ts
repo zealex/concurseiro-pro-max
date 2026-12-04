@@ -102,7 +102,12 @@ function main(): void {
     const presentes = new Set(nums);
     const buracos: number[] = [];
     for (let n = 1; n <= max; n++) if (!presentes.has(n)) buracos.push(n);
-    if (buracos.length) erros.push(`números ausentes (transcreva ou marque descarte): ${buracos.join(', ')}`);
+    // Buraco dentro da faixa das gerais é erro. Depois dela, são específicas que não entram nesta rodada: só aviso.
+    const maxGerais = Math.max(0, ...prova.questoes.filter((x) => x.parte === 'geral').map((x) => x.numero));
+    const buracosGerais = buracos.filter((n) => n <= maxGerais);
+    const buracosEspecificos = buracos.filter((n) => n > maxGerais);
+    if (buracosGerais.length) erros.push(`números ausentes nas gerais (transcreva ou marque descarte): ${buracosGerais.join(', ')}`);
+    if (buracosEspecificos.length) avisos.push(`específicas fora desta rodada, não transcritas: ${buracosEspecificos.join(', ')}`);
 
     // Textos.
     const usados = new Set(ger.questoes.map((q) => q.textoId).filter(Boolean));

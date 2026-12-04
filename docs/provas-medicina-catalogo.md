@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 2422/3342 · descartes: desatualizada 67, anulada 233, duplicada 857, fora-do-escopo 22, imagem 154, ilegivel 6.
+**167 provas no banco** · específicas 5344/5763 · gerais 2687/3617 · descartes: desatualizada 67, anulada 236, duplicada 857, fora-do-escopo 22, imagem 160, ilegivel 7.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F008 | 2026 | FGV | EBSERH | Médico – Medicina do Trabalho | 26/45 | 0/15 | duplicada 30, fora-do-escopo 3, anulada 1 |
 | F009 | 2026 | FGV | EBSERH | Médico – Medicina Preventiva e Social | 29/45 | 1/15 | duplicada 29, desatualizada 1 |
 | F010 | 2026 | FGV | AMAZUL (Amazônia Azul Tecnologias de Defesa S.A.) | Analista em Desenvolvimento de Tecnologia Nuclear e Defesa – Médico do Trabalho | 23/30 | 30/30 | fora-do-escopo 6, desatualizada 1 |
-| P026 | 2026 | FEPESE | Prefeitura de Caxambu do Sul/SC | Médico ESF (S09) | 10/10 | — |  |
+| P026 | 2026 | FEPESE | Prefeitura de Caxambu do Sul/SC | Médico ESF (S09) | 10/10 | 15/15 |  |
 | P040 | 2026 | AMEOSC | Prefeitura de São João do Oeste/SC | Médico da Estratégia de Saúde da Família | 20/20 | — |  |
 | P080 | 2026 | CPCON/UEPB | Prefeitura de Cuité/PB | Médico Clínico Geral | 15/15 | — |  |
 | P083 | 2026 | Instituto ACCESS | Prefeitura de Contagem/MG | Médico Clínico Geral - 20hs | 25/25 | — |  |
@@ -36,10 +36,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P004 | 2025 | Fundatec | Prefeitura de Agudo/RS | Médico Clínico Geral | 11/13 | 26/27 | anulada 2, imagem 1 |
 | P005 | 2025 | Fundatec | Prefeitura de Porto Mauá/RS | Médico Clínico Geral | 9/10 | 29/30 | anulada 1, imagem 1 |
 | P006 | 2025 | Fundatec | Prefeitura de Xangri-Lá/RS | Médico Clínico Geral | 18/20 | 36/40 | anulada 3, ilegivel 1, imagem 2 |
-| P007 | 2025 | Fundatec | Prefeitura de Bento Gonçalves/RS | Médico Generalista | 10/10 | — |  |
-| P027 | 2025 | FEPESE | Prefeitura de Brusque/SC | Médico Clínico Geral | 19/19 | — |  |
-| P028 | 2025 | FEPESE | Prefeitura de Campos Novos/SC | Médico Clínico Geral | 18/18 | — |  |
-| P029 | 2025 | FEPESE | Prefeitura de Cunha Porã/SC | Médico ESF | 20/20 | — |  |
+| P007 | 2025 | Fundatec | Prefeitura de Bento Gonçalves/RS | Médico Generalista | 10/10 | 30/30 |  |
+| P027 | 2025 | FEPESE | Prefeitura de Brusque/SC | Médico Clínico Geral | 19/19 | 18/20 | anulada 2 |
+| P028 | 2025 | FEPESE | Prefeitura de Campos Novos/SC | Médico Clínico Geral | 18/18 | 20/20 |  |
+| P029 | 2025 | FEPESE | Prefeitura de Cunha Porã/SC | Médico ESF | 20/20 | 20/20 |  |
 | P038 | 2025 | AMEOSC | Prefeitura de São Miguel do Oeste/SC | Médico Clínico Geral | 13/14 | — | anulada 1 |
 | P041 | 2025 | AMEOSC | Prefeitura Municipal de São José do Cedro/SC | Médico ESF | 14/14 | — |  |
 | P043 | 2025 | FAU/Unicentro | Prefeitura Municipal de Porto Barreiro/PR | Médico Clínico Geral I | 19/20 | — | desatualizada 1 |
@@ -62,10 +62,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F029 | 2024 | FGV | Assembleia Legislativa de Santa Catarina (ALESC) | Analista Legislativo III – Médico | 38/39 | 39/40 | desatualizada 1, imagem 1 |
 | F030 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico do Trabalho | 42/44 | 33/36 | anulada 3, desatualizada 1, imagem 1 |
 | F031 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico | 28/34 | 5/46 | anulada 8, desatualizada 1, duplicada 37, imagem 1 |
-| P010 | 2024 | Fundatec | Prefeitura de Monte Castelo/SC | Médico (Clínico Geral) | 30/30 | — |  |
-| P013 | 2024 | FUNDATEC | Prefeitura de Vila Maria/RS | Médico Clínico Geral 20h | 12/13 | — | desatualizada 1 |
-| P030 | 2024 | FEPESE | Prefeitura de Concórdia/SC | Médico Generalista 35h | 15/15 | — |  |
-| P031 | 2024 | FEPESE | Prefeitura de Caçador/SC | Médico ESF | 8/8 | — |  |
+| P010 | 2024 | Fundatec | Prefeitura de Monte Castelo/SC | Médico (Clínico Geral) | 30/30 | 20/20 |  |
+| P013 | 2024 | FUNDATEC | Prefeitura de Vila Maria/RS | Médico Clínico Geral 20h | 12/13 | 25/27 | desatualizada 1, imagem 2 |
+| P030 | 2024 | FEPESE | Prefeitura de Concórdia/SC | Médico Generalista 35h | 15/15 | 20/20 |  |
+| P031 | 2024 | FEPESE | Prefeitura de Caçador/SC | Médico ESF | 8/8 | 20/20 |  |
 | P035 | 2024 | FURB | Prefeitura de Florianópolis/SC | Médico de Família e Comunidade | 30/38 | — | anulada 5, desatualizada 2, imagem 1 |
 | P045 | 2024 | FAU/Unicentro | Prefeitura Municipal de Prudentópolis/PR | Médico Clínico Geral | 20/20 | — |  |
 | P062 | 2024 | INAZ do Pará | Prefeitura de Capão Alto/SC | Médico Clínico Geral | 20/20 | — |  |
@@ -83,9 +83,9 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F037 | 2023 | FGV | Polícia Militar do Acre | 2º Tenente Estagiário da Saúde – Clínico Geral | 24/24 | 36/36 |  |
 | F038 | 2023 | FGV | FHEMIG | Médico – Clínica Médica | 22/25 | 19/20 | anulada 3, desatualizada 1 |
 | F039 | 2023 | FGV | Fundação Hospitalar do Estado de Minas Gerais (FHEMIG) | Médico (MED) – Medicina de Emergência (Nível III) | 18/25 | 0/20 | duplicada 26, anulada 1 |
-| P011 | 2023 | FUNDATEC | Prefeitura de Casca/RS | Médico Clínico Geral | 11/11 | — |  |
-| P024 | 2023 | Objetiva Concursos | Prefeitura de Lavras do Sul/RS | Médico Clínico Geral | 14/14 | — |  |
-| P025 | 2023 | Objetiva Concursos | Prefeitura de Diamante D'Oeste/PR | Médico Clínico Geral | 10/10 | — |  |
+| P011 | 2023 | FUNDATEC | Prefeitura de Casca/RS | Médico Clínico Geral | 11/11 | 26/29 | imagem 3 |
+| P024 | 2023 | Objetiva Concursos | Prefeitura de Lavras do Sul/RS | Médico Clínico Geral | 14/14 | 23/24 | anulada 1 |
+| P025 | 2023 | Objetiva Concursos | Prefeitura de Diamante D'Oeste/PR | Médico Clínico Geral | 10/10 | 28/30 | imagem 1, ilegivel 1 |
 | P032 | 2023 | FEPESE | Prefeitura de Balneário Camboriú/SC | Médico Clínico Geral | 28/30 | — | anulada 1, ilegivel 1 |
 | P037 | 2023 | FURB | Prefeitura de Blumenau/SC | Médico Clínico Geral | 14/18 | — | anulada 4 |
 | P059 | 2023 | IESES | Prefeitura de Gaspar/SC | Médico Clínico Geral (ESF) | 20/20 | — |  |
