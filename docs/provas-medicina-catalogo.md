@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 1795/2475 · descartes: desatualizada 67, anulada 215, duplicada 668, fora-do-escopo 22, imagem 122, ilegivel 5.
+**167 provas no banco** · específicas 5344/5763 · gerais 1962/2702 · descartes: desatualizada 67, anulada 221, duplicada 706, fora-do-escopo 22, imagem 138, ilegivel 5.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -31,8 +31,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C052 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Medicina do Trabalho) | 68/70 | 0/50 | anulada 2, duplicada 50 |
 | F013 | 2025 | FGV | Assembleia Legislativa do Estado do Amazonas (ALE-AM) | Analista Legislativo – Médico Clínico Geral | 40/40 | 38/40 | imagem 1, anulada 1 |
 | F017 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Clínica Médica | 34/40 | 39/40 | desatualizada 2, imagem 4, anulada 1 |
-| F018 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Perito em Medicina do Trabalho | 33/35 | — | anulada 1, ilegivel 1 |
-| F019 | 2025 | FGV | TRT da 24ª Região | Analista Judiciário – Área Apoio Especializado – Medicina | 29/30 | — | imagem 1 |
+| F018 | 2025 | FGV | Ministério Público da União (MPU) | Analista do MPU – Perito em Medicina do Trabalho | 33/35 | 6/45 | anulada 2, ilegivel 1, duplicada 38 |
+| F019 | 2025 | FGV | TRT da 24ª Região | Analista Judiciário – Área Apoio Especializado – Medicina | 29/30 | 28/30 | imagem 2, anulada 1 |
 | P004 | 2025 | Fundatec | Prefeitura de Agudo/RS | Médico Clínico Geral | 11/13 | — | anulada 2 |
 | P005 | 2025 | Fundatec | Prefeitura de Porto Mauá/RS | Médico Clínico Geral | 9/10 | — | anulada 1 |
 | P006 | 2025 | Fundatec | Prefeitura de Xangri-Lá/RS | Médico Clínico Geral | 18/20 | — | anulada 2 |
@@ -138,11 +138,11 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | 28/30 | imagem 2, desatualizada 1, anulada 2 |
 | C013 | 2016 | Cebraspe | Fundação Universidade de Brasília (UnB) | Médico – Área: Clínica | 68/70 | 50/50 | imagem 2 |
 | C038 | 2016 | Cebraspe | Secretaria de Defesa Social de Pernambuco | Médico Legista | 62/70 | 30/30 | anulada 8 |
-| F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | — | anulada 1, desatualizada 3, fora-do-escopo 4 |
-| F021 | 2016 | FGV | Prefeitura de Paulínia/SP | Médico Plantonista (Clínico) | 31/38 | — | imagem 4, desatualizada 3 |
+| F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | 26/30 | anulada 3, desatualizada 3, fora-do-escopo 4, imagem 2 |
+| F021 | 2016 | FGV | Prefeitura de Paulínia/SP | Médico Plantonista (Clínico) | 31/38 | 19/22 | imagem 5, desatualizada 3, anulada 2 |
 | C048 | 2015 | Cebraspe | Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Médica) | 55/60 | 48/50 | imagem 3, desatualizada 1, anulada 3 |
-| F022 | 2015 | FGV | Tribunal de Justiça do Piauí (TJPI) | Analista Judiciário – Apoio Especializado – Médico | 37/40 | — | anulada 2, desatualizada 1 |
-| F023 | 2015 | FGV | Tribunal de Contas do Estado de Sergipe (TCE-SE) | Médico | 27/30 | — | desatualizada 3 |
+| F022 | 2015 | FGV | Tribunal de Justiça do Piauí (TJPI) | Analista Judiciário – Apoio Especializado – Médico | 37/40 | 53/60 | anulada 2, desatualizada 1, imagem 7 |
+| F023 | 2015 | FGV | Tribunal de Contas do Estado de Sergipe (TCE-SE) | Médico | 27/30 | 35/40 | desatualizada 3, imagem 5 |
 | F024 | 2015 | FGV | Tribunal de Justiça de Santa Catarina (TJSC) | Médico | 36/40 | — | imagem 1, desatualizada 3 |
 | F025 | 2015 | FGV | Tribunal de Justiça do Estado da Bahia (TJBA) | Analista Judiciário – Área de Apoio Especializado – Medicina | 27/30 | — | anulada 1, desatualizada 2 |
 | F026 | 2014 | FGV | Tribunal de Justiça do Estado de Goiás (TJGO) | Analista Judiciário – Área Especializada – Médico Clínico | 22/25 | — | anulada 2, desatualizada 1 |

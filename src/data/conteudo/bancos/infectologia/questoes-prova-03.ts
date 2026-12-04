@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_03: QuestaoTreino[] = [
   {
+    id: 'cm-infecto-qprova-0088',
+    temaId: 'cm-infecto',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'Sobre a síndrome de reconstituição imune (SRI) no paciente com síndrome da imunodeficiência adquirida (SIDA), é correto afirmar que:',
+    alternativas: [
+      'geralmente acontece na primeira semana após alteração do tratamento antirretroviral;',
+      'pacientes com baixa queda da carga viral com o tratamento estão sob maior risco de ocorrência da SRI;',
+      'a SRI se caracteriza apenas pela exacerbação das manifestações infecciosas oportunistas relacionadas à SIDA;',
+      'pacientes com menor CD4 no momento de ajuste do tratamento estão sob maior risco de ocorrência da SRI;',
+      'pacientes com falha terapêutica em relação à terapia antirretroviral estão sob maior risco de desenvolvimento da SRI.',
+    ],
+    correta: 3,
+    comentario: 'A síndrome de reconstituição imune ocorre quando a recuperação imunológica desencadeia resposta inflamatória exagerada a infecções ou antígenos antes subclínicos. O principal fator de risco é o CD4 muito baixo no início do tratamento antirretroviral, porque há maior margem para a recuperação. A alternativa A restringe o tempo a uma semana, quando a SRI costuma surgir nas primeiras semanas a meses. A B descreve falha terapêutica, e não risco de SRI. A C diz que a SRI é apenas exacerbação de infecções, quando também há reações inflamatórias sem infecção ativa.',
+    origem: { banca: 'FGV', orgao: 'Tribunal de Justiça de Sergipe', cargo: 'Analista Judiciário – Especialidade Medicina – Clínica Geral', ano: 2023, numero: 55 },
+  },
+  {
     id: 'cm-infecto-qprova-0089',
     temaId: 'cm-infecto',
     formato: 'multipla',
@@ -1748,23 +1766,5 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
     correta: 3,
     comentario: 'Pelo Guia de Vigilância do MS, a certeza diagnóstica vem da identificação do animal; na prática, o diagnóstico é clínico-epidemiológico (I correta). O veneno botrópico tem ações proteolítica, coagulante e hemorrágica (III correta). A II inverte a ordem: o botrópico responde pela grande maioria dos acidentes ofídicos no Brasil, e o crotálico vem em segundo lugar.',
     origem: { banca: 'FGV', orgao: 'Prefeitura de São José dos Campos/SP', cargo: 'Médico Clínico Geral', ano: 2023, numero: 69 },
-  },
-  {
-    id: 'cm-zoonoses-qprova-0016',
-    temaId: 'cm-zoonoses',
-    formato: 'multipla',
-    estilo: 'fgv',
-    dificuldade: 2,
-    enunciado: 'Paciente de 15 anos, masculino, sem comorbidades, admitido no pronto socorro após picada de animal desconhecido no pé direito há cerca de 4 horas, enquanto calçava sapatos. Refere dor local intensa e sensação de dormência, 2 episódios de vômitos, sudorese profusa e febre aferida em domicílio de 38°. Ao exame físico, em mal estado geral, febril, sonolento, hipocorado 2+/4, com frequência cardíaca de 45 batimentos por minuto, pressão arterial de 60x30 mmHg, dispneico, com frequência respiratória de 30 incursões respiratórias por minuto, ausculta pulmonar com estertores bilaterais difusos. O caso é sugestivo do seguinte tipo de acidente com animal peçonhento:',
-    alternativas: [
-      'acidente botrópico.',
-      'acidente escorpiônico.',
-      'acidente por himenóptero.',
-      'acidente laquético.',
-      'acidente lepidóptero.',
-    ],
-    correta: 1,
-    comentario: 'Dor local, parestesia, vômitos, sudorese, bradicardia, hipotensão e edema agudo de pulmão após picada no pé, com sinais de cardiotoxicidade, são sugestivos de acidente escorpiônico (B), pelo efeito das toxinas do escorpião sobre o miocárdio e o sistema nervoso. O botrópico (A) causa sobretudo dor, edema e sangramento locais. O himenóptero (C) se caracteriza por reação alérgica, o laquético (D) por sangramento e choque, e o lepidóptero (E) por urticária e lesões cutâneas.',
-    origem: { banca: 'FGV', orgao: 'Prefeitura de São José dos Campos/SP', cargo: 'Médico Emergencista Adulto', ano: 2023, numero: 66 },
   },
 ];

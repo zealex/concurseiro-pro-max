@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_04: QuestaoTreino[] = [
   {
+    id: 'cm-zoonoses-qprova-0016',
+    temaId: 'cm-zoonoses',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'Paciente de 15 anos, masculino, sem comorbidades, admitido no pronto socorro após picada de animal desconhecido no pé direito há cerca de 4 horas, enquanto calçava sapatos. Refere dor local intensa e sensação de dormência, 2 episódios de vômitos, sudorese profusa e febre aferida em domicílio de 38°. Ao exame físico, em mal estado geral, febril, sonolento, hipocorado 2+/4, com frequência cardíaca de 45 batimentos por minuto, pressão arterial de 60x30 mmHg, dispneico, com frequência respiratória de 30 incursões respiratórias por minuto, ausculta pulmonar com estertores bilaterais difusos. O caso é sugestivo do seguinte tipo de acidente com animal peçonhento:',
+    alternativas: [
+      'acidente botrópico.',
+      'acidente escorpiônico.',
+      'acidente por himenóptero.',
+      'acidente laquético.',
+      'acidente lepidóptero.',
+    ],
+    correta: 1,
+    comentario: 'Dor local, parestesia, vômitos, sudorese, bradicardia, hipotensão e edema agudo de pulmão após picada no pé, com sinais de cardiotoxicidade, são sugestivos de acidente escorpiônico (B), pelo efeito das toxinas do escorpião sobre o miocárdio e o sistema nervoso. O botrópico (A) causa sobretudo dor, edema e sangramento locais. O himenóptero (C) se caracteriza por reação alérgica, o laquético (D) por sangramento e choque, e o lepidóptero (E) por urticária e lesões cutâneas.',
+    origem: { banca: 'FGV', orgao: 'Prefeitura de São José dos Campos/SP', cargo: 'Médico Emergencista Adulto', ano: 2023, numero: 66 },
+  },
+  {
     id: 'cm-zoonoses-qprova-0017',
     temaId: 'cm-zoonoses',
     formato: 'multipla',
