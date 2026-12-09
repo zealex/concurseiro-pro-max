@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 3567/4588 · descartes: desatualizada 68, anulada 267, duplicada 865, fora-do-escopo 25, imagem 192, ilegivel 7, gabarito-contestado 16.
+**167 provas no banco** · específicas 5344/5763 · gerais 3765/4804 · descartes: desatualizada 68, anulada 272, duplicada 865, fora-do-escopo 25, imagem 199, ilegivel 7, gabarito-contestado 22.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -148,17 +148,17 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F026 | 2014 | FGV | Tribunal de Justiça do Estado de Goiás (TJGO) | Analista Judiciário – Área Especializada – Médico Clínico | 22/25 | 25/25 | anulada 2, desatualizada 1 |
 | F027 | 2014 | FGV | Câmara Municipal do Recife/PE | Médico | 28/30 | 39/40 | anulada 2, imagem 1 |
 | P117 | 2022 | METROCAPITAL Soluções | Prefeitura Municipal de Nova Odessa/SP | Médico Clínico Geral Mensalista | 19/20 | 16/20 | desatualizada 1, imagem 3, gabarito-contestado 1 |
-| P153 | 2026 | FUNDATEC | IPE Prev/RS | Perito e Auditor Médico | 19/20 | — | ilegivel 1 |
+| P153 | 2026 | FUNDATEC | IPE Prev/RS | Perito e Auditor Médico | 19/20 | 37/40 | ilegivel 1, imagem 1, anulada 2 |
 | P124 | 2025 | Instituto Ágata | Prefeitura de Terra Santa/PA | Médico Clínico Geral | 10/10 | 20/20 |  |
 | P126 | 2025 | FUNDATEC | Instituto Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 28/30 | 28/30 | anulada 4 |
 | P131 | 2024 | Avança SP | Prefeitura de Caieiras/SP | Médico Legista | 25/25 | 23/25 | imagem 2 |
-| P162 | 2021 | UEG | Prefeitura de Ceres/GO | Médico Perito | 5/5 | — |  |
+| P162 | 2021 | UEG | Prefeitura de Ceres/GO | Médico Perito | 5/5 | 23/25 | gabarito-contestado 1, imagem 1 |
 | P143 | 2019 | Fundatec | Prefeitura de Foz do Iguaçu/PR | Médico Legista | 33/34 | 12/16 | anulada 1, gabarito-contestado 1, imagem 3 |
 | P136 | 2018 | NUCEPE (Uespi) | Polícia Civil do Piauí | Perito Médico Legista de 3ª Classe (Médico Legista) | 24/30 | 25/30 | anulada 8, imagem 2, gabarito-contestado 1 |
-| P148 | 2017 | Fundatec | Instituto-Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 23/25 | — | anulada 2 |
-| P157 | 2017 | IBEG | Instituto de Previdência dos Servidores Públicos de Viana/ES (IPREVI) | Médico Perito Previdenciário | 12/14 | — | imagem 2 |
+| P148 | 2017 | Fundatec | Instituto-Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 23/25 | 36/40 | anulada 4, gabarito-contestado 1, imagem 1 |
+| P157 | 2017 | IBEG | Instituto de Previdência dos Servidores Públicos de Viana/ES (IPREVI) | Médico Perito Previdenciário | 12/14 | 20/26 | imagem 6, gabarito-contestado 2 |
 | P147 | 2014 | FUNCAB | Secretaria de Estado da Segurança Pública de Sergipe (SSP/SE) | Perito Médico-Legal (3ª classe) | 15/16 | 28/30 | desatualizada 1, anulada 2 |
-| P158 | 2014 | FUNCAB | Instituto de Previdência dos Servidores do Estado do Espírito Santo (IPAJM/ES) | Médico Perito | 24/25 | — | anulada 1 |
+| P158 | 2014 | FUNCAB | Instituto de Previdência dos Servidores do Estado do Espírito Santo (IPAJM/ES) | Médico Perito | 24/25 | 53/55 | anulada 1, gabarito-contestado 2 |
 | P129 | 2013 | MAKIYAMA | Prefeitura de Jundiaí/SP | Médico Legista | 18/18 | 10/11 | desatualizada 1 |
 | P138 | 2013 | IBFC | Ministério Público do Estado de São Paulo | Analista de Promotoria I (Área da Saúde – Médico Legista) | 34/35 | 14/15 | anulada 1, gabarito-contestado 1 |
 | P139 | 2013 | FUMARC | Polícia Civil de Minas Gerais | Médico Legista | 44/50 | 9/10 | desatualizada 1, fora-do-escopo 5, gabarito-contestado 1 |
@@ -171,7 +171,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P191 | 2026 | ACCESS | Universidade Federal da Fronteira Sul (UFFS) | Médico - Área: Medicina do Trabalho | 30/30 | — |  |
 | P185 | 2024 | FEPESE | Prefeitura de Mafra/SC | Médico do Trabalho (S19) | 24/24 | — |  |
 | P194 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico do Trabalho | 10/10 | 19/30 | duplicada 8, imagem 3 |
-| P164 | 2019 | FADESP | Prefeitura Municipal de Marabá/PA | Médico Perito | 19/19 | — |  |
+| P164 | 2019 | FADESP | Prefeitura Municipal de Marabá/PA | Médico Perito | 19/19 | 29/30 | anulada 1 |
 | P169 | 2016 | IBFC | Prefeitura de Várzea Grande/MT | Perito (perícia médica) | 18/19 | — | desatualizada 1 |
 | P174 | 2015 | IPAD | Prefeitura do Recife | Médico Perito | 36/36 | — |  |
 

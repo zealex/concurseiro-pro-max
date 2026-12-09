@@ -3,6 +3,23 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'reg-sc-historia-qprova-0005',
+    temaId: 'reg-sc-historia',
+    formato: 'multipla',
+    dificuldade: 1,
+    enunciado: 'A história de Santa Catarina apresenta conflitos associados a disputas de terra, organização sociopolítica e resistência de grupos locais, como evidenciado na Guerra do Contestado, na participação catarinense na Revolução Federalista e nos episódios envolvendo populações indígenas diante da expansão colonial. Considerando esses processos, qual alternativa apresenta a característica comum a esses conflitos?',
+    alternativas: [
+      'A inexistência de disputas sociais de relevância, limitando-se os conflitos a procedimentos administrativos internos.',
+      'O surgimento de conflitos exclusivamente militares, sem relação com disputas de terra ou transformações sociais.',
+      'A combinação entre disputas territoriais, resistência de grupos locais e confrontos motivados por projetos políticos e socioeconômicos distintos.',
+      'A ocorrência de tensões restritas a divergências comerciais, sem impactos sobre populações rurais ou povos indígenas.',
+      'A predominância de conflitos exclusivamente entre Estados estrangeiros pelo controle da totalidade do território catarinense.',
+    ],
+    correta: 2,
+    comentario: 'A Guerra do Contestado (1912–1916) envolveu disputas por terra e a resistência de populações locais, a Revolução Federalista (1893–1895) teve forte presença catarinense, e a expansão colonial afetou povos indígenas. A alternativa C reúne esses elementos: disputas territoriais, resistência local e confrontos motivados por projetos distintos. As demais negam a existência desses conflitos ou os reduzem a um único tipo, militar ou comercial.',
+    origem: { banca: 'AMAUC', orgao: 'Prefeitura de Alto Bela Vista/SC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 11 },
+  },
+  {
     id: 'reg-sc-historia-qprova-0006',
     temaId: 'reg-sc-historia',
     formato: 'multipla',

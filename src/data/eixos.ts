@@ -548,6 +548,7 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'lg-saneamento-compesa', nome: 'Saneamento: normas e regulamento da Compesa' },
       { id: 'lg-acao-civil-publica', nome: 'Ação civil pública e tutela coletiva (Lei 7.347/1985, CDC)' },
       { id: 'lg-processo-eletronico', nome: 'Processo judicial eletrônico (Lei 11.419/2006)' },
+      { id: 'lg-educacao-ldb', nome: 'Educação: LDB (Lei 9.394/1996) e competências dos entes' },
       { id: 'lg-cpc-pericia', nome: 'Código de Processo Civil: prova pericial e interdição' },
       { id: 'lg-loas', nome: 'Assistência social: LOAS (Lei 8.742/1993) e BPC' },
       { id: 'lg-seguranca-informacao', nome: 'Legislação de segurança da informação e crimes cibernéticos' },
