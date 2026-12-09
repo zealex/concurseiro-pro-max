@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 2687/3617 · descartes: desatualizada 67, anulada 236, duplicada 857, fora-do-escopo 22, imagem 160, ilegivel 7.
+**167 provas no banco** · específicas 5344/5763 · gerais 2910/3869 · descartes: desatualizada 67, anulada 252, duplicada 865, fora-do-escopo 22, imagem 165, ilegivel 7.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F009 | 2026 | FGV | EBSERH | Médico – Medicina Preventiva e Social | 29/45 | 1/15 | duplicada 29, desatualizada 1 |
 | F010 | 2026 | FGV | AMAZUL (Amazônia Azul Tecnologias de Defesa S.A.) | Analista em Desenvolvimento de Tecnologia Nuclear e Defesa – Médico do Trabalho | 23/30 | 30/30 | fora-do-escopo 6, desatualizada 1 |
 | P026 | 2026 | FEPESE | Prefeitura de Caxambu do Sul/SC | Médico ESF (S09) | 10/10 | 15/15 |  |
-| P040 | 2026 | AMEOSC | Prefeitura de São João do Oeste/SC | Médico da Estratégia de Saúde da Família | 20/20 | — |  |
+| P040 | 2026 | AMEOSC | Prefeitura de São João do Oeste/SC | Médico da Estratégia de Saúde da Família | 20/20 | 15/15 |  |
 | P080 | 2026 | CPCON/UEPB | Prefeitura de Cuité/PB | Médico Clínico Geral | 15/15 | — |  |
 | P083 | 2026 | Instituto ACCESS | Prefeitura de Contagem/MG | Médico Clínico Geral - 20hs | 25/25 | — |  |
 | P091 | 2026 | Fundatec | GHC (Grupo Hospitalar Conceição/RS) | Médico (Medicina da Família e Comunidade) | 38/40 | — | anulada 1, imagem 1 |
@@ -40,12 +40,12 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P027 | 2025 | FEPESE | Prefeitura de Brusque/SC | Médico Clínico Geral | 19/19 | 18/20 | anulada 2 |
 | P028 | 2025 | FEPESE | Prefeitura de Campos Novos/SC | Médico Clínico Geral | 18/18 | 20/20 |  |
 | P029 | 2025 | FEPESE | Prefeitura de Cunha Porã/SC | Médico ESF | 20/20 | 20/20 |  |
-| P038 | 2025 | AMEOSC | Prefeitura de São Miguel do Oeste/SC | Médico Clínico Geral | 13/14 | — | anulada 1 |
-| P041 | 2025 | AMEOSC | Prefeitura Municipal de São José do Cedro/SC | Médico ESF | 14/14 | — |  |
-| P043 | 2025 | FAU/Unicentro | Prefeitura Municipal de Porto Barreiro/PR | Médico Clínico Geral I | 19/20 | — | desatualizada 1 |
-| P044 | 2025 | FAU/Unicentro | Prefeitura Municipal de Céu Azul/PR | Médico E.S.F. | 20/20 | — |  |
-| P049 | 2025 | AMAUC | Prefeitura de Alto Bela Vista/SC | Médico Clínico Geral | 20/20 | — |  |
-| P051 | 2025 | UNESC | Prefeitura de Morro da Fumaça/SC | Médico Clínico Geral | 20/20 | — |  |
+| P038 | 2025 | AMEOSC | Prefeitura de São Miguel do Oeste/SC | Médico Clínico Geral | 13/14 | 6/6 | anulada 1 |
+| P041 | 2025 | AMEOSC | Prefeitura Municipal de São José do Cedro/SC | Médico ESF | 14/14 | 6/6 |  |
+| P043 | 2025 | FAU/Unicentro | Prefeitura Municipal de Porto Barreiro/PR | Médico Clínico Geral I | 19/20 | 15/20 | desatualizada 1, anulada 5 |
+| P044 | 2025 | FAU/Unicentro | Prefeitura Municipal de Céu Azul/PR | Médico E.S.F. | 20/20 | 18/20 | anulada 2 |
+| P049 | 2025 | AMAUC | Prefeitura de Alto Bela Vista/SC | Médico Clínico Geral | 20/20 | 20/20 |  |
+| P051 | 2025 | UNESC | Prefeitura de Morro da Fumaça/SC | Médico Clínico Geral | 20/20 | 18/20 | anulada 2 |
 | P061 | 2025 | Instituto Evo | Prefeitura de Romelândia/SC | Médico Clínico Geral | 8/10 | — | anulada 2 |
 | P067 | 2025 | VUNESP | Prefeitura de Sorocaba/SP | Médico I – Clínico Geral | 29/30 | — | imagem 1 |
 | P107 | 2025 | FACAPE | Prefeitura de Afrânio/PE | Médico PSF | 10/10 | — |  |
@@ -66,8 +66,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P013 | 2024 | FUNDATEC | Prefeitura de Vila Maria/RS | Médico Clínico Geral 20h | 12/13 | 25/27 | desatualizada 1, imagem 2 |
 | P030 | 2024 | FEPESE | Prefeitura de Concórdia/SC | Médico Generalista 35h | 15/15 | 20/20 |  |
 | P031 | 2024 | FEPESE | Prefeitura de Caçador/SC | Médico ESF | 8/8 | 20/20 |  |
-| P035 | 2024 | FURB | Prefeitura de Florianópolis/SC | Médico de Família e Comunidade | 30/38 | — | anulada 5, desatualizada 2, imagem 1 |
-| P045 | 2024 | FAU/Unicentro | Prefeitura Municipal de Prudentópolis/PR | Médico Clínico Geral | 20/20 | — |  |
+| P035 | 2024 | FURB | Prefeitura de Florianópolis/SC | Médico de Família e Comunidade | 30/38 | 38/40 | anulada 6, desatualizada 2, imagem 2 |
+| P045 | 2024 | FAU/Unicentro | Prefeitura Municipal de Prudentópolis/PR | Médico Clínico Geral | 20/20 | 30/30 |  |
 | P062 | 2024 | INAZ do Pará | Prefeitura de Capão Alto/SC | Médico Clínico Geral | 20/20 | — |  |
 | P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | — |  |
 | C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | 48/50 | desatualizada 1, anulada 2 |
@@ -86,8 +86,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P011 | 2023 | FUNDATEC | Prefeitura de Casca/RS | Médico Clínico Geral | 11/11 | 26/29 | imagem 3 |
 | P024 | 2023 | Objetiva Concursos | Prefeitura de Lavras do Sul/RS | Médico Clínico Geral | 14/14 | 23/24 | anulada 1 |
 | P025 | 2023 | Objetiva Concursos | Prefeitura de Diamante D'Oeste/PR | Médico Clínico Geral | 10/10 | 28/30 | imagem 1, ilegivel 1 |
-| P032 | 2023 | FEPESE | Prefeitura de Balneário Camboriú/SC | Médico Clínico Geral | 28/30 | — | anulada 1, ilegivel 1 |
-| P037 | 2023 | FURB | Prefeitura de Blumenau/SC | Médico Clínico Geral | 14/18 | — | anulada 4 |
+| P032 | 2023 | FEPESE | Prefeitura de Balneário Camboriú/SC | Médico Clínico Geral | 28/30 | 9/10 | anulada 2, ilegivel 1 |
+| P037 | 2023 | FURB | Prefeitura de Blumenau/SC | Médico Clínico Geral | 14/18 | 16/20 | anulada 8 |
 | P059 | 2023 | IESES | Prefeitura de Gaspar/SC | Médico Clínico Geral (ESF) | 20/20 | — |  |
 | P069 | 2023 | VUNESP | Prefeitura Municipal de Pindamonhangaba/SP | Médico Ambulatorial em Clínicas Básicas e Especialidades – Clínico Geral | 39/39 | — |  |
 | P071 | 2023 | IBFC | EBSERH | Médico - Medicina de Família e Comunidade | 40/40 | — |  |
@@ -105,7 +105,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F002 | 2022 | FGV | TRT da 13ª Região | Analista Judiciário – Medicina | 39/40 | 29/30 | imagem 1, anulada 1 |
 | F011 | 2022 | FGV | TJDFT (Tribunal de Justiça do Distrito Federal e dos Territórios) | Analista Judiciário – Medicina do Trabalho | 35/40 | 20/20 | desatualizada 2, anulada 1, fora-do-escopo 2 |
 | F012 | 2022 | FGV | Polícia Militar do Amazonas | Oficial de Saúde PM – Médico Clínico Geral | 49/50 | 29/30 | anulada 1, imagem 1 |
-| P052 | 2022 | UNIOESTE | Prefeitura de Ramilândia/PR | Médico Clínico Geral | 23/25 | — | anulada 2 |
+| P052 | 2022 | UNIOESTE | Prefeitura de Ramilândia/PR | Médico Clínico Geral | 23/25 | 13/15 | anulada 3, imagem 1 |
 | P070 | 2022 | IBFC | Prefeitura Municipal de Cuiabá/MT (Secretaria Municipal de Saúde) | Médico / Clínico Geral – Nível Superior | 33/35 | — | desatualizada 2 |
 | P075 | 2022 | FUNDEP | Prefeitura Municipal de Lavras/MG | Médico Clínico Geral (código 343) | 10/10 | — |  |
 | P102 | 2022 | IMPARH | Prefeitura de Fortaleza/CE | Médico Clínico Geral | 29/30 | — | anulada 1 |
@@ -121,7 +121,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C017 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 97/100 | — | anulada 3 |
 | C018 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 87/100 | — | anulada 5, desatualizada 1, imagem 7 |
 | C047 | 2020 | Cebraspe | Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ) | Analista Judiciário – Assistencial – Médico | 32/32 | 18/20 | anulada 2 |
-| P033 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico Clínico Geral | 10/10 | — |  |
+| P033 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico Clínico Geral | 10/10 | 27/30 | imagem 3 |
 | C016 | 2019 | Cebraspe | Hospital Universitário de Brasília (HUB/FUB) | Clínica Médica (Residência Médica) | 120/120 | — |  |
 | C046 | 2019 | Cebraspe | Tribunal de Justiça do Estado do Amazonas (TJ-AM) | Analista Judiciário – Especialidade: Médico do Trabalho | 80/80 | 40/40 |  |
 | C007 | 2018 | Cebraspe | EBSERH | Médico – Clínica Médica | 36/40 | 58/60 | anulada 3, desatualizada 3 |
@@ -170,7 +170,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P189 | 2026 | Vunesp | Prefeitura Municipal da Estância Turística de Tremembé/SP | Médico do Trabalho (prova 041) | 20/20 | — |  |
 | P191 | 2026 | ACCESS | Universidade Federal da Fronteira Sul (UFFS) | Médico - Área: Medicina do Trabalho | 30/30 | — |  |
 | P185 | 2024 | FEPESE | Prefeitura de Mafra/SC | Médico do Trabalho (S19) | 24/24 | — |  |
-| P194 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico do Trabalho | 10/10 | 27/30 | imagem 3 |
+| P194 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico do Trabalho | 10/10 | 19/30 | duplicada 8, imagem 3 |
 | P164 | 2019 | FADESP | Prefeitura Municipal de Marabá/PA | Médico Perito | 19/19 | — |  |
 | P169 | 2016 | IBFC | Prefeitura de Várzea Grande/MT | Perito (perícia médica) | 18/19 | — | desatualizada 1 |
 | P174 | 2015 | IPAD | Prefeitura do Recife | Médico Perito | 36/36 | — |  |

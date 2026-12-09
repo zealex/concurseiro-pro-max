@@ -419,6 +419,23 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     origem: { banca: 'FGV', orgao: 'Ministério Público da União (MPU)', cargo: 'Analista do MPU – Clínica Médica', ano: 2025, numero: 25 },
   },
   {
+    id: 'lg-direitos-humanos-qprova-0014',
+    temaId: 'lg-direitos-humanos',
+    formato: 'multipla',
+    dificuldade: 1,
+    enunciado: 'No âmbito dos Direitos Humanos, a maior preocupação gerada pelos conflitos armados dos últimos anos tem sido a violação dos direitos das crianças, que inclui:',
+    alternativas: [
+      'Educação religiosa voluntária.',
+      'Vacinação obrigatória.',
+      'Recrutamento de crianças-soldado.',
+      'Participação infantil em decisões sobre seu futuro.',
+    ],
+    correta: 2,
+    comentario: 'Gabarito C. O recrutamento de crianças para combate é a violação típica dos conflitos armados. O tema é tratado no Protocolo Facultativo à Convenção sobre os Direitos da Criança relativo ao envolvimento de crianças em conflitos armados, que proíbe o recrutamento de menores de 18 anos. As demais alternativas não são violações desse tipo: a educação religiosa voluntária e a participação infantil em decisões sobre o próprio futuro são direitos, e a vacinação obrigatória é uma política de saúde pública, não uma violação dos direitos.',
+    fundamento: 'Protocolo Facultativo à Convenção sobre os Direitos da Criança relativo ao envolvimento de crianças em conflitos armados (2000)',
+    origem: { banca: 'AMEOSC', orgao: 'Prefeitura Municipal de São José do Cedro/SC', cargo: 'Médico ESF', ano: 2025, numero: 18 },
+  },
+  {
     id: 'lg-eca-qprova-0001',
     temaId: 'lg-eca',
     formato: 'certo-errado',

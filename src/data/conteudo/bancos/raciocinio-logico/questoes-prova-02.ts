@@ -3,6 +3,42 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'rlm-qprova-0004',
+    temaId: 'rlm',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 3,
+    enunciado: 'Em uma caixa há 18 bolas. A bola mais leve pesa 20 gramas e a mais pesada, 24 gramas. O peso de cada bola é um número inteiro de gramas.\nÉ correto concluir que:',
+    alternativas: [
+      'pelo menos uma bola pesa 22 gramas.',
+      'nenhuma bola pesa 22 gramas.',
+      'a média dos pesos de todas as bolas é 22 gramas.',
+      'pelo menos 4 bolas têm o mesmo peso.',
+      'a soma dos pesos de todas as bolas é maior do que 396 gramas.',
+    ],
+    correta: 3,
+    comentario: 'Os pesos inteiros possíveis vão de 20 a 24 gramas, ou seja, há 5 valores para 18 bolas. Pelo princípio da casa dos pombos, pelo menos um valor aparece em 4 bolas, pois 18 é maior que 3 × 5. As demais alternativas não se garantem: o peso de 22 gramas pode não aparecer, a média e a soma dependem da distribuição.',
+    origem: { banca: 'FGV', orgao: 'TRT da 16ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 20 },
+  },
+  {
+    id: 'rlm-qprova-0005',
+    temaId: 'rlm',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'Arquimedes gosta de brincar com a representação de pontos no plano cartesiano. Desta vez, a brincadeira é: começando de um ponto genérico P do plano cartesiano, ele executa repetidamente o seguinte comando: a partir do ponto atual de coordenadas (x, y) deslocar-se para o ponto (2y, x – 1).\nArquimedes começou a brincadeira no ponto P(0, 1).\nApós executar o comando 5 vezes em sequência, o ponto em que Arquimedes chegou é:',
+    alternativas: [
+      '(2, −7).',
+      '(2, −6).',
+      '(−6, 1).',
+      '(−7, 2).',
+      '(−6, 2).',
+    ],
+    correta: 0,
+    comentario: 'Aplicando (x, y) → (2y, x – 1) a partir de (0, 1): (2, −1); depois (−2, 1); depois (2, −3); depois (−6, 1); e, na quinta vez, (2, −7). O resultado é a alternativa A. Basta seguir os passos em ordem, conferindo cada coordenada com a anterior, porque o novo x depende do y anterior e o novo y depende do x anterior.',
+    origem: { banca: 'FGV', orgao: 'Assembleia Legislativa do Estado do Amazonas (ALE-AM)', cargo: 'Analista Legislativo – Médico Clínico Geral', ano: 2025, numero: 22 },
+  },
+  {
     id: 'rlm-qprova-0006',
     temaId: 'rlm',
     formato: 'multipla',

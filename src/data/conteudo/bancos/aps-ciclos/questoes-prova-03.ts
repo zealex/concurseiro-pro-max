@@ -3,6 +3,24 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_03: QuestaoTreino[] = [
   {
+    id: 'cm-saude-mental-qprova-0067',
+    temaId: 'cm-saude-mental',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'A base do tratamento para cessação do tabagismo consiste em aconselhamento terapêutico estruturado/abordagem intensiva e tratamento farmacológico.\nAssinale a opção que apresenta as contraindicações absolutas para a prescrição do tratamento com bupropiona.',
+    alternativas: [
+      'Epilepsia e histórico de traumatismo cranioencefálico.',
+      'Anormalidades no eletroencefalograma e hipertensão arterial.',
+      'Idosos e hipertensão arterial.',
+      'Idosos e insuficiência renal crônica.',
+      'Hepatopatia crônica e hipertensão arterial.',
+    ],
+    correta: 0,
+    comentario: 'A bupropiona reduz o limiar convulsivo. Por isso, o protocolo do MS/INCA lista como contraindicações absolutas epilepsia ou convulsão prévia, EEG anormal, TCE, tumor do SNC, doença cerebrovascular, bulimia ou anorexia, abstinência alcoólica e uso de IMAO nos últimos 14 dias. Hipertensão, idade avançada, insuficiência renal e hepatopatia são situações de cautela ou ajuste de dose, e não contraindicações absolutas.',
+    origem: { banca: 'FGV', orgao: 'TRT da 16ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 71 },
+  },
+  {
     id: 'cm-saude-mental-qprova-0068',
     temaId: 'cm-saude-mental',
     formato: 'multipla',
