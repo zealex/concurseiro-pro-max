@@ -3,6 +3,30 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'dc-poderes-controle-qprova-0005',
+    temaId: 'dc-poderes-controle',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    enunciado: 'Com base nas disposições da CF e no entendimento do STF, julgue os itens que se seguem.\nO Senado Federal possui competência exclusiva para sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar, exercendo tal controle diretamente, sem necessidade de manifestação da Câmara dos Deputados.',
+    gabaritoCE: false,
+    comentario: 'A competência para sustar atos normativos do Executivo que exorbitem do poder regulamentar é do Congresso Nacional (art. 49, V), e não exclusiva do Senado. O controle se faz por decreto legislativo do Congresso, e não por ato isolado de uma das Casas. Pelo gabarito, o item está errado.',
+    fundamento: 'CF/88, art. 49, V',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Federal', cargo: 'Médico Clínico', ano: 2025, numero: 40 },
+  },
+  {
+    id: 'dc-poderes-controle-qprova-0006',
+    temaId: 'dc-poderes-controle',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    enunciado: 'Com base nas disposições da CF e no entendimento do STF, julgue os itens que se seguem.\nCompete privativamente ao presidente da República manter relações com Estados estrangeiros, celebrar tratados internacionais sujeitos a referendo do Congresso Nacional, bem como exercer o comando supremo das Forças Armadas.',
+    gabaritoCE: true,
+    comentario: 'O art. 84 da CF lista como competências privativas do presidente manter relações com Estados estrangeiros (VII), celebrar tratados sujeitos a referendo do Congresso (VIII) e exercer o comando supremo das Forças Armadas (XIII). O item reproduz essas três atribuições. Pelo gabarito, o item está correto.',
+    fundamento: 'CF/88, art. 84, VII, VIII e XIII',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Federal', cargo: 'Médico Clínico', ano: 2025, numero: 41 },
+  },
+  {
     id: 'dc-poderes-controle-qprova-0007',
     temaId: 'dc-poderes-controle',
     formato: 'certo-errado',

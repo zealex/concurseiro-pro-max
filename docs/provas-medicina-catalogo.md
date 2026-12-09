@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 2910/3869 · descartes: desatualizada 67, anulada 252, duplicada 865, fora-do-escopo 22, imagem 165, ilegivel 7.
+**167 provas no banco** · específicas 5344/5763 · gerais 3098/4075 · descartes: desatualizada 67, anulada 253, duplicada 865, fora-do-escopo 25, imagem 176, ilegivel 7, gabarito-contestado 3.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -17,10 +17,10 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F010 | 2026 | FGV | AMAZUL (Amazônia Azul Tecnologias de Defesa S.A.) | Analista em Desenvolvimento de Tecnologia Nuclear e Defesa – Médico do Trabalho | 23/30 | 30/30 | fora-do-escopo 6, desatualizada 1 |
 | P026 | 2026 | FEPESE | Prefeitura de Caxambu do Sul/SC | Médico ESF (S09) | 10/10 | 15/15 |  |
 | P040 | 2026 | AMEOSC | Prefeitura de São João do Oeste/SC | Médico da Estratégia de Saúde da Família | 20/20 | 15/15 |  |
-| P080 | 2026 | CPCON/UEPB | Prefeitura de Cuité/PB | Médico Clínico Geral | 15/15 | — |  |
-| P083 | 2026 | Instituto ACCESS | Prefeitura de Contagem/MG | Médico Clínico Geral - 20hs | 25/25 | — |  |
+| P080 | 2026 | CPCON/UEPB | Prefeitura de Cuité/PB | Médico Clínico Geral | 15/15 | 24/25 | imagem 1 |
+| P083 | 2026 | Instituto ACCESS | Prefeitura de Contagem/MG | Médico Clínico Geral - 20hs | 25/25 | 15/15 |  |
 | P091 | 2026 | Fundatec | GHC (Grupo Hospitalar Conceição/RS) | Médico (Medicina da Família e Comunidade) | 38/40 | — | anulada 1, imagem 1 |
-| P092 | 2026 | COPERVE | Universidade Federal de Santa Catarina (UFSC) | Médico-Medicina da Família e Comunidade | 24/25 | — | imagem 1 |
+| P092 | 2026 | COPERVE | Universidade Federal de Santa Catarina (UFSC) | Médico-Medicina da Família e Comunidade | 24/25 | 18/25 | imagem 5, fora-do-escopo 3 |
 | P118 | 2026 | Instituto Verbena (IV/UFG) | Prefeitura de Valparaíso de Goiás/GO | Médico Clínico Geral | 29/29 | — |  |
 | C001 | 2025 | Cebraspe | Agência Brasileira de Apoio à Gestão do SUS (AgSUS) | Médico | 19/20 | 19/20 | imagem 1, ilegivel 1 |
 | C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 49/50 | anulada 1 |
@@ -46,8 +46,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P044 | 2025 | FAU/Unicentro | Prefeitura Municipal de Céu Azul/PR | Médico E.S.F. | 20/20 | 18/20 | anulada 2 |
 | P049 | 2025 | AMAUC | Prefeitura de Alto Bela Vista/SC | Médico Clínico Geral | 20/20 | 20/20 |  |
 | P051 | 2025 | UNESC | Prefeitura de Morro da Fumaça/SC | Médico Clínico Geral | 20/20 | 18/20 | anulada 2 |
-| P061 | 2025 | Instituto Evo | Prefeitura de Romelândia/SC | Médico Clínico Geral | 8/10 | — | anulada 2 |
-| P067 | 2025 | VUNESP | Prefeitura de Sorocaba/SP | Médico I – Clínico Geral | 29/30 | — | imagem 1 |
+| P061 | 2025 | Instituto Evo | Prefeitura de Romelândia/SC | Médico Clínico Geral | 8/10 | 27/30 | anulada 2, imagem 3 |
+| P067 | 2025 | VUNESP | Prefeitura de Sorocaba/SP | Médico I – Clínico Geral | 29/30 | 10/10 | imagem 1 |
 | P107 | 2025 | FACAPE | Prefeitura de Afrânio/PE | Médico PSF | 10/10 | — |  |
 | P108 | 2025 | Creative Group | Prefeitura de Marcos Parente/PI | Médico ESF | 10/10 | — |  |
 | P122 | 2025 | DECORP | Prefeitura de Rodrigues Alves/AC | Médico Clínico Geral | 10/10 | — |  |
@@ -68,7 +68,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P031 | 2024 | FEPESE | Prefeitura de Caçador/SC | Médico ESF | 8/8 | 20/20 |  |
 | P035 | 2024 | FURB | Prefeitura de Florianópolis/SC | Médico de Família e Comunidade | 30/38 | 38/40 | anulada 6, desatualizada 2, imagem 2 |
 | P045 | 2024 | FAU/Unicentro | Prefeitura Municipal de Prudentópolis/PR | Médico Clínico Geral | 20/20 | 30/30 |  |
-| P062 | 2024 | INAZ do Pará | Prefeitura de Capão Alto/SC | Médico Clínico Geral | 20/20 | — |  |
+| P062 | 2024 | INAZ do Pará | Prefeitura de Capão Alto/SC | Médico Clínico Geral | 20/20 | 27/30 | gabarito-contestado 3 |
 | P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | — |  |
 | C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | 48/50 | desatualizada 1, anulada 2 |
 | C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | 28/30 | imagem 2, anulada 2 |
@@ -88,9 +88,9 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P025 | 2023 | Objetiva Concursos | Prefeitura de Diamante D'Oeste/PR | Médico Clínico Geral | 10/10 | 28/30 | imagem 1, ilegivel 1 |
 | P032 | 2023 | FEPESE | Prefeitura de Balneário Camboriú/SC | Médico Clínico Geral | 28/30 | 9/10 | anulada 2, ilegivel 1 |
 | P037 | 2023 | FURB | Prefeitura de Blumenau/SC | Médico Clínico Geral | 14/18 | 16/20 | anulada 8 |
-| P059 | 2023 | IESES | Prefeitura de Gaspar/SC | Médico Clínico Geral (ESF) | 20/20 | — |  |
-| P069 | 2023 | VUNESP | Prefeitura Municipal de Pindamonhangaba/SP | Médico Ambulatorial em Clínicas Básicas e Especialidades – Clínico Geral | 39/39 | — |  |
-| P071 | 2023 | IBFC | EBSERH | Médico - Medicina de Família e Comunidade | 40/40 | — |  |
+| P059 | 2023 | IESES | Prefeitura de Gaspar/SC | Médico Clínico Geral (ESF) | 20/20 | 18/20 | imagem 2 |
+| P069 | 2023 | VUNESP | Prefeitura Municipal de Pindamonhangaba/SP | Médico Ambulatorial em Clínicas Básicas e Especialidades – Clínico Geral | 39/39 | 1/1 |  |
+| P071 | 2023 | IBFC | EBSERH | Médico - Medicina de Família e Comunidade | 40/40 | 20/20 |  |
 | P097 | 2023 | AGIRH | Prefeitura de Areias/SP | Médico Generalista ESF | 10/10 | — |  |
 | P113 | 2023 | FEPESE | Prefeitura de São Carlos/SC | Médico Clínico Geral I | 25/25 | — |  |
 | P114 | 2023 | Instituto Bahia | Prefeitura de Olho d'Água Grande/AL | Médico PSF | 15/15 | — |  |
@@ -107,7 +107,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F012 | 2022 | FGV | Polícia Militar do Amazonas | Oficial de Saúde PM – Médico Clínico Geral | 49/50 | 29/30 | anulada 1, imagem 1 |
 | P052 | 2022 | UNIOESTE | Prefeitura de Ramilândia/PR | Médico Clínico Geral | 23/25 | 13/15 | anulada 3, imagem 1 |
 | P070 | 2022 | IBFC | Prefeitura Municipal de Cuiabá/MT (Secretaria Municipal de Saúde) | Médico / Clínico Geral – Nível Superior | 33/35 | — | desatualizada 2 |
-| P075 | 2022 | FUNDEP | Prefeitura Municipal de Lavras/MG | Médico Clínico Geral (código 343) | 10/10 | — |  |
+| P075 | 2022 | FUNDEP | Prefeitura Municipal de Lavras/MG | Médico Clínico Geral (código 343) | 10/10 | 28/30 | anulada 1, imagem 1 |
 | P102 | 2022 | IMPARH | Prefeitura de Fortaleza/CE | Médico Clínico Geral | 29/30 | — | anulada 1 |
 | C006 | 2021 | Cebraspe | Departamento Penitenciário Nacional (DEPEN) | Especialista Federal em Assistência à Execução Penal – Médico Clínico | 49/50 | 67/70 | desatualizada 1, anulada 3 |
 | C026 | 2021 | Cebraspe | Polícia Civil da Paraíba | Perito Oficial Médico-Legal (Área Geral) | 26/30 | 47/50 | anulada 7 |

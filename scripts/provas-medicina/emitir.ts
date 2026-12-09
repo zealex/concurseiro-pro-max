@@ -24,7 +24,7 @@ import { DISCIPLINAS } from '../../src/data/eixos';
 import type { QuestaoTreino } from '../../src/data/types';
 import { montarTrechos, type OpcoesTrecho, type Trecho } from './trechos';
 
-export type MotivoDescarte = 'anulada' | 'imagem' | 'desatualizada' | 'fora-do-escopo' | 'duplicada' | 'ilegivel';
+export type MotivoDescarte = 'anulada' | 'imagem' | 'desatualizada' | 'fora-do-escopo' | 'duplicada' | 'ilegivel' | 'gabarito-contestado';
 
 export interface QuestaoTranscrita {
   numero: number;

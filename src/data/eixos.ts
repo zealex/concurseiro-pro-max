@@ -426,6 +426,7 @@ export const DISCIPLINAS: Disciplina[] = [
       { id: 'inf-nuvem', nome: 'Nuvem e colaboração (OneDrive, Google Drive, Microsoft 365, Teams)' },
       { id: 'inf-redes', nome: 'Redes e protocolos (TCP/IP, DNS, HTTP/HTTPS, Wi-Fi)' },
       { id: 'inf-sei', nome: 'SEI — Sistema Eletrônico de Informações' },
+      { id: 'inf-banco-dados', nome: 'Banco de dados: conceitos e modelagem' },
       { id: 'inf-ia', nome: 'Noções de inteligência artificial' },
     ],
   },
