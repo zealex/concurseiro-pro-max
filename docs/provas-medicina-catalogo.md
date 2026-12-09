@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 3364/4365 · descartes: desatualizada 67, anulada 260, duplicada 865, fora-do-escopo 25, imagem 184, ilegivel 7, gabarito-contestado 12.
+**167 provas no banco** · específicas 5344/5763 · gerais 3567/4588 · descartes: desatualizada 68, anulada 267, duplicada 865, fora-do-escopo 25, imagem 192, ilegivel 7, gabarito-contestado 16.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -150,22 +150,22 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P117 | 2022 | METROCAPITAL Soluções | Prefeitura Municipal de Nova Odessa/SP | Médico Clínico Geral Mensalista | 19/20 | 16/20 | desatualizada 1, imagem 3, gabarito-contestado 1 |
 | P153 | 2026 | FUNDATEC | IPE Prev/RS | Perito e Auditor Médico | 19/20 | — | ilegivel 1 |
 | P124 | 2025 | Instituto Ágata | Prefeitura de Terra Santa/PA | Médico Clínico Geral | 10/10 | 20/20 |  |
-| P126 | 2025 | FUNDATEC | Instituto Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 28/30 | — | anulada 2 |
-| P131 | 2024 | Avança SP | Prefeitura de Caieiras/SP | Médico Legista | 25/25 | — |  |
+| P126 | 2025 | FUNDATEC | Instituto Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 28/30 | 28/30 | anulada 4 |
+| P131 | 2024 | Avança SP | Prefeitura de Caieiras/SP | Médico Legista | 25/25 | 23/25 | imagem 2 |
 | P162 | 2021 | UEG | Prefeitura de Ceres/GO | Médico Perito | 5/5 | — |  |
-| P143 | 2019 | Fundatec | Prefeitura de Foz do Iguaçu/PR | Médico Legista | 33/34 | — | anulada 1 |
-| P136 | 2018 | NUCEPE (Uespi) | Polícia Civil do Piauí | Perito Médico Legista de 3ª Classe (Médico Legista) | 24/30 | — | anulada 6 |
+| P143 | 2019 | Fundatec | Prefeitura de Foz do Iguaçu/PR | Médico Legista | 33/34 | 12/16 | anulada 1, gabarito-contestado 1, imagem 3 |
+| P136 | 2018 | NUCEPE (Uespi) | Polícia Civil do Piauí | Perito Médico Legista de 3ª Classe (Médico Legista) | 24/30 | 25/30 | anulada 8, imagem 2, gabarito-contestado 1 |
 | P148 | 2017 | Fundatec | Instituto-Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 23/25 | — | anulada 2 |
 | P157 | 2017 | IBEG | Instituto de Previdência dos Servidores Públicos de Viana/ES (IPREVI) | Médico Perito Previdenciário | 12/14 | — | imagem 2 |
-| P147 | 2014 | FUNCAB | Secretaria de Estado da Segurança Pública de Sergipe (SSP/SE) | Perito Médico-Legal (3ª classe) | 15/16 | — | desatualizada 1 |
+| P147 | 2014 | FUNCAB | Secretaria de Estado da Segurança Pública de Sergipe (SSP/SE) | Perito Médico-Legal (3ª classe) | 15/16 | 28/30 | desatualizada 1, anulada 2 |
 | P158 | 2014 | FUNCAB | Instituto de Previdência dos Servidores do Estado do Espírito Santo (IPAJM/ES) | Médico Perito | 24/25 | — | anulada 1 |
-| P129 | 2013 | MAKIYAMA | Prefeitura de Jundiaí/SP | Médico Legista | 18/18 | — |  |
-| P138 | 2013 | IBFC | Ministério Público do Estado de São Paulo | Analista de Promotoria I (Área da Saúde – Médico Legista) | 34/35 | — | anulada 1 |
-| P139 | 2013 | FUMARC | Polícia Civil de Minas Gerais | Médico Legista | 44/50 | — | desatualizada 1, fora-do-escopo 5 |
-| P141 | 2012 | BIORIO | Prefeitura de Resende/RJ | Médico Legista | 28/30 | — | desatualizada 2 |
+| P129 | 2013 | MAKIYAMA | Prefeitura de Jundiaí/SP | Médico Legista | 18/18 | 10/11 | desatualizada 1 |
+| P138 | 2013 | IBFC | Ministério Público do Estado de São Paulo | Analista de Promotoria I (Área da Saúde – Médico Legista) | 34/35 | 14/15 | anulada 1, gabarito-contestado 1 |
+| P139 | 2013 | FUMARC | Polícia Civil de Minas Gerais | Médico Legista | 44/50 | 9/10 | desatualizada 1, fora-do-escopo 5, gabarito-contestado 1 |
+| P141 | 2012 | BIORIO | Prefeitura de Resende/RJ | Médico Legista | 28/30 | 19/20 | desatualizada 2, imagem 1 |
 | P125 | 2011 | FUNCAB | Perícia Forense do Estado do Ceará (PEFOCE) | Médico Perito Legista de 1ª Classe | 10/10 | 70/70 |  |
-| P146 | 2011 | Makiyama | Prefeitura Municipal de Jundiaí/SP | Médico Legista | 27/29 | — | desatualizada 2 |
-| P145 | 2010 | Fundação Universa | Governo do Estado de Goiás (SECTEC/SSP) | Médico-Legista (código 101) | 18/22 | — | anulada 4 |
+| P146 | 2011 | Makiyama | Prefeitura Municipal de Jundiaí/SP | Médico Legista | 27/29 | 11/11 | desatualizada 2 |
+| P145 | 2010 | Fundação Universa | Governo do Estado de Goiás (SECTEC/SSP) | Médico-Legista (código 101) | 18/22 | 24/25 | anulada 5 |
 | P181 | 2026 | Fundatec | GHC – Grupo Hospitalar Conceição/RS | Médico (Medicina do Trabalho) | 25/40 | — | duplicada 15 |
 | P189 | 2026 | Vunesp | Prefeitura Municipal da Estância Turística de Tremembé/SP | Médico do Trabalho (prova 041) | 20/20 | — |  |
 | P191 | 2026 | ACCESS | Universidade Federal da Fronteira Sul (UFFS) | Médico - Área: Medicina do Trabalho | 30/30 | — |  |

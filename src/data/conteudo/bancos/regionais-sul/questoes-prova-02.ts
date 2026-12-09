@@ -3,6 +3,40 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'reg-sc-historia-qprova-0006',
+    temaId: 'reg-sc-historia',
+    formato: 'multipla',
+    dificuldade: 1,
+    enunciado: 'A constituição social de Santa Catarina foi marcada pela interação entre povos indígenas originários, contingentes luso-brasileiros e diferentes fluxos de imigração europeia que, ao longo do processo de ocupação, estruturaram núcleos coloniais distintos no litoral, no planalto e no vale dos rios. A instalação de colônias de pequenas propriedades por grupos vindos da Alemanha e da Itália influenciou fortemente práticas culturais, redes comunitárias e modos de organização do trabalho, contribuindo para a formação de identidades regionais específicas no estado. Diante desse contexto, qual elemento se destaca como característica relevante desse processo histórico-social?',
+    alternativas: [
+      'A eliminação progressiva de expressões culturais próprias, devido à imposição de um padrão cultural único em todo o território catarinense.',
+      'A formação de núcleos coloniais baseados em pequenas propriedades familiares, cujas práticas comunitárias e culturais consolidaram identidades regionais no território catarinense.',
+      'A inexistência de influência imigrante, mantendo Santa Catarina socialmente homogênea e pouco marcada por tradições comunitárias.',
+      'A substituição das comunidades locais por povoados administrados exclusivamente por autoridades metropolitanas sem participação social.',
+      'A predominância de grandes latifúndios monocultores, que uniformizaram a cultura regional e limitaram a diversidade social do estado.',
+    ],
+    correta: 1,
+    comentario: 'A B aponta o elemento central do processo descrito: a colonização por pequenas propriedades de imigrantes, sobretudo alemães e italianos, moldou práticas comunitárias e identidades regionais. As demais negam a diversidade do processo, como a A, a C e a E, ou atribuem a ocupação a outro modelo, como o latifúndio da E e os povoados sem participação da D, o que contradiz o texto.',
+    origem: { banca: 'UNESC', orgao: 'Prefeitura de Morro da Fumaça/SC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 11 },
+  },
+  {
+    id: 'reg-sc-historia-qprova-0007',
+    temaId: 'reg-sc-historia',
+    formato: 'multipla',
+    dificuldade: 2,
+    enunciado: 'A rivalidade entre Portugal e Espanha pela ocupação de áreas estratégicas na região meridional intensificou-se diante da importância geopolítica do atual estado de Santa Catarina, cuja posição costeira despertava interesses militares e comerciais. A tomada temporária dessa área por forças espanholas desencadeou negociações que buscavam restabelecer o equilíbrio de poder entre as coroas ibéricas. Em meio a pressões diplomáticas e rearranjos territoriais, um acordo foi firmado para redefinir a administração da região e ajustar limites contestados. Nesse contexto, qual foi o principal desdobramento do Tratado de Santo Ildefonso em relação a Santa Catarina?',
+    alternativas: [
+      'A instituição de um protetorado ibérico que administraria Santa Catarina de forma compartilhada e permanente.',
+      'A transferência definitiva do litoral catarinense para autoridades do vice-reino espanhol como compensação política.',
+      'A manutenção de Santa Catarina sob jurisdição espanhola mediante criação de uma zona militarizada de controle conjunto.',
+      'A devolução da área catarinense ao domínio português, acompanhada da revisão de fronteiras disputadas entre os reinos ibéricos.',
+      'A anexação de porções do atual território catarinense a unidades administrativas espanholas sem acordo de retorno.',
+    ],
+    correta: 3,
+    comentario: 'O Tratado de Santo Ildefonso (1777) fez a área catarinense ocupada pela Espanha voltar ao domínio português e ajustou as fronteiras disputadas entre os reinos ibéricos, alternativa D. As demais descrevem arranjos que o tratado não criou: protetorado compartilhado, transferência do litoral, zona militarizada conjunta e anexação sem retorno. A ocupação e a devolução são o eixo da questão, e não a permanência espanhola.',
+    origem: { banca: 'UNESC', orgao: 'Prefeitura de Morro da Fumaça/SC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 13 },
+  },
+  {
     id: 'reg-sc-historia-qprova-0008',
     temaId: 'reg-sc-historia',
     formato: 'multipla',
