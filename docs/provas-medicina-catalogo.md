@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 3765/4804 · descartes: desatualizada 68, anulada 272, duplicada 865, fora-do-escopo 25, imagem 199, ilegivel 7, gabarito-contestado 22.
+**167 provas no banco** · específicas 5344/5763 · gerais 3838/4879 · descartes: desatualizada 68, anulada 273, duplicada 865, fora-do-escopo 25, imagem 200, ilegivel 7, gabarito-contestado 22.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -167,12 +167,12 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P146 | 2011 | Makiyama | Prefeitura Municipal de Jundiaí/SP | Médico Legista | 27/29 | 11/11 | desatualizada 2 |
 | P145 | 2010 | Fundação Universa | Governo do Estado de Goiás (SECTEC/SSP) | Médico-Legista (código 101) | 18/22 | 24/25 | anulada 5 |
 | P181 | 2026 | Fundatec | GHC – Grupo Hospitalar Conceição/RS | Médico (Medicina do Trabalho) | 25/40 | — | duplicada 15 |
-| P189 | 2026 | Vunesp | Prefeitura Municipal da Estância Turística de Tremembé/SP | Médico do Trabalho (prova 041) | 20/20 | — |  |
-| P191 | 2026 | ACCESS | Universidade Federal da Fronteira Sul (UFFS) | Médico - Área: Medicina do Trabalho | 30/30 | — |  |
-| P185 | 2024 | FEPESE | Prefeitura de Mafra/SC | Médico do Trabalho (S19) | 24/24 | — |  |
+| P189 | 2026 | Vunesp | Prefeitura Municipal da Estância Turística de Tremembé/SP | Médico do Trabalho (prova 041) | 20/20 | 10/10 |  |
+| P191 | 2026 | ACCESS | Universidade Federal da Fronteira Sul (UFFS) | Médico - Área: Medicina do Trabalho | 30/30 | 19/20 | anulada 1 |
+| P185 | 2024 | FEPESE | Prefeitura de Mafra/SC | Médico do Trabalho (S19) | 24/24 | 24/25 | imagem 1 |
 | P194 | 2020 | FURB | Prefeitura de Gaspar/SC | Médico do Trabalho | 10/10 | 19/30 | duplicada 8, imagem 3 |
 | P164 | 2019 | FADESP | Prefeitura Municipal de Marabá/PA | Médico Perito | 19/19 | 29/30 | anulada 1 |
-| P169 | 2016 | IBFC | Prefeitura de Várzea Grande/MT | Perito (perícia médica) | 18/19 | — | desatualizada 1 |
+| P169 | 2016 | IBFC | Prefeitura de Várzea Grande/MT | Perito (perícia médica) | 18/19 | 20/20 | desatualizada 1 |
 | P174 | 2015 | IPAD | Prefeitura do Recife | Médico Perito | 36/36 | — |  |
 
 ## Provas fora do banco (91)

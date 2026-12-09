@@ -3,6 +3,23 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_03: QuestaoTreino[] = [
   {
+    id: 'cg-politica-qprova-0010',
+    temaId: 'cg-politica',
+    formato: 'multipla',
+    estilo: 'objetiva',
+    dificuldade: 1,
+    enunciado: 'Na terça-feira, 14/03/2023, foram registradas as primeiras ocorrências de ataques a prédios públicos, queima de veículos e disseminação de medo à população do estado potiguar. A onda de violência que aterrorizou cidades do estado contabiliza mais de 273 ações criminosas até o domingo, 19/03/2023. Segundo o governo estadual, 10 presos suspeitos de participar dos ataques foram transferidos do presídio Rogério Coutinho, localizado no Complexo de Alcaçuz, para penitenciárias federais. Assinalar a alternativa que descreve CORRETAMENTE a localidade onde os ataques criminosos ocorreram:',
+    alternativas: [
+      'Amazonas.',
+      'Pernambuco.',
+      'Rio Grande do Norte.',
+      'Rio Grande do Sul.',
+    ],
+    correta: 2,
+    comentario: 'O texto cita o gentílico “potiguar”, do Rio Grande do Norte, e o Complexo de Alcaçuz, unidade prisional do estado. Os ataques, a onda de violência e as transferências para penitenciárias federais são apresentados como fatos do estado potiguar. Amazonas, Pernambuco e Rio Grande do Sul não têm relação com o texto. Pelo gabarito, a resposta é a C, Rio Grande do Norte.',
+    origem: { banca: 'Objetiva Concursos', orgao: 'Prefeitura de Lavras do Sul/RS', cargo: 'Médico Clínico Geral', ano: 2023, numero: 13 },
+  },
+  {
     id: 'cg-politica-qprova-0011',
     temaId: 'cg-politica',
     formato: 'multipla',
