@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 3098/4075 · descartes: desatualizada 67, anulada 253, duplicada 865, fora-do-escopo 25, imagem 176, ilegivel 7, gabarito-contestado 3.
+**167 provas no banco** · específicas 5344/5763 · gerais 3364/4365 · descartes: desatualizada 67, anulada 260, duplicada 865, fora-do-escopo 25, imagem 184, ilegivel 7, gabarito-contestado 12.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P083 | 2026 | Instituto ACCESS | Prefeitura de Contagem/MG | Médico Clínico Geral - 20hs | 25/25 | 15/15 |  |
 | P091 | 2026 | Fundatec | GHC (Grupo Hospitalar Conceição/RS) | Médico (Medicina da Família e Comunidade) | 38/40 | — | anulada 1, imagem 1 |
 | P092 | 2026 | COPERVE | Universidade Federal de Santa Catarina (UFSC) | Médico-Medicina da Família e Comunidade | 24/25 | 18/25 | imagem 5, fora-do-escopo 3 |
-| P118 | 2026 | Instituto Verbena (IV/UFG) | Prefeitura de Valparaíso de Goiás/GO | Médico Clínico Geral | 29/29 | — |  |
+| P118 | 2026 | Instituto Verbena (IV/UFG) | Prefeitura de Valparaíso de Goiás/GO | Médico Clínico Geral | 29/29 | 19/20 | imagem 1 |
 | C001 | 2025 | Cebraspe | Agência Brasileira de Apoio à Gestão do SUS (AgSUS) | Médico | 19/20 | 19/20 | imagem 1, ilegivel 1 |
 | C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 49/50 | anulada 1 |
 | C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | 49/50 | imagem 1, anulada 3 |
@@ -48,9 +48,9 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P051 | 2025 | UNESC | Prefeitura de Morro da Fumaça/SC | Médico Clínico Geral | 20/20 | 18/20 | anulada 2 |
 | P061 | 2025 | Instituto Evo | Prefeitura de Romelândia/SC | Médico Clínico Geral | 8/10 | 27/30 | anulada 2, imagem 3 |
 | P067 | 2025 | VUNESP | Prefeitura de Sorocaba/SP | Médico I – Clínico Geral | 29/30 | 10/10 | imagem 1 |
-| P107 | 2025 | FACAPE | Prefeitura de Afrânio/PE | Médico PSF | 10/10 | — |  |
-| P108 | 2025 | Creative Group | Prefeitura de Marcos Parente/PI | Médico ESF | 10/10 | — |  |
-| P122 | 2025 | DECORP | Prefeitura de Rodrigues Alves/AC | Médico Clínico Geral | 10/10 | — |  |
+| P107 | 2025 | FACAPE | Prefeitura de Afrânio/PE | Médico PSF | 10/10 | 17/20 | gabarito-contestado 2, imagem 1 |
+| P108 | 2025 | Creative Group | Prefeitura de Marcos Parente/PI | Médico ESF | 10/10 | 28/30 | gabarito-contestado 1, imagem 1 |
+| P122 | 2025 | DECORP | Prefeitura de Rodrigues Alves/AC | Médico Clínico Geral | 10/10 | 19/20 | anulada 1 |
 | C002 | 2024 | Cebraspe | Companhia de Água e Esgotos da Paraíba (CAGEPA) | Médico do Trabalho | 39/40 | 28/30 | imagem 1, anulada 2 |
 | C003 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Nacional Unificado – TSE) | Analista Judiciário – Medicina (Clínica Médica) | 64/70 | 50/50 | anulada 2, imagem 4 |
 | C004 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Unificado – TSE) | Analista Judiciário – Medicina do Trabalho | 67/70 | 0/50 | anulada 2, desatualizada 1, duplicada 50 |
@@ -69,7 +69,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P035 | 2024 | FURB | Prefeitura de Florianópolis/SC | Médico de Família e Comunidade | 30/38 | 38/40 | anulada 6, desatualizada 2, imagem 2 |
 | P045 | 2024 | FAU/Unicentro | Prefeitura Municipal de Prudentópolis/PR | Médico Clínico Geral | 20/20 | 30/30 |  |
 | P062 | 2024 | INAZ do Pará | Prefeitura de Capão Alto/SC | Médico Clínico Geral | 20/20 | 27/30 | gabarito-contestado 3 |
-| P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | — |  |
+| P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | 14/15 | anulada 1 |
 | C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | 48/50 | desatualizada 1, anulada 2 |
 | C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | 28/30 | imagem 2, anulada 2 |
 | C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | 18/20 | imagem 1, anulada 1 |
@@ -91,9 +91,9 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P059 | 2023 | IESES | Prefeitura de Gaspar/SC | Médico Clínico Geral (ESF) | 20/20 | 18/20 | imagem 2 |
 | P069 | 2023 | VUNESP | Prefeitura Municipal de Pindamonhangaba/SP | Médico Ambulatorial em Clínicas Básicas e Especialidades – Clínico Geral | 39/39 | 1/1 |  |
 | P071 | 2023 | IBFC | EBSERH | Médico - Medicina de Família e Comunidade | 40/40 | 20/20 |  |
-| P097 | 2023 | AGIRH | Prefeitura de Areias/SP | Médico Generalista ESF | 10/10 | — |  |
-| P113 | 2023 | FEPESE | Prefeitura de São Carlos/SC | Médico Clínico Geral I | 25/25 | — |  |
-| P114 | 2023 | Instituto Bahia | Prefeitura de Olho d'Água Grande/AL | Médico PSF | 15/15 | — |  |
+| P097 | 2023 | AGIRH | Prefeitura de Areias/SP | Médico Generalista ESF | 10/10 | 19/20 | gabarito-contestado 1 |
+| P113 | 2023 | FEPESE | Prefeitura de São Carlos/SC | Médico Clínico Geral I | 25/25 | 13/15 | anulada 1, gabarito-contestado 1 |
+| P114 | 2023 | Instituto Bahia | Prefeitura de Olho d'Água Grande/AL | Médico PSF | 15/15 | 20/25 | gabarito-contestado 3, anulada 2 |
 | P115 | 2023 | Prefeitura Municipal de Bauru | Prefeitura de Bauru/SP | Médico Clínico | 36/40 | — | imagem 1, desatualizada 2, anulada 1 |
 | C014 | 2022 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 50/50 |  |
 | C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | 55/60 | anulada 6, imagem 1 |
@@ -117,7 +117,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C035 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Serviços de Verificação de Óbito (SVO) | 15/15 | 0/25 | duplicada 21, imagem 4 |
 | C039 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Clínica Médica | 68/70 | 48/50 | imagem 1, anulada 3 |
 | C040 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Medicina do Trabalho | 70/70 | 0/50 | duplicada 48, anulada 2 |
-| P103 | 2021 | OMNI | Prefeitura de São Bento do Sapucaí/SP | Médico Clínico Geral | 10/10 | — |  |
+| P103 | 2021 | OMNI | Prefeitura de São Bento do Sapucaí/SP | Médico Clínico Geral | 10/10 | 11/15 | imagem 2, anulada 2 |
 | C017 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 97/100 | — | anulada 3 |
 | C018 | 2020 | Cebraspe | Hospital Universitário de Brasília (HUB/UnB) | Residência médica (pré-requisito em Clínica Médica) | 87/100 | — | anulada 5, desatualizada 1, imagem 7 |
 | C047 | 2020 | Cebraspe | Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ) | Analista Judiciário – Assistencial – Médico | 32/32 | 18/20 | anulada 2 |
@@ -147,9 +147,9 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F025 | 2015 | FGV | Tribunal de Justiça do Estado da Bahia (TJBA) | Analista Judiciário – Área de Apoio Especializado – Medicina | 27/30 | 40/40 | anulada 1, desatualizada 2 |
 | F026 | 2014 | FGV | Tribunal de Justiça do Estado de Goiás (TJGO) | Analista Judiciário – Área Especializada – Médico Clínico | 22/25 | 25/25 | anulada 2, desatualizada 1 |
 | F027 | 2014 | FGV | Câmara Municipal do Recife/PE | Médico | 28/30 | 39/40 | anulada 2, imagem 1 |
-| P117 | 2022 | METROCAPITAL Soluções | Prefeitura Municipal de Nova Odessa/SP | Médico Clínico Geral Mensalista | 19/20 | — | desatualizada 1 |
+| P117 | 2022 | METROCAPITAL Soluções | Prefeitura Municipal de Nova Odessa/SP | Médico Clínico Geral Mensalista | 19/20 | 16/20 | desatualizada 1, imagem 3, gabarito-contestado 1 |
 | P153 | 2026 | FUNDATEC | IPE Prev/RS | Perito e Auditor Médico | 19/20 | — | ilegivel 1 |
-| P124 | 2025 | Instituto Ágata | Prefeitura de Terra Santa/PA | Médico Clínico Geral | 10/10 | — |  |
+| P124 | 2025 | Instituto Ágata | Prefeitura de Terra Santa/PA | Médico Clínico Geral | 10/10 | 20/20 |  |
 | P126 | 2025 | FUNDATEC | Instituto Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 28/30 | — | anulada 2 |
 | P131 | 2024 | Avança SP | Prefeitura de Caieiras/SP | Médico Legista | 25/25 | — |  |
 | P162 | 2021 | UEG | Prefeitura de Ceres/GO | Médico Perito | 5/5 | — |  |
@@ -163,7 +163,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P138 | 2013 | IBFC | Ministério Público do Estado de São Paulo | Analista de Promotoria I (Área da Saúde – Médico Legista) | 34/35 | — | anulada 1 |
 | P139 | 2013 | FUMARC | Polícia Civil de Minas Gerais | Médico Legista | 44/50 | — | desatualizada 1, fora-do-escopo 5 |
 | P141 | 2012 | BIORIO | Prefeitura de Resende/RJ | Médico Legista | 28/30 | — | desatualizada 2 |
-| P125 | 2011 | FUNCAB | Perícia Forense do Estado do Ceará (PEFOCE) | Médico Perito Legista de 1ª Classe | 10/10 | — |  |
+| P125 | 2011 | FUNCAB | Perícia Forense do Estado do Ceará (PEFOCE) | Médico Perito Legista de 1ª Classe | 10/10 | 70/70 |  |
 | P146 | 2011 | Makiyama | Prefeitura Municipal de Jundiaí/SP | Médico Legista | 27/29 | — | desatualizada 2 |
 | P145 | 2010 | Fundação Universa | Governo do Estado de Goiás (SECTEC/SSP) | Médico-Legista (código 101) | 18/22 | — | anulada 4 |
 | P181 | 2026 | Fundatec | GHC – Grupo Hospitalar Conceição/RS | Médico (Medicina do Trabalho) | 25/40 | — | duplicada 15 |
