@@ -89,7 +89,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Luiz Aleksandro.',
     ],
     correta: 2,
-    comentario: 'Erasmo Carlos morreu em 22 de novembro de 2022, data que identifica o músico. A canção é uma parceria dele com Roberto Carlos, que não morreu em 2022 e é o distrator mais forte; a banca considerou Erasmo, mas a formulação “compôs e gravou” é discutível, porque a gravação mais conhecida é de Roberto. Pelo gabarito, a resposta é a alternativa C.',
+    comentario: 'Erasmo Carlos morreu em 22 de novembro de 2022, data que identifica o músico. A canção é uma parceria dele com Roberto Carlos. Pelo gabarito, a resposta é a alternativa C. Gabarito discutível: a gravação mais conhecida de “É preciso saber viver” é a de Roberto Carlos, e a formulação “compôs e gravou” pode levar a essa leitura.',
     origem: { banca: 'FUNDATEC', orgao: 'Prefeitura de Casca/RS', cargo: 'Médico Clínico Geral', ano: 2023, numero: 14 },
   },
   {
@@ -192,7 +192,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Getúlio Vargas e Floriano Peixoto.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a resposta é a B: Getúlio Vargas e José Sarney. A questão cobra a lista de ocupantes de cadeiras da ABL além de FHC, e a banca considerou essa lista na data da prova. Como a composição muda com o tempo, o dado deve ser conferido em fonte atualizada da Academia antes de ser usado como referência.',
+    comentario: 'Pelo gabarito, a resposta é a B: Getúlio Vargas e José Sarney, que ocuparam cadeiras da Academia Brasileira de Letras além de Fernando Henrique Cardoso. Marco Maciel foi vice-presidente, e não presidente da República. Floriano Peixoto morreu em 1895, antes da fundação da Academia, em 1897, e por isso não pode ter ocupado cadeira nela.',
     origem: { banca: 'MAKIYAMA', orgao: 'Prefeitura de Jundiaí/SP', cargo: 'Médico Legista', ano: 2013, numero: 7 },
   },
   {
@@ -708,7 +708,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'A desigualdade social.',
     ],
     correta: 3,
-    comentario: 'Pelo gabarito, a desigualdade social é o fator de maior peso. A fome decorre sobretudo do acesso desigual à renda e aos alimentos, e não de choques pontuais como frio, calor ou violência. O enunciado não traz dados de Goiás, e a resposta depende de conhecer o panorama citado e os indicadores de insegurança alimentar do IBGE.',
+    comentario: 'Pelo gabarito, a desigualdade social é o fator de maior peso. A fome decorre sobretudo do acesso desigual à renda e aos alimentos, e não de choques pontuais como frio, calor ou violência. O enunciado não traz dados sobre Goiás, e a crise financeira também poderia aparecer como fator, por isso a resposta é atribuída ao gabarito.',
     origem: { banca: 'Instituto Verbena (IV/UFG)', orgao: 'Prefeitura de Valparaíso de Goiás/GO', cargo: 'Médico Clínico Geral', ano: 2026, numero: 16 },
   },
   {
@@ -794,7 +794,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'O aumento também do consumo de alimentos – grãos, carnes, leite e ovos – em países africanos.',
     ],
     correta: 0,
-    comentario: 'O texto explica a crise pelo desequilíbrio entre oferta e procura: a oferta cai e a procura cresce, e o preço sobe. O crescimento da população mundial é o fator que aumenta a procura por alimentos, por isso a alternativa A é a do gabarito. As demais não aparecem no texto: guerras, efeito estufa, petróleo e biocombustíveis e o consumo em países africanos são temas distintos da relação entre oferta e procura que o trecho descreve.',
+    comentario: 'O texto explica a crise pelo desequilíbrio entre oferta e procura: a oferta cai e a procura cresce, e o preço sobe. Gabarito discutível: o crescimento da população mundial (A) é o fator mais geral da procura, e a alternativa E também aponta aumento do consumo, embora cite países africanos que o texto não menciona. As demais não correspondem à relação entre oferta e procura que o trecho descreve: guerras, efeito estufa, petróleo e biocombustíveis são temas distintos.',
     origem: { banca: 'Makiyama', orgao: 'Prefeitura Municipal de Jundiaí/SP', cargo: 'Médico Legista', ano: 2011, numero: 2 },
   },
   {
@@ -966,7 +966,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Sabedoria.',
     ],
     correta: 3,
-    comentario: 'O trecho é de Edgar Morin, em Os sete saberes necessários à educação do futuro, no capítulo sobre ensinar a compreensão. Lá, o autoexame permanente de si mesmo aparece sob o nome de introspecção, um dos caminhos da compreensão humana. Autocrítica é o distrator mais forte, mas o termo usado pelo autor para essa prática é introspecção.',
+    comentario: 'Pelo gabarito, a prática mental do autoexame corresponde à introspecção, caminho de humanização das relações segundo o texto de Morin. A autocrítica é o distrator mais forte, porque também envolve olhar para si, mas o texto descreve um exame interior, que é a introspecção.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Gaspar/SC', cargo: 'Médico do Trabalho', ano: 2020, numero: 29 },
   },
   {
@@ -1233,7 +1233,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Sabedoria.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a B: o autoexame é um olhar para dentro, que a banca associa à introspecção. A autocrítica (A) é outra leitura possível, pois o texto fala em autoexame crítico, por isso a questão é discutível. Fica registrado no relatório para revisão; a chave oficial é mantida.',
+    comentario: 'Gabarito discutível: pelo gabarito, a B (introspecção), já que o autoexame é um olhar para dentro. A autocrítica (A) também se sustenta, pois o texto fala em autoexame crítico; a chave oficial é mantida.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Gaspar/SC', cargo: 'Médico Clínico Geral', ano: 2020, numero: 29 },
   },
   {
@@ -1251,7 +1251,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'V – F – F.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, a sequência é V – F – F. A primeira é verdadeira: a investigação ética não impõe um único código moral como racionalmente preferível. A segunda e a terceira são falsas, porque \'o que devemos fazer?\' é a questão central da moral, e não a pergunta básica da ética, e a pergunta da moral não é \'por que devemos fazer\'.',
+    comentario: 'Gabarito discutível: pelo gabarito, a sequência é V – F – F. A primeira é verdadeira. As duas outras são dadas como falsas porque a chave não aceita “O que devemos fazer?” como pergunta básica da ética, nem “Por que devemos fazer?” como questão central da moral; convém conferir essa formulação no manual da disciplina.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Gaspar/SC', cargo: 'Médico Clínico Geral', ano: 2020, numero: 30 },
   },
   {
@@ -1823,22 +1823,6 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     origem: { banca: 'FGV', orgao: 'TRT da 16ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 28 },
   },
   {
-    id: 'cg-literatura-qprova-0003',
-    temaId: 'cg-literatura',
-    formato: 'multipla',
-    dificuldade: 2,
-    enunciado: 'VI ONTEM UM BICHO NA IMUNDÍCIE DO PÁTIO\nCATANDO COMIDA ENTRE OS DETRITOS.\n\nQUANDO ACHAVA ALGUMA COISA,\nNÃO EXAMINAVA NEM CHEIRAVA:\n\nENGOLIA COM VORACIDADE.\n\nO BICHO NÃO ERA UM CÃO,\nNÃO ERA UM GATO,\nNÃO ERA UM RATO.\n\nO BICHO...\n...MEU DEUS...\n\n...ERA UM HOMEM.\n(O bicho — Manuel Bandeira (Disponível em: https://suburbanodigital.blogspot.com/2019/07/tirinha-do-armandinho-vi-ontem-um-bicho-na-imundicie-do-patio.html. Acesso em: 27 abr. 2022.))\n\nLeia os quadrinhos a seguir, em que se apresenta o poema “O bicho”, de Manuel Bandeira, para responder às questões 13 e 14.\n\nO poema que os quadrinhos de Armandinho reproduzem foi escrito na década de 40, e a referência a ele justifica-se pelo fato de',
-    alternativas: [
-      'a denúncia social feita por Bandeira ser uma referência para criticar um problema ainda vivenciado na sociedade atual.',
-      'o autor da tirinha – Alexandre Becker – visar, com este texto, a prestar uma homenagem ao consagrado poeta brasileiro Manuel Bandeira.',
-      'o poema, por se tratar de um texto de autoria consagrada, promover o personagem Armandinho, criado nos últimos anos.',
-      'os quadrinhos, assim como a literatura, mostrarem a realidade vivida pela sociedade e promoverem críticas a determinados valores morais de diferentes tempos.',
-    ],
-    correta: 0,
-    comentario: 'A tirinha reaproveita o poema “O bicho” para denunciar a indiferença diante de pessoas em situação de rua, o que mantém a atualidade da crítica de Bandeira. Por isso a referência se justifica pela denúncia social, alternativa A. A B transforma a tirinha em homenagem, o que o texto não indica; a C atribui à autoria consagrada um peso que não explica a referência; a D generaliza a função dos quadrinhos e não fala do poema.',
-    origem: { banca: 'FUNDEP', orgao: 'Prefeitura Municipal de Lavras/MG', cargo: 'Médico Clínico Geral (código 343)', ano: 2022, numero: 13 },
-  },
-  {
     id: 'cg-meio-ambiente-qprova-0001',
     temaId: 'cg-meio-ambiente',
     formato: 'certo-errado',
@@ -1906,5 +1890,18 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     comentario: 'Errado. O licenciamento ambiental é prévio à instalação e à operação de atividades potencialmente poluidoras, conforme a Lei 6.938/1981, art. 10. Ele não é ação posterior. O erro do item é a posterioridade, e o candidato deve lembrar que o licenciamento é condição para a obra.',
     fundamento: 'Lei 6.938/1981, art. 10',
     origem: { banca: 'Cebraspe', orgao: 'Ministério Público do Estado do Tocantins', cargo: 'Analista Ministerial Especializado – Medicina', ano: 2024, numero: 47 },
+  },
+  {
+    id: 'cg-meio-ambiente-qprova-0007',
+    temaId: 'cg-meio-ambiente',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    textoBaseId: 'tx-prova-c029-t3',
+    enunciado: 'Considerando o texto precedente, julgue os próximos itens.\nA legislação atual estabelece normas nacionais para serviços de saneamento básico no país, pautando-se pela integralidade e a universalidade: a primeira se refere a acesso, eficiência e resultados; e a segunda, a todos os cidadãos terem direito a serviços de saneamento básico.',
+    gabaritoCE: true,
+    comentario: 'Certo pelo gabarito oficial. A Lei 11.445/2007, com as mudanças da Lei 14.026/2020, fixa normas nacionais para o saneamento e tem a universalização do acesso como princípio, com o direito de todos ao serviço. A descrição da integralidade feita pelo texto foi a adotada pela banca. Uma leitura mais estrita do conceito legal merece conferência no art. 2º da lei.',
+    fundamento: 'Lei 11.445/2007, art. 2º (com a redação da Lei 14.026/2020)',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Científica de Alagoas (POLC/AL)', cargo: 'Perito Médico-Legista', ano: 2022, numero: 22 },
   },
 ];

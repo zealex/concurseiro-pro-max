@@ -1048,7 +1048,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'III, apenas.',
     ],
     correta: 1,
-    comentario: 'Gabarito B (I e III). A I segue a diretriz do art. 13: a demanda espontânea deve ser avaliada e encaminhada, mesmo quando a resolução imediata não é possível. A III reproduz o acesso territorializado que a portaria prevê para a rede municipal. A II é a afirmação mais delicada, pois o gabarito a considerou incorreta; a leitura do art. 13 na íntegra é o que decide, e o termo "atendimento integrado" precisa ser conferido na norma.',
+    comentario: 'Gabarito B (I e III). A I segue a diretriz do art. 13: a demanda espontânea deve ser avaliada e encaminhada, mesmo quando a resolução imediata não é possível. A III reproduz o acesso territorializado que a portaria prevê para a rede municipal. Gabarito discutível: a II é a afirmação mais delicada, pois o gabarito a considerou incorreta; a leitura do art. 13 na íntegra é o que decide, e o termo "atendimento integrado" precisa ser conferido na norma.',
     fundamento: 'Portaria 22/2016 (Florianópolis), art. 13',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Florianópolis/SC', cargo: 'Médico de Família e Comunidade', ano: 2024, numero: 16 },
   },

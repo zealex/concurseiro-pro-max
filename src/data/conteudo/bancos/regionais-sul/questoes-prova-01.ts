@@ -410,7 +410,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'O brasão destaca as primeiras cidades alagoanas, Porto Calvo e Penedo, e as riquezas agrícolas locais: cana-de-açúcar e algodão.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, o brasão destaca as primeiras cidades alagoanas, Porto Calvo e Penedo, e as riquezas agrícolas do estado, a cana-de-açúcar e o algodão. Esse é um fato local que não consigo confirmar com segurança, e atribuo a resposta ao gabarito. Antes de usar a questão, confira a descrição oficial dos símbolos estaduais na lei que os instituiu.',
+    comentario: 'Pelo gabarito, o brasão destaca as primeiras cidades alagoanas, Porto Calvo e Penedo, e as riquezas agrícolas do estado, a cana-de-açúcar e o algodão. Trata-se de fato local que não foi possível confirmar com fonte independente, por isso a resposta é atribuída ao gabarito. As demais alternativas não correspondem à descrição atribuída pelo gabarito.',
     origem: { banca: 'Instituto Bahia', orgao: 'Prefeitura de Olho d\'Água Grande/AL', cargo: 'Médico PSF', ano: 2023, numero: 24 },
   },
   {
@@ -829,7 +829,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'I, II e III.',
     ],
     correta: 2,
-    comentario: 'Corretas a I e a III: Gaspar apareceu entre as 50 melhores cidades do Índice de Desenvolvimento Urbano para Longevidade e mantém a Faculdade Integrativa para a Terceira Idade, gratuita. A II está errada: o último censo antes da prova foi realizado em 2010, não em 2011. Em prova municipal, datas de censo do IBGE são pegadinha frequente.',
+    comentario: 'Pelo gabarito, I e III estão corretas: Gaspar aparece entre as 50 melhores cidades do Índice de Desenvolvimento Urbano para Longevidade e mantém a Faculdade Integrativa para a Terceira Idade, gratuita. A II está errada: o último censo antes da prova foi realizado em 2010, não em 2011.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Gaspar/SC', cargo: 'Médico do Trabalho', ano: 2020, numero: 26 },
   },
   {
@@ -847,7 +847,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       '30 mil habitantes.',
     ],
     correta: 1,
-    comentario: 'A estimativa do IBGE na época da prova dava a Gaspar cerca de 70 mil habitantes, e o Censo 2022 confirmou a ordem de grandeza (cerca de 72 mil). População aproximada do município é uma das perguntas mais comuns de conhecimentos locais: consulte o IBGE Cidades antes da prova.',
+    comentario: 'Pelo gabarito, Gaspar tinha cerca de 70 mil habitantes na época da prova. Dados populacionais de município mudam a cada censo, por isso a conferência deve ser feita no IBGE Cidades.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Gaspar/SC', cargo: 'Médico do Trabalho', ano: 2020, numero: 27 },
   },
   {
@@ -1152,7 +1152,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Santa Catarina – São Paulo',
     ],
     correta: 0,
-    comentario: 'Pelo gabarito, as lacunas são Paraná e Rio Grande do Sul, extremos da rota dos tropeiros que atravessava o planalto catarinense. É história local, que o candidato deve conferir na fonte oficial do município. Nas demais alternativas, ao menos um dos estados citados não integra essa rota, ou a combinação troca a ordem dos extremos.',
+    comentario: 'Pelo gabarito, as lacunas são Paraná e Rio Grande do Sul, extremos da Estrada das Tropas citada no enunciado. Trata-se de história local, cuja confirmação depende da fonte oficial do município. A combinação das demais alternativas não é a indicada pela chave.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Monte Castelo/SC', cargo: 'Médico (Clínico Geral)', ano: 2024, numero: 6 },
   },
   {
@@ -1170,7 +1170,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Rio Urussanga.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, o principal rio de Monte Castelo é o Canoinhas, o que deve ser conferido no site da prefeitura, a fonte citada no enunciado. Os demais nomes são rios de outras regiões de Santa Catarina, sem relação com o território do município. Em prova municipal, dados de rios, relevo e limites costumam cair porque constam do portal oficial.',
+    comentario: 'Pelo gabarito, o principal rio do município é o Canoinhas. Trata-se de dado a conferir no site oficial da prefeitura, fonte citada no enunciado. Os demais nomes são rios catarinenses que a chave não aceita como principal do município.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Monte Castelo/SC', cargo: 'Médico (Clínico Geral)', ano: 2024, numero: 7 },
   },
   {
@@ -1206,7 +1206,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'F – F – F.',
     ],
     correta: 0,
-    comentario: 'Pelo gabarito, a sequência é F – F – V: as duas primeiras afirmativas são falsas e a terceira é verdadeira. O caderno não traz o histórico local, então a primeira e a segunda devem ser confirmadas no site da prefeitura e na história oficial do município antes de reutilizar. Resposta: alternativa A.',
+    comentario: 'Pelo gabarito, a sequência é F – F – V: as duas primeiras afirmativas são falsas e a terceira é verdadeira. O caderno não traz o histórico local, então a primeira e a segunda dependem de confirmação no site da prefeitura e na história oficial do município. Resposta: alternativa A.',
     origem: { banca: 'FUNDATEC', orgao: 'Prefeitura de Vila Maria/RS', cargo: 'Médico Clínico Geral 20h', ano: 2024, numero: 11 },
   },
   {
@@ -1278,7 +1278,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'I, II e III.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, as três assertivas são corretas: tratam da origem do nome, da condição de distrito de Guaporé e da lei de criação do município em 1954. Como são fatos locais que não é possível confirmar apenas pelo caderno, a resposta segue a chave oficial. Antes de usar a questão, confira a data e o número da lei no site da prefeitura e na história oficial do município.',
+    comentario: 'Pelo gabarito, as três assertivas são corretas: tratam da origem do nome, da condição de distrito de Guaporé e da lei de criação do município em 1954. São fatos locais que o caderno não permite confirmar, por isso a resposta segue a chave oficial.',
     origem: { banca: 'FUNDATEC', orgao: 'Prefeitura de Casca/RS', cargo: 'Médico Clínico Geral', ano: 2023, numero: 11 },
   },
   {
@@ -1310,7 +1310,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'À exploração desmedida dos minérios abundantes na região.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a dificuldade é atribuída à distância dos grandes centros hospitalares, comerciais e culturais, que isolava a localidade nos primeiros anos. A A culpa a população, algo que o trecho não afirma. A C nega a existência de recursos naturais, enquanto o texto só fala em dificuldades de desenvolvimento. A D atribui a dificuldade a uma exploração de minérios que o enunciado não menciona. Por ser um dado local, a história do município deve ser conferida no site da prefeitura antes da prova.',
+    comentario: 'Pelo gabarito, a dificuldade é atribuída à distância dos grandes centros hospitalares, comerciais e culturais, que isolava a localidade nos primeiros anos. A A culpa a população, algo que o trecho não afirma. A C nega a existência de recursos naturais, enquanto o texto só fala em dificuldades de desenvolvimento. A D atribui a dificuldade a uma exploração de minérios que o enunciado não menciona. Por ser um dado local, a história do município deve ser conferida no site da prefeitura antes de usar a questão como base de estudo.',
     origem: { banca: 'AMEOSC', orgao: 'Prefeitura Municipal de São José do Cedro/SC', cargo: 'Médico ESF', ano: 2025, numero: 19 },
   },
   {
@@ -1328,7 +1328,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Espiritismo Kardecista.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a origem do Kerbfest está na tradição luterana trazida pelos imigrantes europeus, que valoriza a liturgia, a educação comunitária e os rituais coletivos. As demais denominações listadas não se ligam à colonização de Céu Azul. Como se trata de tradição local, a resposta deve ser confirmada no site da prefeitura e nas publicações do município antes da prova.',
+    comentario: 'Pelo gabarito, a origem do Kerbfest está na tradição luterana trazida pelos imigrantes europeus, que valoriza a liturgia, a educação comunitária e os rituais coletivos. As demais denominações listadas não se ligam à colonização de Céu Azul. Como se trata de tradição local, a resposta deve ser confirmada no site da prefeitura e nas publicações do município antes de usar a questão como base de estudo.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Céu Azul/PR', cargo: 'Médico E.S.F.', ano: 2025, numero: 12 },
   },
   {
@@ -1346,7 +1346,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Terra dos Pinheirais.',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, o título é Capital do Oxigênio, que reforça a identidade de destino ecológico ligada à cobertura florestal e às reservas legais. Os demais nomes não correspondem ao título do município, segundo o gabarito. Como é título oficial de município, a resposta deve ser confirmada no site da prefeitura antes da prova, porque é pegadinha de conhecimento local.',
+    comentario: 'Pelo gabarito, o título é Capital do Oxigênio, que reforça a identidade de destino ecológico ligada à cobertura florestal e às reservas legais. Os demais nomes não correspondem ao título do município, segundo o gabarito. Como é título oficial de município, a resposta deve ser confirmada no site da prefeitura antes de usar a questão como base de estudo, porque é pegadinha de conhecimento local.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Céu Azul/PR', cargo: 'Médico E.S.F.', ano: 2025, numero: 14 },
   },
   {
@@ -1381,7 +1381,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Folguedo do Cavalo-Marinho.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a Irmandade dos Cossacos é o grupo que mantém a Vigília ao Santo Sudário na Páscoa, tradição ligada à colonização ucraniana do município. As demais manifestações são de outras tradições ou regiões, como a marujada e o folguedo do cavalo-marinho. Como se trata de grupo local, a confirmação deve ser feita nas fontes da prefeitura antes da prova.',
+    comentario: 'Pelo gabarito, a Irmandade dos Cossacos é o grupo que mantém a Vigília ao Santo Sudário na Páscoa, tradição ligada à colonização ucraniana do município. As demais manifestações são de outras tradições ou regiões, como a marujada e o folguedo do cavalo-marinho. Como se trata de grupo local, a confirmação deve ser feita nas fontes da prefeitura antes de usar a questão como base de estudo.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Prudentópolis/PR', cargo: 'Médico Clínico Geral', ano: 2024, numero: 21 },
   },
   {
@@ -1399,7 +1399,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Apenas III e IV.',
     ],
     correta: 0,
-    comentario: 'Pelo gabarito, são distritos de Prudentópolis apenas Patos Velhos (I) e Jaciaba (IV). Porto Camargo (II) e Ibema (III) não são distritos do município, segundo o gabarito. Como a divisão administrativa é dado local, a questão exige conferir a lei municipal de divisão territorial ou o IBGE Cidades antes da prova.',
+    comentario: 'Pelo gabarito, são distritos de Prudentópolis apenas Patos Velhos (I) e Jaciaba (IV). Porto Camargo (II) e Ibema (III) não são distritos do município, segundo o gabarito. Como a divisão administrativa é dado local, a questão exige conferir a lei municipal de divisão territorial ou o IBGE Cidades antes de usar a questão como base de estudo.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Prudentópolis/PR', cargo: 'Médico Clínico Geral', ano: 2024, numero: 23 },
   },
   {
@@ -1489,7 +1489,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'São corretas as afirmativas 1, 2 e 3.',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, são corretas as afirmativas 1 e 3, e a 2 não é aceita. Os dados são do IBGE e não os conferi aqui, então a justificativa fica atribuída à chave. Para resolver, basta conferir cada afirmativa com o dado da fonte: a 1 traz a taxa de 8,35 por mil e a posição 144 entre 295 municípios de Santa Catarina; a 2 traz o percentual de esgotamento sanitário adequado, que é o ponto em que a banca diverge. A alternativa C é a única que reúne 1 e 3 sem a 2.',
+    comentario: 'Pelo gabarito, são corretas as afirmativas 1 e 3, e a 2 é dada como errada. Os dados são do IBGE e não os conferi aqui, então a justificativa fica atribuída à chave. Para resolver, basta conferir cada afirmativa com o dado da fonte: a 1 traz a taxa de 8,35 por mil e a posição 144 entre 295 municípios de Santa Catarina; a 2 traz o percentual de esgotamento sanitário adequado, que é o ponto em que a banca diverge. A alternativa C é a única que reúne 1 e 3 sem a 2.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Balneário Camboriú/SC', cargo: 'Médico Clínico Geral', ano: 2023, numero: 10 },
   },
   {
@@ -1689,7 +1689,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Domínio de altitudes elevadas e picos nevados durante o inverno.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, o município está em planície fluvial coberta pela Floresta Amazônica (B). Os demais traços não correspondem ao Acre: o clima do estado é equatorial úmido, sem formações áridas de semiárido (A), não há litoral com dunas (C) e não há altitudes com neve (D). A característica é de conhecimento local, e vale conferir o perfil do município no IBGE Cidades.',
+    comentario: 'Pelo gabarito, o município está em planície fluvial coberta pela Floresta Amazônica (B). Os demais traços não correspondem ao Acre: o clima do estado é equatorial úmido, sem formações áridas típicas do semiárido (A), não há litoral com dunas (C) e não há altitudes com neve (D). Trata-se de conhecimento local, não confirmado com fonte independente, por isso a resposta é atribuída ao gabarito.',
     origem: { banca: 'DECORP', orgao: 'Prefeitura de Rodrigues Alves/AC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 9 },
   },
   {
@@ -1722,7 +1722,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'O hino retrata a diversidade étnica e cultural presente na cidade de Olho D’Água, celebrando a união dos diferentes povos.',
     ],
     correta: 0,
-    comentario: 'Fato local que não consigo confirmar com segurança: atribuo ao gabarito a resposta A, segundo a qual o hino enfatiza a educação e o conhecimento na formação da identidade da cidade. Antes de usar a questão, confira o texto oficial do hino no site da prefeitura. Em prova municipal, letra de hino e símbolos do município são cobrados com frequência, e a leitura da letra resolve a dúvida.',
+    comentario: 'Pelo gabarito, o hino enfatiza a educação e o conhecimento na formação da identidade da cidade. Trata-se de fato local que não foi possível confirmar com fonte independente, por isso a resposta é atribuída ao gabarito. As demais alternativas descrevem temas que não correspondem a essa leitura do hino.',
     origem: { banca: 'Instituto Bahia', orgao: 'Prefeitura de Olho d\'Água Grande/AL', cargo: 'Médico PSF', ano: 2023, numero: 19 },
   },
   {
@@ -1740,7 +1740,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Papanduva, Bela Vista do Toldo e Timbó Grande',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, Três Barras, Papanduva e Rio Negro são os municípios que fazem divisa com Mafra. Joinville fica no litoral norte e Pato Branco e Antonio Olinto estão no Paraná ou em outra região, o que os afasta da lista. Trata-se de conhecimento local: confirme no mapa do IBGE antes da prova.',
+    comentario: 'Pelo gabarito, Três Barras, Papanduva e Rio Negro são os municípios que fazem divisa com Mafra. Joinville fica no litoral norte, e Pato Branco e Antonio Olinto estão no Paraná, o que os afasta da lista. Como se trata de dado local, o gabarito é a referência.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Mafra/SC', cargo: 'Médico do Trabalho (S19)', ano: 2024, numero: 16 },
   },
   {
@@ -1758,7 +1758,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Museu Cruz e Souza',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, o Museu da Terra e da Vida é a atração de Mafra. Os demais equipamentos pertencem a outras cidades: a Pinacoteca é de São Paulo, o Museu da República fica no Rio de Janeiro, o Museu Cruz e Souza é de Florianópolis, e o Museu da Imagem e do Som também não é de Mafra. Como é conhecimento local, confira no site da prefeitura.',
+    comentario: 'Pelo gabarito, o Museu da Terra e da Vida é a atração de Mafra. Os demais equipamentos não são de Mafra: a Pinacoteca é de São Paulo, o Museu da República fica no Rio de Janeiro e o Museu Cruz e Souza é de Florianópolis.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Mafra/SC', cargo: 'Médico do Trabalho (S19)', ano: 2024, numero: 17 },
   },
   {
@@ -1776,7 +1776,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Uranianos e Ingleses',
     ],
     correta: 0,
-    comentario: 'Pelo gabarito, Mafra recebeu colonizadores alemães e bucovinos, que deixaram marcas na música, na dança, na culinária e na arquitetura. As demais combinações misturam povos que não colonizaram o município, e uranianos não é um povo histórico. Trata-se de conhecimento local da história do município, que deve ser conferido em fontes oficiais.',
+    comentario: 'Pelo gabarito, Mafra recebeu colonizadores alemães e bucovinos, que deixaram marcas na música, na dança, na culinária e na arquitetura. As demais alternativas trazem povos que, segundo o gabarito, não colonizaram o município.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Mafra/SC', cargo: 'Médico do Trabalho (S19)', ano: 2024, numero: 18 },
   },
   {
@@ -1794,7 +1794,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       '105.286 habitantes.',
     ],
     correta: 1,
-    comentario: 'O Censo 2022 do IBGE é a referência, e o gabarito indica cerca de 55.286 habitantes para Mafra. Os demais valores trocam algarismos ou usam números de outros municípios ou de censos anteriores. Como dado de município, a conferência deve ser feita no IBGE Cidades, que é a fonte oficial dos censos.',
+    comentario: 'Pelo gabarito, Mafra tinha 55.286 habitantes no Censo 2022 do IBGE, o que corresponde à alternativa B. Os demais números não são o resultado desse censo, segundo o gabarito. Para dados de município, a fonte é o IBGE Cidades.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Mafra/SC', cargo: 'Médico do Trabalho (S19)', ano: 2024, numero: 20 },
   },
   {
@@ -1802,7 +1802,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     temaId: 'reg-pi-geografia',
     formato: 'multipla',
     dificuldade: 2,
-    enunciado: 'Com base no perfil territorial, econômico e turístico do Piauí e das regiões interioranas, como Marcos Parente, analise as afirmativas:\nI. A valorização de roteiros de turismo rural e ecológico pode ser uma estratégia para diversificar a economia de municípios de baixa densidade populacional.\nII. Regiões com baixa densidade e grandes extensões territoriais tendem a não possuir potencial turístico associado à natureza ou cultura local.\nIII. A presença de tradição agropecuária, aliada à cultura local e hospitalidade regional, pode fortalecer o turismo de experiência em municípios como Marcos Parente.\nEstá correto o que se afirma em:',
+    enunciado: 'Com base no perfil territorial, econômico e turístico do Piauí e das regiões interioranas, como Marcos Parente, analise as afirmativas:\nI. A valorização de roteiros de turismo rural e ecológico pode ser uma estratégia para diversificar a economia de municípios de baixa densidade populacional.\nII. Regiões com baixa densidade e grandes extensões territoriais tendem a não possuir potencial turístico associado à natureza ou cultura local.\nIII. A presença de tradição agropecuária, aliado à cultura local e hospitalidade regional, pode fortalecer o turismo de experiência em municípios como Marcos Parente.\nEstá correto o que se afirma em:',
     alternativas: [
       'I apenas.',
       'II apenas.',
@@ -1828,7 +1828,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Maringá.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a Ponte da Integração fica em Foz do Iguaçu, o mesmo município da Ponte da Amizade, cuja sobrecarga motivou a nova estrutura. Cascavel, Guaíra, Londrina e Maringá não são a sede dessas pontes internacionais com o Paraguai. A questão exige localizar a cidade que concentra as duas pontes com o Paraguai.',
+    comentario: 'Pelo gabarito, a Ponte da Integração fica em Foz do Iguaçu, o mesmo município da Ponte da Amizade, cuja sobrecarga motivou a nova estrutura. As demais cidades não são, segundo o gabarito, a sede dessa ponte. A questão exige localizar a cidade que concentra as duas pontes com o Paraguai.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Céu Azul/PR', cargo: 'Médico E.S.F.', ano: 2025, numero: 19 },
   },
   {

@@ -3,24 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_12: QuestaoTreino[] = [
   {
-    id: 'lp-tipologia-qprova-0038',
-    temaId: 'lp-tipologia',
-    formato: 'multipla',
-    dificuldade: 2,
-    textoBaseId: 'tx-prova-p080-t2',
-    enunciado: 'Marque a alternativa CORRETA acerca da tipologia textual predominante empregada na construção textual do primeiro parágrafo do Texto II.',
-    alternativas: [
-      'Trata-se de um fragmento predominantemente narrativo, pois apresenta uma série de ações encadeadas.',
-      'Trata-se de um fragmento predominantemente descritivo, haja vista a construção visual de um cenário a partir da descrição de elementos que o compõem.',
-      'Trata-se de um fragmento predominantemente dissertativo argumentativo, pois defende o ponto de vista de um dos personagens e apresenta argumentos.',
-      'Trata-se de um fragmento predominantemente expositivo, pois visa informar as características físicas dos personagens.',
-      'Trata-se de um fragmento exclusivamente injuntivo, haja vista que tem como objetivo apresentar instruções de comportamento.',
-    ],
-    correta: 1,
-    comentario: 'O primeiro parágrafo monta o cenário: a família em torno do fogo, o frio, as goteiras, o vento e o barulho do rio. São descrições de elementos que compõem o ambiente, e por isso a tipologia predominante é a descritiva (alternativa B). Não há sequência de ações (A), defesa de tese (C), informação sobre características físicas (D) nem instruções (E).',
-    origem: { banca: 'CPCON/UEPB', orgao: 'Prefeitura de Cuité/PB', cargo: 'Médico Clínico Geral', ano: 2026, numero: 12 },
-  },
-  {
     id: 'lp-tipologia-qprova-0039',
     temaId: 'lp-tipologia',
     formato: 'multipla',
@@ -974,7 +956,7 @@ export const QUESTOES_PROVA_12: QuestaoTreino[] = [
       'Vem trabalhar com nós; aqui existe muitas oportunidades de crescimento pessoal e profissional.',
     ],
     correta: 1,
-    comentario: 'Pela chave, a B: com o pronome “tu”, o verbo “possas” vem na segunda pessoa, e o imperativo “leva” corresponde a tu. A A usa “é” (verbo) no lugar de “e” (conjunção). A C usa “haverão” com o sentido de existir, que é impessoal e fica no singular (haverá). A E usa “com nós” (o certo é conosco) e “existe” com plural (o certo é existem). A D está de acordo com a norma, e a chave a dá como alternativa de conjugação e de pronome corretos.',
+    comentario: 'Gabarito discutível: pela chave, a B é a correta, com o pronome “tu”, o verbo “possas” vem na segunda pessoa, e o imperativo “leva” corresponde a tu. A A usa “é” (verbo) no lugar de “e” (conjunção). A C usa “haverão” com o sentido de existir, que é impessoal e fica no singular (haverá). A E usa “com nós” (o certo é conosco) e “existe” com plural (o certo é existem). A D também está de acordo com a norma (subjuntivo futuro em “propor” e “lhe comunicaremos”), o que a torna uma segunda leitura possível.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Concórdia/SC', cargo: 'Médico Generalista 35h', ano: 2024, numero: 8 },
   },
   {
@@ -1327,7 +1309,7 @@ export const QUESTOES_PROVA_12: QuestaoTreino[] = [
       'III e V.',
     ],
     correta: 2,
-    comentario: 'Pela chave, C (II e IV). “Proviu” está errado, pois o pretérito de prover é “proveu” (II). “Intervieram” é a forma regular de intervir, conjugado como vir (I). A discussão está em III, IV e V: “revir”, “provirem” e “reveem” seguem ou não a conjugação de ver e vir, conforme a leitura de cada verbo, e a chave os trata de forma que o item fica discutível. A dúvida fica registrada no relatório.',
+    comentario: 'Pela chave, C (II e IV). “Proviu” está errado, pois o pretérito de prover é “proveu” (II). “Intervieram” é a forma regular de intervir, conjugado como vir (I). Gabarito discutível: a classificação das formas “revir”, “provirem” e “reveem” (III, IV e V) depende da leitura de cada verbo, e a chave as trata de modo que o item fica contestável.',
     origem: { banca: 'FUNCAB', orgao: 'Instituto de Previdência dos Servidores do Estado do Espírito Santo (IPAJM/ES)', cargo: 'Médico Perito', ano: 2014, numero: 9 },
   },
   {

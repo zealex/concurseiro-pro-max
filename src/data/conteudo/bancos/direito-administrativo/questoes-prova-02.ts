@@ -35,7 +35,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Contratos de serviços contínuos admitem prorrogação, desde que atendidos os requisitos legais e a vantajosidade.',
     ],
     correta: 1,
-    comentario: 'Pela Lei 14.133/2021, o contrato tem prazo determinado, previsto no edital e no contrato; não existe contrato administrativo de prazo indeterminado. Por isso B é a incorreta. As alternativas A e D descrevem a regra da vigência ligada aos créditos orçamentários e suas exceções legais, e C e E descrevem as condições da prorrogação, que exige motivação, vantajosidade e previsão legal. Essas quatro estão corretas, e a banca pediu a incorreta.',
+    comentario: 'A duração contratual deve seguir a vigência dos créditos orçamentários e pode ultrapassar o exercício nas hipóteses legais; a prorrogação exige justificativa e vantajosidade. Pela Lei 14.133/2021, o contrato tem prazo determinado, previsto no edital e no contrato; não existe contrato administrativo de prazo indeterminado. Por isso B é a incorreta, e as demais descrevem regras corretas da vigência e da prorrogação.',
     fundamento: 'Lei 14.133/2021, arts. 105 a 107',
     origem: { banca: 'ACCESS', orgao: 'Universidade Federal da Fronteira Sul (UFFS)', cargo: 'Médico - Área: Medicina do Trabalho', ano: 2026, numero: 15 },
   },

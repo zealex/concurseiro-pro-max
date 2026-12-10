@@ -3,23 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_03: QuestaoTreino[] = [
   {
-    id: 'cg-politica-qprova-0010',
-    temaId: 'cg-politica',
-    formato: 'multipla',
-    estilo: 'objetiva',
-    dificuldade: 1,
-    enunciado: 'Na terça-feira, 14/03/2023, foram registradas as primeiras ocorrências de ataques a prédios públicos, queima de veículos e disseminação de medo à população do estado potiguar. A onda de violência que aterrorizou cidades do estado contabiliza mais de 273 ações criminosas até o domingo, 19/03/2023. Segundo o governo estadual, 10 presos suspeitos de participar dos ataques foram transferidos do presídio Rogério Coutinho, localizado no Complexo de Alcaçuz, para penitenciárias federais. Assinalar a alternativa que descreve CORRETAMENTE a localidade onde os ataques criminosos ocorreram:',
-    alternativas: [
-      'Amazonas.',
-      'Pernambuco.',
-      'Rio Grande do Norte.',
-      'Rio Grande do Sul.',
-    ],
-    correta: 2,
-    comentario: 'O texto cita o gentílico “potiguar”, do Rio Grande do Norte, e o Complexo de Alcaçuz, unidade prisional do estado. Os ataques, a onda de violência e as transferências para penitenciárias federais são apresentados como fatos do estado potiguar. Amazonas, Pernambuco e Rio Grande do Sul não têm relação com o texto. Pelo gabarito, a resposta é a C, Rio Grande do Norte.',
-    origem: { banca: 'Objetiva Concursos', orgao: 'Prefeitura de Lavras do Sul/RS', cargo: 'Médico Clínico Geral', ano: 2023, numero: 13 },
-  },
-  {
     id: 'cg-politica-qprova-0011',
     temaId: 'cg-politica',
     formato: 'multipla',
@@ -34,7 +17,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'Ricardo Lewandowski.',
     ],
     correta: 2,
-    comentario: 'Rosa Weber presidiu o STF de setembro de 2022 até setembro de 2023, quando assumiu Luís Roberto Barroso. Pelo gabarito, a resposta é Rosa Weber, que presidia a Corte na maior parte de 2023. Os outros nomes presidiram o tribunal em outros períodos. A questão depende da data: confira a presidência no mês de referência do edital.',
+    comentario: 'Rosa Weber presidiu o STF de setembro de 2022 até setembro de 2023, quando assumiu Luís Roberto Barroso. Pelo gabarito, a resposta é Rosa Weber, que presidia a Corte na maior parte de 2023. Os outros nomes presidiram o tribunal em outros períodos.',
     origem: { banca: 'Objetiva Concursos', orgao: 'Prefeitura de Diamante D\'Oeste/PR', cargo: 'Médico Clínico Geral', ano: 2023, numero: 21 },
   },
   {
@@ -70,7 +53,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'V-V-V-F.',
     ],
     correta: 3,
-    comentario: 'Sequência V – V – F – F. Pelo gabarito, os dois primeiros itens são verdadeiros: a eleição para a presidência da Câmara em 2025 e a votação de 2022 na Paraíba. O terceiro é falso, porque a trajetória de juiz federal, governador do Maranhão e ministro da Justiça descreve outro político, e não Motta. O quarto também é falso: Motta nasceu em 1990 e não poderia ter protocolado impeachment de Collor em 1992.',
+    comentario: 'Sequência V – V – F – F. Pelo gabarito, os dois primeiros itens são verdadeiros: a eleição para a presidência da Câmara em 2025 e a votação de 2022 na Paraíba. O terceiro é falso, porque a trajetória de juiz federal, governador do Maranhão e ministro da Justiça descreve outro político, e não Motta. O quarto também é falso, pelo gabarito, pois o pedido de impeachment de Collor não é atribuído ao parlamentar.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Céu Azul/PR', cargo: 'Médico E.S.F.', ano: 2025, numero: 15 },
   },
   {
@@ -106,7 +89,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'Tribunal de Contas do Município, a ministra Nísia Trindade.',
     ],
     correta: 0,
-    comentario: 'A ministra Edilene Lôbo foi a primeira magistrada negra a integrar o Tribunal Superior Eleitoral, e o discurso citado é o da posse. As demais alternativas trocam o tribunal ou a pessoa: Carmen Lúcia e Rosa Weber são ministras do STF, Sônia Guajajara é liderança indígena, sem cargo de magistrada, e Nísia Trindade foi ministra da Saúde, sem relação com tribunal de contas. Trata-se de conhecimento de atualidades que exige leitura da notícia da posse.',
+    comentario: 'Pelo gabarito, o discurso citado é o da ministra Edilene Lôbo, do Tribunal Superior Eleitoral, na posse como primeira magistrada negra daquele tribunal. As demais alternativas trocam o tribunal ou a pessoa: Carmen Lúcia e Rosa Weber são ministras do STF, Sônia Guajajara é liderança indígena, sem cargo de magistrada, e Nísia Trindade foi ministra da Saúde, sem relação com tribunal de contas. Trata-se de conhecimento de atualidades que exige leitura da notícia da posse.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Blumenau/SC', cargo: 'Médico Clínico Geral', ano: 2023, numero: 14 },
   },
   {
@@ -122,7 +105,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'Criação de uma zona franca de exportação na cidade de Cruzeiro do Sul.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a ação recente foi o investimento em infraestrutura educativa e comunitária (B). As demais alternativas descrevem medidas que o gabarito não atribui ao governo: suspender programa de agricultura familiar, privatizar a rodovia estadual e criar zona franca. Por se tratar de fato recente e local, a resposta deve ser conferida na imprensa oficial do estado.',
+    comentario: 'Pelo gabarito, a ação recente foi o investimento em infraestrutura educativa e comunitária (B). As demais alternativas descrevem medidas que o gabarito não atribui ao governo: suspender programa de agricultura familiar, privatizar a rodovia estadual e criar zona franca. Trata-se de fato recente e local, por isso a resposta é atribuída ao gabarito.',
     origem: { banca: 'DECORP', orgao: 'Prefeitura de Rodrigues Alves/AC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 11 },
   },
   {
@@ -205,7 +188,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'marcada por sucessivas derrotas na disputa pela Prefeitura de Goiânia, até que finalmente conseguiu se eleger como prefeito em 2016.',
     ],
     correta: 1,
-    comentario: 'Gabarito B. Iris Rezende foi ministro da Agricultura no governo José Sarney (1985-1986), e é esse o dado que a banca apontou como correto. Na transcrição, as demais afirmações biográficas não foram checadas em fonte externa, por isso o gabarito deve ser confirmado na biografia oficial antes de a questão ser publicada.',
+    comentario: 'Gabarito B. Iris Rezende foi ministro da Agricultura no governo José Sarney (1985-1986), dado que destaca sua carreira nacional. Pelo gabarito, as demais alternativas, sobre mandatos, constituinte, deposição e eleições, são incorretas.',
     origem: { banca: 'UEG', orgao: 'Prefeitura de Ceres/GO', cargo: 'Médico Perito', ano: 2021, numero: 17 },
   },
   {
@@ -395,7 +378,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'Chagas.',
     ],
     correta: 2,
-    comentario: 'A dengue é transmitida pelo Aedes aegypti, mosquito que se prolifera com calor e chuva, como descreve o enunciado. Chikungunya e zika também são transmitidas pelo mesmo mosquito, mas o gabarito aponta a dengue como o caso de crescimento alarmante. Oncocercose, transmitida por borrachudos, e doença de Chagas, transmitida pelo barbeiro, não se associam ao Aedes aegypti.',
+    comentario: 'A dengue é transmitida pelo Aedes aegypti, mosquito que se prolifera com calor e chuva, como descreve o enunciado. Gabarito discutível: chikungunya e zika também são transmitidas pelo mesmo mosquito; a chave aponta a dengue, que teve o maior crescimento de casos em 2024. Oncocercose, transmitida por borrachudos, e doença de Chagas, transmitida pelo barbeiro, não se associam ao Aedes aegypti.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Prudentópolis/PR', cargo: 'Médico Clínico Geral', ano: 2024, numero: 22 },
   },
   {
@@ -495,7 +478,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'a indústria farmacêutica diminuirá a produção do arsenal terapêutico.',
     ],
     correta: 2,
-    comentario: 'A previsão de menos mortes se apoia na vacinação: com a imunização da população, os casos graves e os óbitos tendem a cair, mesmo com a circulação do vírus. A A é falsa, pois o fato de a pandemia ser global não faz o vírus desaparecer. A B é incorreta, porque surtos endêmicos não são bloqueados definitivamente. A D liga a transmissão ao tempo decorrido, sem base, e a E não guarda relação com a letalidade.',
+    comentario: 'Pelo gabarito, a previsão de menos mortes se apoia na vacinação: com a imunização da população, os casos graves e os óbitos tendem a cair, mesmo com a circulação do vírus. A A é falsa, pois o fato de a pandemia ser global não faz o vírus desaparecer. A B é incorreta, porque surtos endêmicos não são bloqueados definitivamente. A D liga a transmissão ao tempo decorrido, sem base, e a E não guarda relação com a letalidade.',
     origem: { banca: 'METROCAPITAL Soluções', orgao: 'Prefeitura Municipal de Nova Odessa/SP', cargo: 'Médico Clínico Geral Mensalista', ano: 2022, numero: 14 },
   },
   {
@@ -582,7 +565,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'V, F, V.',
     ],
     correta: 2,
-    comentario: 'Gabarito C (V, V, V). Pelo gabarito, a primeira sentença é verdadeira: o Congresso debatia projeto de lei sobre diretrizes de IA, com transparência algorítmica, proteção de dados e responsabilização. A segunda descreve o AI Act europeu, que classifica riscos e proíbe, com exceções, a pontuação social e o reconhecimento facial em tempo real em espaços públicos. A terceira também é verdadeira: os debates sobre LLMs envolvem desinformação, propriedade intelectual e trabalho. Como as três são verdadeiras, a alternativa C é a única que as reúne.',
+    comentario: 'Gabarito C (V, V, V). Pelo gabarito, a primeira sentença é verdadeira: o Congresso debatia projeto de lei sobre diretrizes de IA. A segunda descreve o AI Act europeu, que classifica riscos e proíbe, com exceções, a pontuação social e o reconhecimento facial em tempo real. A terceira é verdadeira: os debates sobre LLMs envolvem desinformação, propriedade intelectual e trabalho. Gabarito discutível: a segunda chama de alto risco práticas que o AI Act proíbe como risco inaceitável; ao pé da letra, seria falsa e a resposta seria B (F, F, V). Mantida a chave C.',
     origem: { banca: 'AMEOSC', orgao: 'Prefeitura de São Miguel do Oeste/SC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 20 },
   },
   {
@@ -614,7 +597,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'Revoga a Lei Geral de Proteção de Dados (LGPD) e todas as normas setoriais sobre dados pessoais.',
     ],
     correta: 2,
-    comentario: 'O projeto propõe princípios para o desenvolvimento e o uso de IA, como transparência, segurança, governança de risco e responsabilização de quem desenvolve e de quem usa (C). As demais alternativas atribuem ao projeto medidas que ele não traz: proibição total da IA generativa, regulação pela ONU e revogação da LGPD, que segue em vigor. Como o projeto pode ter avançado, confira a versão vigente.',
+    comentario: 'O projeto propõe princípios para o desenvolvimento e o uso de IA, como transparência, segurança, governança de risco e responsabilização de quem desenvolve e de quem usa (C). As demais alternativas atribuem ao projeto medidas que ele não traz: proibição total da IA generativa, regulação pela ONU e revogação da LGPD, que segue em vigor. Por se tratar de projeto em tramitação, a alternativa C é atribuída ao gabarito, que descreve o texto em debate.',
     origem: { banca: 'DECORP', orgao: 'Prefeitura de Rodrigues Alves/AC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 13 },
   },
   {

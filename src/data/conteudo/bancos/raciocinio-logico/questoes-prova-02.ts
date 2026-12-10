@@ -3,6 +3,22 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
+    id: 'rl-proposicoes-qprova-0022',
+    temaId: 'rl-proposicoes',
+    formato: 'multipla',
+    dificuldade: 2,
+    enunciado: 'Ou Carlos amava Dora ou Lia amava Lea ou Paulo amava Juca. Se Lia amava Lea, então Rita amava Dito. Se Rita amava Dito então Carlos amava Dora. Mas Carlos não amava Dora. Então:',
+    alternativas: [
+      'Paulo amava Juca e Lia não amava Lea;',
+      'Rita amava Dito e Lia amava Lea;',
+      'Paulo não amava Juca e Lia amava Lea;',
+      'Rita não amava Dito e Paulo não amava Juca.',
+    ],
+    correta: 0,
+    comentario: 'Como Carlos não ama Dora, a segunda condicional, por contraposição, faz com que Rita não ame Dito. Pela primeira condicional, se Lia amasse Lea, Rita amaria Dito; logo Lia não ama Lea. Pelo \'ou ... ou ... ou\', como Carlos não ama Dora e Lia não ama Lea, Paulo ama Juca. A resposta é a alternativa A: Paulo ama Juca e Lia não ama Lea.',
+    origem: { banca: 'BIORIO', orgao: 'Prefeitura de Resende/RJ', cargo: 'Médico Legista', ano: 2012, numero: 19 },
+  },
+  {
     id: 'rl-quantificadores-qprova-0001',
     temaId: 'rl-quantificadores',
     formato: 'certo-errado',
@@ -281,7 +297,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       '65.',
     ],
     correta: 2,
-    comentario: 'As diferenças entre termos consecutivos são 4, 6, 8, 10 e 12, aumentando de 2 em 2. O próximo termo é 43 + 14 = 57. A regra n² + n + 1 dá o mesmo resultado, com n = 8. A 51 e a 53 somam apenas 8 e 10 ao último termo, e a 63 e a 65 pulam o passo esperado.',
+    comentario: 'As diferenças entre termos consecutivos são 4, 6, 8, 10 e 12, aumentando de 2 em 2. O próximo termo é 43 + 14 = 57. A regra n² + n + 1 dá o mesmo resultado, com n = 7. A 51 e a 53 somam apenas 8 e 10 ao último termo, e a 63 e a 65 pulam o passo esperado.',
     verificar: () => 43+14,
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Xangri-Lá/RS', cargo: 'Médico Clínico Geral', ano: 2025, numero: 33 },
   },
@@ -315,7 +331,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       '196.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, 147 destoa por ser o único número ímpar do conjunto. Ponto discutível: 124 também se destaca, pois é o único que não é múltiplo de 7, enquanto 147, 168 e 196 são. A banca escolheu a paridade, e por isso o item fica sinalizado como discutível. Em questões de \'destoar\', convém verificar se há mais de um critério que isole um elemento.',
+    comentario: 'Pelo gabarito, 147 destoa por ser o único número ímpar do conjunto. Gabarito discutível: 124 também se isola, por ser o único que não é múltiplo de 7, e 196 é o único quadrado perfeito. A banca escolheu a paridade, e a resposta segue essa leitura.',
     origem: { banca: 'BIORIO', orgao: 'Prefeitura de Resende/RJ', cargo: 'Médico Legista', ano: 2012, numero: 17 },
   },
   {
@@ -709,7 +725,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Pedro poderá manifestar os efeitos da síndrome e Alexandre não.',
     ],
     correta: 1,
-    comentario: 'Gabarito B. Pela proposição, a presença da proteína indica que a pessoa possui a síndrome, e ela se manifesta por volta dos 40 anos. Pedro tem a proteína, logo possui a síndrome e manifestará os efeitos. Alexandre não tem a proteína, logo não possui a síndrome. A alternativa B reúne as duas conclusões. As demais confundem o que é garantido com o que é possível, ou afirmam que Pedro não tem a síndrome, o que contraria o exame.',
+    comentario: 'Gabarito B. Pela proposição, a presença da proteína indica que a pessoa possui a síndrome, e ela se manifesta por volta dos 40 anos. Pedro tem a proteína, logo possui a síndrome e manifestará os efeitos. Alexandre não tem a proteína, logo não possui a síndrome. A alternativa B reúne as duas conclusões. As demais confundem o que é garantido com o que é possível, ou afirmam que Pedro não tem a síndrome, o que contraria o exame. Gabarito discutível: o enunciado diz apenas que o teste detecta a síndrome com mais precisão; se o exame não fosse conclusivo, a alternativa A seria a mais cautelosa.',
     origem: { banca: 'Fundatec', orgao: 'Instituto-Geral de Perícias do Rio Grande do Sul (IGP-RS)', cargo: 'Perito Médico-Legista', ano: 2017, numero: 37 },
   },
   {

@@ -3,6 +3,42 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_03: QuestaoTreino[] = [
   {
+    id: 'inf-word-qprova-0015',
+    temaId: 'inf-word',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'Ao finalizar a redação de um extenso relatório técnico no MS Word 2010 BR ou superior, um analista precisa garantir que o Anexo do documento inicie sempre em uma nova página e tenha uma formatação de rodapé diferente (por exemplo, numeração em algarismos romanos) em relação ao corpo principal do texto (que usa numeração em algarismos arábicos).\nAssinale o recurso de formatação de página que o analista deve utilizar para atingir o objetivo de iniciar o Anexo em uma nova página e permitir a alteração independente da formatação dos rodapés/cabeçalhos.',
+    alternativas: [
+      'Quebra de linha (Shift + Enter).',
+      'Quebra de Página (Ctrl + Enter).',
+      'Quebra de Coluna.',
+      'Quebra de Seção – Próxima Página.',
+      'Quebra de Seção – Contínua.',
+    ],
+    correta: 3,
+    comentario: 'A quebra de seção com início na próxima página (D) muda de página e cria uma seção independente, que pode ter cabeçalhos, rodapés e numeração próprios. A quebra de página (B) muda de página sem criar seção, e a quebra de seção contínua (E) não muda de página. A quebra de linha e a quebra de coluna não servem ao objetivo do analista.',
+    origem: { banca: 'FGV', orgao: 'Assembleia Legislativa do Estado do Amazonas (ALE-AM)', cargo: 'Analista Legislativo – Médico Clínico Geral', ano: 2025, numero: 27 },
+  },
+  {
+    id: 'inf-word-qprova-0016',
+    temaId: 'inf-word',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'Uma Macro (sequência de comandos gravada) é uma poderosa ferramenta de automação. No entanto, ela pode ser um vetor de segurança e requer proteção contra visualização e edição não autorizada em ambientes controlados.\nConsiderando o MS Word 2010 BR ou superior e a arquitetura VBA comum ao Excel, a medida de segurança mais adequada para evitar que um usuário não autorizado visualize ou altere o código fonte de uma Macro armazenada em um documento é:',
+    alternativas: [
+      'Definir uma senha de proteção para o documento na opção "Proteger Documento" na guia Revisão.',
+      'Habilitar o recurso "Controlar Alterações" para que todas as modificações no código da Macro sejam registradas.',
+      'Configurar a "Proteção do Projeto VBA" com uma senha específica, acessando as propriedades do projeto VBA no ambiente de edição.',
+      'Assinar digitalmente a Macro, garantindo apenas que sua origem seja confiável, mas não restringindo a visualização do código.',
+      'Marcar o arquivo como "Final" (Somente Leitura) nas propriedades do documento.',
+    ],
+    correta: 2,
+    comentario: 'A proteção do projeto VBA com senha (C) é o recurso que impede a visualização e a alteração do código da Macro, porque a senha é exigida para abrir as propriedades do projeto. A senha do documento (A) protege apenas a abertura ou a edição do texto, não o código. O controle de alterações (B) só registra modificações, a assinatura digital (D) não restringe a leitura e o status \'Final\' (E) é apenas um aviso.',
+    origem: { banca: 'FGV', orgao: 'Assembleia Legislativa do Estado do Amazonas (ALE-AM)', cargo: 'Analista Legislativo – Médico Clínico Geral', ano: 2025, numero: 28 },
+  },
+  {
     id: 'inf-word-qprova-0017',
     temaId: 'inf-word',
     formato: 'multipla',
@@ -312,7 +348,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'Margens.',
     ],
     correta: 4,
-    comentario: 'Gabarito E. Os limites de impressão são definidos pelas margens, que são as distâncias entre o texto e as bordas da folha. A quebra de página apenas separa o conteúdo em outra folha, e cabeçalho e rodapé são áreas repetidas em cada página, sem definir limites. A opção Configurar Página abre a janela em que as margens são ajustadas, mas o elemento que define o limite, e que a questão pede, é a margem.',
+    comentario: 'Gabarito discutível: os limites de impressão são definidos pelas margens, distâncias entre o texto e as bordas da folha, e a alternativa E é a resposta da banca. A alternativa A também se relaciona ao tema, pois a janela Configurar Página é onde as margens são ajustadas. A quebra de página apenas separa o conteúdo em outra folha, e cabeçalho e rodapé são áreas repetidas em cada página, sem definir limites.',
     origem: { banca: 'FUNCAB', orgao: 'Secretaria de Estado da Segurança Pública de Sergipe (SSP/SE)', cargo: 'Perito Médico-Legal (3ª classe)', ano: 2014, numero: 14 },
   },
   {
@@ -408,7 +444,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
       'Sistema de Processamento Decisório (SPD).',
     ],
     correta: 3,
-    comentario: 'Os quatro tipos de Laudon são o de processamento de transações, o de informação gerencial, o de apoio à decisão e o de informação executiva. O "Sistema de Processamento Decisório" não é uma dessas categorias: o processamento de transações é que trata das operações do dia a dia. As outras opções nomeiam tipos reais. A sigla de A está trocada, mas o nome da alternativa corresponde a um dos tipos, por isso ela não é a resposta.',
+    comentario: 'Os quatro tipos de Laudon são o de processamento de transações, o de informação gerencial, o de apoio à decisão e o de informação executiva. O \'Sistema de Processamento Decisório\' não é uma dessas categorias: o processamento de transações é que trata das operações do dia a dia. As outras opções nomeiam tipos reais. A alternativa A traz a sigla SIE, que deveria ser SIG, mas o tipo de sistema é real, por isso ela não é a resposta.',
     origem: { banca: 'IBFC', orgao: 'Prefeitura de Várzea Grande/MT', cargo: 'Perito (perícia médica)', ano: 2016, numero: 11 },
   },
   {

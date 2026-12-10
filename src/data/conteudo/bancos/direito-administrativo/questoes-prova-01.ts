@@ -442,7 +442,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'A todo tempo, a nulidade poderá ser declarada pela Administração, quer seja de ofício ou por provocação de qualquer pessoa, salvo se comprovada a má-fé.',
     ],
     correta: 3,
-    comentario: 'Gabarito D. Pelo gabarito, a LC 33/1996 prevê que, nos atos com efeitos favoráveis ao destinatário, a nulidade decai em cinco anos contados da prática do ato, salvo má-fé, podendo a Administração agir de ofício ou por provocação. O caderno não reproduz o texto da lei, e a resposta segue o gabarito oficial. A C conta o prazo a partir do conhecimento, e a A restringe a anulação às hipóteses provocadas. As alternativas B e E aplicam a regra de a todo tempo, que não vale para esses atos.',
+    comentario: 'Pelo gabarito, a Administração pode anular, nos atos com efeitos favoráveis ao destinatário, em até cinco anos contados da prática do ato, salvo comprovada má-fé, agindo de ofício ou por provocação. A alternativa C conta o prazo a partir do conhecimento do ato, e a A restringe a regra aos atos provocados. As alternativas B e E aplicam a regra de a todo tempo, que não vale para esses atos.',
     fundamento: 'Lei Complementar nº 33/1996 (dispositivo cobrado no enunciado)',
     origem: { banca: 'FUNCAB', orgao: 'Secretaria de Estado da Segurança Pública de Sergipe (SSP/SE)', cargo: 'Perito Médico-Legal (3ª classe)', ano: 2014, numero: 18 },
   },

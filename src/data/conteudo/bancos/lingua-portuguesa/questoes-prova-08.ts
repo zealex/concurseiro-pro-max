@@ -3,18 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_08: QuestaoTreino[] = [
   {
-    id: 'lp-que-se-como-qprova-0012',
-    temaId: 'lp-que-se-como',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    textoBaseId: 'tx-prova-c030-t1',
-    enunciado: 'Julgue os itens que se seguem, em relação a estruturas linguísticas do texto CG1A1-I.\nNo terceiro período do primeiro parágrafo, o vocábulo “se” está empregado como recurso coesivo para indeterminar o sujeito gramatical da oração.',
-    gabaritoCE: false,
-    comentario: 'Errado. Nesse período, o ‘se’ de ‘o que se observa’ é índice de indeterminação do sujeito: o verbo ‘observar’ tem sujeito indeterminado. Essa é uma função gramatical, não coesiva. O item trata o pronome como recurso de coesão, que é outra categoria, e o candidato deve separar a função sintática do papel de conexão ou retomada no texto.',
-    origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Cachoeiro de Itapemirim/ES', cargo: 'Médico – Clínico Geral', ano: 2024, numero: 7 },
-  },
-  {
     id: 'lp-que-se-como-qprova-0013',
     temaId: 'lp-que-se-como',
     formato: 'multipla',
@@ -140,7 +128,7 @@ export const QUESTOES_PROVA_08: QuestaoTreino[] = [
       'Pronome reflexivo.',
     ],
     correta: 4,
-    comentario: '“Tornar-se” é verbo pronominal: o “se” faz parte da forma verbal e se refere ao mesmo sujeito, “muitos pais”, que se torna indisponível. Não é conjunção integrante, porque não introduz oração; não é índice de indeterminação, porque o sujeito está expresso; não é apassivador, porque não há voz passiva com “ser”; e não é partícula expletiva, porque o pronome tem função na oração, não só de realce.',
+    comentario: 'Pelo gabarito, o “se” é pronome reflexivo: ele retoma o sujeito “muitos pais”, que se torna indisponível. Não é conjunção integrante, porque não introduz oração; não é índice de indeterminação, porque o sujeito está expresso; não é apassivador, porque não há voz passiva com “ser”; e não é partícula expletiva, porque o pronome tem função na oração, não só de realce.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Bento Gonçalves/RS', cargo: 'Médico Generalista', ano: 2025, numero: 9 },
   },
   {
@@ -703,7 +691,7 @@ export const QUESTOES_PROVA_08: QuestaoTreino[] = [
       'Reverendíssimo (Rev.mº) • Embaixador (Emb.) • Tenente (Tte.) • Vossa Santidade (VS)',
     ],
     correta: 1,
-    comentario: 'A alternativa B traz as correlações esperadas: Cel. para coronel, prof.ª para professora, V. Ex.ª para Vossa Excelência e Rev.mo para Reverendíssimo. A C erra o gênero, porque “Dr.” é a forma masculina de doutor e a feminina é “Dra.”. Para descartar cada um dos outros distratores basta encontrar um par que não corresponda à abreviatura prevista no Manual de Redação Oficial.',
+    comentario: 'Pelo gabarito, a alternativa B traz as correlações esperadas: Cel. para coronel, prof.ª para professora, V. Ex.ª para Vossa Excelência e Rev.mo para Reverendíssimo. A C erra o gênero, porque “Dr.” é a forma masculina de doutor e a feminina é “Dra.”. Para descartar cada um dos outros distratores basta encontrar um par que não corresponda à abreviatura prevista no Manual de Redação Oficial.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Caxambu do Sul/SC', cargo: 'Médico ESF (S09)', ano: 2026, numero: 5 },
   },
   {
@@ -720,7 +708,7 @@ export const QUESTOES_PROVA_08: QuestaoTreino[] = [
       'Deve-se evitar o uso de elementos de coesão, pois eles subordinam termos da oração e orações entre si, o que pode resultar em mensagens com problemas no que tange à clareza ou à concisão.',
     ],
     correta: 4,
-    comentario: 'A E é a incorreta: o Manual de Redação da Presidência recomenda usar os elementos de coesão adequados para dar clareza e concisão ao texto, e não evitá-los. As demais estão corretas: os pronomes de tratamento aparecem no endereçamento, no vocativo e no corpo (A); o vocativo usa o tratamento adequado (B); o pronome de tratamento se flexiona conforme o destinatário (C); a redação oficial suprime a subjetividade e adota a voz institucional (D).',
+    comentario: 'Pelo gabarito, a E é a incorreta: os elementos de coesão adequados dão clareza e concisão ao texto, e não devem ser evitados. As demais estão corretas: os pronomes de tratamento aparecem no endereçamento, no vocativo e no corpo (A); o vocativo usa o tratamento adequado (B); o pronome de tratamento se flexiona conforme o destinatário (C); a redação oficial suprime a subjetividade e adota a voz institucional (D).',
     origem: { banca: 'UNIOESTE', orgao: 'Prefeitura de Ramilândia/PR', cargo: 'Médico Clínico Geral', ano: 2022, numero: 5 },
   },
   {
@@ -1763,5 +1751,23 @@ export const QUESTOES_PROVA_08: QuestaoTreino[] = [
     correta: 0,
     comentario: 'O narrador afirma que não dirá algo e, na frase seguinte, diz exatamente isso: \'não direi que assisti ...\' e depois \'não direi coisa nenhuma\'. A incoerência está nesse movimento de negar e afirmar ao mesmo tempo, o que torna A a resposta. B aponta repetição, que existe, mas não é o aspecto central. C e D não se aplicam, porque a pontuação e a concordância estão corretas e há coesão entre as orações.',
     origem: { banca: 'FGV', orgao: 'Assembleia Legislativa do Estado do Amazonas (ALE-AM)', cargo: 'Analista Legislativo – Médico Clínico Geral', ano: 2025, numero: 14 },
+  },
+  {
+    id: 'lp-reescrita-qprova-0076',
+    temaId: 'lp-reescrita',
+    formato: 'multipla',
+    estilo: 'fgv',
+    dificuldade: 2,
+    enunciado: 'Todas as frases abaixo contêm pleonasmos, ou seja, repetições desnecessárias de palavras, que foram modificadas na reescritura dessas frases.\nA frase em que o processo de reescrituração NÃO elimina o pleonasmo original é:',
+    alternativas: [
+      'Tenho o desejo de rever de novo o filme O Protetor 2 / Tenho o desejo de ver de novo o filme O Protetor 2;',
+      'Segundo ele, ele crê que esse vocábulo é um neologismo / Ele crê que esse vocábulo é um neologismo;',
+      'Os alunos dessa turma mutuamente se ajudam / Os alunos dessa turma se ajudam;',
+      'Os exterminadores de insetos eliminaram completamente as pulgas dos cães / Os exterminadores eliminaram completamente as pulgas dos cães;',
+      'Analisaram a situação e depois, em seguida, propuseram soluções / Analisaram a situação; em seguida propuseram soluções.',
+    ],
+    correta: 3,
+    comentario: 'Em A, B, C e E, a reescrita apaga a repetição: o “re-” de “rever” já traz a ideia de “de novo”; “segundo ele” repete “ele crê”; “mutuamente” e “se ajudam” dizem o mesmo; “depois” e “em seguida” são equivalentes. Em D, a reescrita apaga “de insetos”, mas mantém “eliminaram completamente”, que é o pleonasmo original. Por isso ele não é eliminado.',
+    origem: { banca: 'FGV', orgao: 'Ministério Público da União (MPU)', cargo: 'Analista do MPU – Clínica Médica', ano: 2025, numero: 2 },
   },
 ];

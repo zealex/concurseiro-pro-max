@@ -113,7 +113,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'I, II and III.',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, I e II estão corretas. “Could” expressa possibilidade, que a banca aceitou como sentido de futuro (as empresas poderiam, enfim, tornar isso realidade), e “had been collected” é voz passiva no mais-que-perfeito. A III é uma oração interrogativa indireta introduzida por “whether” (se), que expressa dúvida, não condição, por isso não está entre as corretas.',
+    comentario: 'Pelo gabarito, I e II estão corretas. “Could” expressa possibilidade, e aqui descreve o que as empresas poderiam, enfim, tornar realidade; “had been collected” é voz passiva no mais-que-perfeito. A III é uma oração interrogativa indireta introduzida por “whether” (se), que expressa dúvida, não condição, por isso não está entre as corretas.',
     origem: { banca: 'FUNDATEC', orgao: 'Instituto Geral de Perícias do Rio Grande do Sul (IGP-RS)', cargo: 'Perito Médico-Legista', ano: 2025, numero: 16 },
   },
   {

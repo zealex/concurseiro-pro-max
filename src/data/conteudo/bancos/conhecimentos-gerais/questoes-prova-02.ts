@@ -3,19 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
-    id: 'cg-meio-ambiente-qprova-0007',
-    temaId: 'cg-meio-ambiente',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    textoBaseId: 'tx-prova-c029-t3',
-    enunciado: 'Considerando o texto precedente, julgue os próximos itens.\nA legislação atual estabelece normas nacionais para serviços de saneamento básico no país, pautando-se pela integralidade e a universalidade: a primeira se refere a acesso, eficiência e resultados; e a segunda, a todos os cidadãos terem direito a serviços de saneamento básico.',
-    gabaritoCE: true,
-    comentario: 'Certo pelo gabarito oficial. A Lei 11.445/2007, com as mudanças da Lei 14.026/2020, fixa normas nacionais para o saneamento e tem a universalização do acesso como princípio, com o direito de todos ao serviço. A descrição da integralidade feita pelo texto foi a adotada pela banca. Uma leitura mais estrita do conceito legal merece conferência no art. 2º da lei.',
-    fundamento: 'Lei 11.445/2007, art. 2º (com a redação da Lei 14.026/2020)',
-    origem: { banca: 'Cebraspe', orgao: 'Polícia Científica de Alagoas (POLC/AL)', cargo: 'Perito Médico-Legista', ano: 2022, numero: 22 },
-  },
-  {
     id: 'cg-meio-ambiente-qprova-0008',
     temaId: 'cg-meio-ambiente',
     formato: 'certo-errado',
@@ -577,7 +564,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Funcionam apenas em países desenvolvidos.',
     ],
     correta: 1,
-    comentario: 'As energias renováveis vêm de fontes que se regeneram (sol, vento, água, biomassa) e, em geral, emitem menos gases de efeito estufa do que as fósseis; a alternativa B traz essa vantagem. O termo “inesgotável” é impreciso, porque a biomassa e a água dependem de manejo e de regime de chuvas, mas é o termo do gabarito. A C inverte a relação, a D é falsa (hidrelétricas exigem investimento inicial alto) e a E não se sustenta, pois há usinas de renováveis em países de qualquer renda.',
+    comentario: 'As energias renováveis vêm de fontes que se regeneram (sol, vento, água, biomassa) e, em geral, emitem menos gases de efeito estufa do que as fósseis; a alternativa B traz essa vantagem. Gabarito discutível: o termo “inesgotável” é impreciso, porque a biomassa e a água dependem de manejo e de regime de chuvas, mas é o termo da chave. A C inverte a relação, a D é falsa (hidrelétricas exigem investimento inicial alto) e a E não se sustenta, pois há usinas de renováveis em países de qualquer renda.',
     origem: { banca: 'INAZ do Pará', orgao: 'Prefeitura de Capão Alto/SC', cargo: 'Médico Clínico Geral', ano: 2024, numero: 17 },
   },
   {
@@ -657,7 +644,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Operação Fogo Controlado com ações conjuntas de entes federativos.',
     ],
     correta: 3,
-    comentario: 'O combate ao fogo depende de ações coordenadas entre União, estado e municípios, e a Operação Fogo Controlado, com ações conjuntas de entes federativos, é a resposta do gabarito (D). As demais alternativas não tratam do controle de queimadas: proibir cultivos, importar alimentos e privatizar a fiscalização não reduzem focos de incêndio. Como é tema atual, confira a notícia oficial do governo do Acre.',
+    comentario: 'O combate ao fogo depende de ações coordenadas entre União, estado e municípios. Pelo gabarito, a queda nos focos foi atribuída à Operação Fogo Controlado, com ações conjuntas de entes federativos (D). As demais alternativas não tratam do controle de queimadas: proibir cultivos, importar alimentos e privatizar a fiscalização não reduzem focos de incêndio. Trata-se de fato local e recente, por isso a resposta é atribuída ao gabarito.',
     origem: { banca: 'DECORP', orgao: 'Prefeitura de Rodrigues Alves/AC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 10 },
   },
   {
@@ -675,7 +662,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'O aquecimento global é o aumento da temperatura atmosférica ocasionado pelas ações nocivas do ser humano. Acredita-se que se esse aquecimento não for controlado haverá mudanças significativas nos polos do planeta. Observam-se poucas alterações climáticas na zona tórrida e intertropical do Planeta, tendo em vista que essa porção apresenta temperaturas elevadas por natureza.',
     ],
     correta: 3,
-    comentario: 'A correta é a D: a camada de ozônio filtra a radiação ultravioleta, e a poluição urbana a enfraquece, o que aumenta a incidência de UV na superfície. A A erra ao situar as ilhas de calor no litoral, a B confunde descarte correto com ausência de danos (vazadouros a céu aberto são nocivos), e a C restringe a chuva ácida indevidamente às áreas rurais. A E traz um conceito correto de aquecimento global, mas sua última frase, sobre a zona tórrida, é discutível.',
+    comentario: 'A correta é a D: a camada de ozônio filtra a radiação ultravioleta, e a poluição urbana a enfraquece, o que aumenta a incidência de UV na superfície. A A erra ao situar as ilhas de calor no litoral, a B confunde descarte correto com ausência de danos (vazadouros a céu aberto são nocivos), e a C restringe a chuva ácida indevidamente às áreas rurais. Gabarito discutível: a E traz um conceito correto de aquecimento global, e só a frase final, sobre a zona tórrida, pode ser contestada.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de São Carlos/SC', cargo: 'Médico Clínico Geral I', ano: 2023, numero: 9 },
   },
   {
@@ -692,7 +679,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'A asserção é verdadeira, mas a razão é uma explicação incorreta da asserção.',
     ],
     correta: 0,
-    comentario: 'Asserção e razão são verdadeiras: urbanização, desmatamento e poluição alteram os ecossistemas. A razão, porém, apenas exemplifica a asserção; ela não explica por que a ação humana provoca o impacto. Por isso a alternativa A é a que a chave aponta. Quem tomar a razão como explicação chegaria à D, e essa leitura é a ambiguidade da questão, que vale conhecer para a prova.',
+    comentario: 'Asserção e razão são verdadeiras: urbanização, desmatamento e poluição alteram os ecossistemas. A razão, porém, apenas exemplifica a asserção; ela não explica por que a ação humana provoca o impacto. Por isso a alternativa A é a que o gabarito aponta. Gabarito discutível: quem lê a razão como explicação da asserção chegaria à D, o que torna a questão ambígua.',
     origem: { banca: 'Instituto Bahia', orgao: 'Prefeitura de Olho d\'Água Grande/AL', cargo: 'Médico PSF', ano: 2023, numero: 16 },
   },
   {
@@ -725,7 +712,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'II e V.',
     ],
     correta: 1,
-    comentario: 'A II é verdadeira: o ar quente tropical invadiu uma região acostumada a temperaturas congelantes nessa época. A III também é verdadeira, pois o episódio combina extremos de calor e frio ligados ao aquecimento global. A V é verdadeira, já que climatologistas classificam a onda de calor como “absurda” para a época. A I é falsa, porque a economia mais verde influencia a temperatura global. A IV não tem apoio no texto, que não associa a redução de emissões a benefícios para o Estado.',
+    comentario: 'A II é verdadeira: o ar quente tropical invadiu uma região acostumada a temperaturas congelantes nessa época. A III também é verdadeira, pois o episódio combina extremos de calor e frio ligados ao aquecimento global. Pelo gabarito, a V também é verdadeira, já que a onda de calor foi classificada como “absurda” para a época. A I é falsa, porque a economia mais verde influencia a temperatura global. A IV não tem apoio no texto, que não associa a redução de emissões a benefícios para o Estado.',
     origem: { banca: 'METROCAPITAL Soluções', orgao: 'Prefeitura Municipal de Nova Odessa/SP', cargo: 'Médico Clínico Geral Mensalista', ano: 2022, numero: 12 },
   },
   {
@@ -742,7 +729,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'O vazamento de petróleo cru e de gás no golfo do México.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, a resposta é o vazamento de petróleo cru e de gás no golfo do México, o desastre da plataforma Deepwater Horizon em 2010, tido como a maior catástrofe ambiental da história dos Estados Unidos. O vazamento no Alasca (Exxon Valdez, 1989) foi bem menor, e as demais alternativas descrevem episódios que não têm essa dimensão, como um vazamento nuclear no Arizona que não ocorreu.',
+    comentario: 'Pelo gabarito, a resposta é o vazamento de petróleo cru e de gás no golfo do México, causado pela explosão da plataforma Deepwater Horizon em 2010, tido como a maior catástrofe ambiental da história dos Estados Unidos. O vazamento no Alasca (Exxon Valdez, 1989) foi bem menor, e as demais alternativas não descrevem esse desastre.',
     origem: { banca: 'Makiyama', orgao: 'Prefeitura Municipal de Jundiaí/SP', cargo: 'Médico Legista', ano: 2011, numero: 1 },
   },
   {
@@ -810,7 +797,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Vitória',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, o tremor de julho de 2024 no Chile foi sentido em São Paulo. Este é um fato de atualidade que não consegui confirmar na fonte, por isso a resposta segue o gabarito oficial. As outras cidades citadas (Mossoró, Salvador, Teresina e Vitória) não são as indicadas pelo gabarito. Vale conferir a notícia da época antes de usar a questão como base de estudo.',
+    comentario: 'Pelo gabarito, o tremor de julho de 2024 no Chile foi sentido em São Paulo. Mossoró, Salvador, Teresina e Vitória são as outras capitais citadas, e nenhuma delas é a indicada pelo gabarito.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Mafra/SC', cargo: 'Médico do Trabalho (S19)', ano: 2024, numero: 19 },
   },
   {
@@ -1305,7 +1292,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Aprovação de múltiplas resoluções condenando a invasão russa e demandando a retirada de tropas, com mais de 140 países votando a favor em sessões, como a de março de 2022 e outubro de 2025, embora sem resolução definitiva do conflito.',
     ],
     correta: 4,
-    comentario: 'A Assembleia Geral aprovou resoluções de condenação à invasão russa, como a de março de 2022, com 141 votos a favor, e pediu a retirada das tropas, sem que o conflito tenha sido resolvido. As demais descrevem fatos que o gabarito considera falsos: intervenção militar da OTAN, suspensão de um membro permanente do Conselho de Segurança, paz mediada exclusivamente pela China e adesão imediata da Ucrânia à União Europeia.',
+    comentario: 'Pelo gabarito, a Assembleia Geral aprovou resoluções de condenação à invasão russa, como a de março de 2022, com 141 votos a favor, e pediu a retirada das tropas, sem que o conflito tenha sido resolvido. As demais descrevem fatos que o gabarito considera falsos: intervenção militar da OTAN, suspensão de um membro permanente do Conselho de Segurança, paz mediada exclusivamente pela China e adesão imediata da Ucrânia à União Europeia.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Caxambu do Sul/SC', cargo: 'Médico ESF (S09)', ano: 2026, numero: 8 },
   },
   {
@@ -1429,7 +1416,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Inglaterra.',
     ],
     correta: 2,
-    comentario: 'O próprio texto dá a resposta: o país que controlava cerca de 70% da produção e 85% do processamento é a China, o maior produtor. Indonésia e Peru produzem, mas em escala muito menor, e Alemanha e Inglaterra não são grandes produtores. O enunciado mostra por que o tema importa: o domínio da cadeia permite restringir exportações como instrumento geopolítico.',
+    comentario: 'O próprio texto dá a resposta: o país que controlava cerca de 70% da produção e 85% do processamento é a China, por isso é o maior produtor. Nenhuma das demais alternativas é apontada pelo texto como líder nesse mercado. O enunciado mostra por que o tema importa: o domínio da cadeia permite restringir exportações como instrumento geopolítico.',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Céu Azul/PR', cargo: 'Médico E.S.F.', ano: 2025, numero: 16 },
   },
   {
@@ -1602,7 +1589,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Em ordem crescente, os países mais populosos do mundo são: China, Índia, Brasil, Rússia, Estados Unidos, Indonésia e Paquistão.',
     ],
     correta: 0,
-    comentario: 'A correta é a A: a Ásia concentra a maior população absoluta do planeta, e China e Índia são os dois países mais populosos. A B é falsa, porque as projeções da ONU não chegam a 15,2 bilhões em 2100. A C inverte a relação entre fecundidade e crescimento. A D atribui à Índia a política do filho único, que foi da China, e a E ordena mal os países, deixando de fora Estados Unidos e Indonésia nas posições certas.',
+    comentario: 'A correta é a A: a Ásia concentra a maior população absoluta do planeta, e China e Índia são os dois países mais populosos. A B é falsa, porque as projeções da ONU não chegam a 15,2 bilhões em 2100. A C inverte a relação entre fecundidade e crescimento. A D atribui à Índia a política do filho único, que foi da China, e a E ordena mal os países: Brasil e Rússia aparecem antes dos Estados Unidos, da Indonésia e do Paquistão, que são mais populosos.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de São Carlos/SC', cargo: 'Médico Clínico Geral I', ano: 2023, numero: 6 },
   },
   {
@@ -1721,7 +1708,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Apesar de existir uma forte repressão na China, observamos algumas mudanças estruturais na política chinesa gerando novas possibilidades para a construção de uma democracia de tipo ocidental.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a alternativa B descreve a China como uma economia de mercado dinâmica sob um Estado repressor que limita liberdades, o que o próprio texto de referência sugere ao falar do partido que segue no comando. A alternativa A é absoluta e não se sustenta. A alternativa E aposta numa democracia de tipo ocidental que não é uma tendência constatada no texto. Os dados econômicos de C e D não foram conferidos aqui, e o gabarito não os marca como corretos.',
+    comentario: 'Pelo gabarito, a alternativa B descreve a China como uma economia de mercado dinâmica sob um Estado repressor que limita liberdades, retrato que o próprio texto sugere ao falar do partido que segue no comando. A alternativa A é absoluta e não se sustenta. A alternativa C erra ao falar em reforço do modelo planificado, já que a reforma introduziu a economia de mercado. A alternativa D erra ao chamar a China de terceira economia: em 2011 ela já era a segunda, atrás apenas dos Estados Unidos. A alternativa E aposta numa democracia de tipo ocidental que o texto não indica.',
     origem: { banca: 'Makiyama', orgao: 'Prefeitura Municipal de Jundiaí/SP', cargo: 'Médico Legista', ano: 2011, numero: 6 },
   },
   {
@@ -1855,8 +1842,8 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'o território que integrava a parcela remanescente da Palestina histórica, a qual foi dividida em três partes.',
       'uma estreita extensão territorial localizada no Oriente Médio e que faz fronteira com o Egito e Israel.',
     ],
-    correta: 2,
-    comentario: 'Gabarito C. A Faixa de Gaza é a parcela da Palestina histórica que restou após a divisão da região em três partes, e foi ocupada por Israel em 1967, como diz o enunciado. A alternativa A descreve os Bálcãs, B descreve as Malvinas e D também descreve a localização de Gaza, mas não explica o que ela é historicamente, que é o que a questão pede.',
+    correta: 3,
+    comentario: 'Gabarito D. Gabarito discutível: a Faixa de Gaza é uma estreita extensão territorial do Oriente Médio, com fronteira com o Egito e com Israel, o que torna D a descrição mais direta. A alternativa C também se sustenta, porque Gaza integrou a parcela da Palestina histórica que restou após a divisão em três partes. A alternativa A descreve os Bálcãs, e a B, as Malvinas.',
     origem: { banca: 'FADESP', orgao: 'Prefeitura Municipal de Marabá/PA', cargo: 'Médico Perito', ano: 2019, numero: 28 },
   },
   {
@@ -1984,5 +1971,22 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     correta: 1,
     comentario: 'Pelo gabarito, a B: a fuga de 14 de fevereiro de 2024 ocorreu na Penitenciária Federal de Mossoró (RN), uma das cinco unidades federais de segurança máxima. As demais alternativas são cidades ou complexos que não são o local da penitenciária federal citada. É atualidade de sistema prisional: a resposta depende de conhecer a notícia, e o enunciado dá a pista do sistema federal.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Caçador/SC', cargo: 'Médico ESF', ano: 2024, numero: 12 },
+  },
+  {
+    id: 'cg-politica-qprova-0010',
+    temaId: 'cg-politica',
+    formato: 'multipla',
+    estilo: 'objetiva',
+    dificuldade: 1,
+    enunciado: 'Na terça-feira, 14/03/2023, foram registradas as primeiras ocorrências de ataques a prédios públicos, queima de veículos e disseminação de medo à população do estado potiguar. A onda de violência que aterrorizou cidades do estado contabiliza mais de 273 ações criminosas até o domingo, 19/03/2023. Segundo o governo estadual, 10 presos suspeitos de participar dos ataques foram transferidos do presídio Rogério Coutinho, localizado no Complexo de Alcaçuz, para penitenciárias federais. Assinalar a alternativa que descreve CORRETAMENTE a localidade onde os ataques criminosos ocorreram:',
+    alternativas: [
+      'Amazonas.',
+      'Pernambuco.',
+      'Rio Grande do Norte.',
+      'Rio Grande do Sul.',
+    ],
+    correta: 2,
+    comentario: 'O texto cita o gentílico “potiguar”, do Rio Grande do Norte, e o Complexo de Alcaçuz, unidade prisional do estado. Os ataques, a onda de violência e as transferências para penitenciárias federais são apresentados como fatos do estado potiguar. Amazonas, Pernambuco e Rio Grande do Sul não têm relação com o texto. Pelo gabarito, a resposta é a C, Rio Grande do Norte.',
+    origem: { banca: 'Objetiva Concursos', orgao: 'Prefeitura de Lavras do Sul/RS', cargo: 'Médico Clínico Geral', ano: 2023, numero: 13 },
   },
 ];

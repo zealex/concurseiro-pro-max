@@ -3,24 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_09: QuestaoTreino[] = [
   {
-    id: 'lp-reescrita-qprova-0076',
-    temaId: 'lp-reescrita',
-    formato: 'multipla',
-    estilo: 'fgv',
-    dificuldade: 2,
-    enunciado: 'Todas as frases abaixo contêm pleonasmos, ou seja, repetições desnecessárias de palavras, que foram modificadas na reescritura dessas frases.\nA frase em que o processo de reescrituração NÃO elimina o pleonasmo original é:',
-    alternativas: [
-      'Tenho o desejo de rever de novo o filme O Protetor 2 / Tenho o desejo de ver de novo o filme O Protetor 2;',
-      'Segundo ele, ele crê que esse vocábulo é um neologismo / Ele crê que esse vocábulo é um neologismo;',
-      'Os alunos dessa turma mutuamente se ajudam / Os alunos dessa turma se ajudam;',
-      'Os exterminadores de insetos eliminaram completamente as pulgas dos cães / Os exterminadores eliminaram completamente as pulgas dos cães;',
-      'Analisaram a situação e depois, em seguida, propuseram soluções / Analisaram a situação; em seguida propuseram soluções.',
-    ],
-    correta: 3,
-    comentario: 'Em A, B, C e E, a reescrita apaga a repetição: o “re-” de “rever” já traz a ideia de “de novo”; “segundo ele” repete “ele crê”; “mutuamente” e “se ajudam” dizem o mesmo; “depois” e “em seguida” são equivalentes. Em D, a reescrita apaga “de insetos”, mas mantém “eliminaram completamente”, que é o pleonasmo original. Por isso ele não é eliminado.',
-    origem: { banca: 'FGV', orgao: 'Ministério Público da União (MPU)', cargo: 'Analista do MPU – Clínica Médica', ano: 2025, numero: 2 },
-  },
-  {
     id: 'lp-reescrita-qprova-0077',
     temaId: 'lp-reescrita',
     formato: 'multipla',
@@ -494,7 +476,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'F – F – V.',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, a sequência é F – V – V. O item 1 é falso: “há” somado a “atrás” cria redundância, pois “há décadas” e “décadas atrás” exprimem a mesma ideia de passado. Os itens 2 e 3 são verdadeiros: “e por aí vai” e “etc.” encerram a enumeração, e “engessar um membro superior” mantém o sentido de “envolver um braço em gesso”. Essa última equivalência é a leitura aceita pelo gabarito, embora “membro superior” seja mais amplo que “braço”.',
+    comentario: 'Pelo gabarito, a sequência é F – V – V. O item 1 é falso: “há” somado a “atrás” cria redundância, pois “há décadas” e “décadas atrás” exprimem a mesma ideia de passado. Os itens 2 e 3 são verdadeiros: “e por aí vai” e “etc.” encerram a enumeração, e “engessar um membro superior” mantém o sentido de “envolver um braço em gesso”. Gabarito discutível: “membro superior” é mais amplo que “braço”, e a troca altera um pouco o sentido; a chave, porém, aceita a equivalência.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Bento Gonçalves/RS', cargo: 'Médico Generalista', ano: 2025, numero: 4 },
   },
   {
@@ -532,7 +514,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'Estigmas.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, a palavra é “estigmas”, que carrega o sentido pejorativo de rótulo: diagnósticos e ansiedades que passam a marcar a criança. “Etiquetas” é o sentido literal de rótulo e, em tese, também serviria, o que torna a questão discutível. Elogios, destaques e deferências não cabem no sentido de marcação negativa que o trecho sugere.',
+    comentario: 'Pelo gabarito, a palavra é “estigmas”, que carrega o sentido pejorativo de rótulo: diagnósticos e ansiedades que passam a marcar a criança. Gabarito discutível: “etiquetas” também traz o sentido literal de rótulo e poderia substituir a palavra. Elogios, destaques e deferências não cabem no sentido de marcação negativa que o trecho sugere.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Bento Gonçalves/RS', cargo: 'Médico Generalista', ano: 2025, numero: 6 },
   },
   {
@@ -551,7 +533,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       '“É meu dever reconhecer algumas discussões muito importantes que aconteceram aqui e que precisam continuar durante a presidência brasileira até a próxima COP, mesmo que não tenham sido incluídas nesse texto que acabamos de aprovar”, afirmou.',
     ],
     correta: 3,
-    comentario: 'Pelo gabarito, o erro está na alternativa D: na citação de Lago, “dependência nos combustíveis fósseis no desmatamento” reúne dois complementos sem a conjunção “e” que os ligaria. As demais reproduzem o texto sem falha de redação evidente. A C, que repete “ideia” em duas construções seguidas, tem desvio de estilo que a banca não considerou, por isso a leitura do gabarito é discutível.',
+    comentario: 'Pelo gabarito, o erro está na alternativa D: na citação de Lago, “dependência nos combustíveis fósseis no desmatamento” reúne dois complementos sem a conjunção “e” que os ligaria. As demais reproduzem o texto sem falha de redação evidente. Gabarito discutível: a C, que repete “ideia” em duas construções seguidas, também tem desvio de estilo, que a banca não considerou.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Campos Novos/SC', cargo: 'Médico Clínico Geral', ano: 2025, numero: 1 },
   },
   {
@@ -750,7 +732,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'nímio; concisamente; irrisório.',
     ],
     correta: 0,
-    comentario: '“Exorbitante” significa excessivo, e “demasiado” é a substituição mais segura. “Sumariamente”, no texto, sugere demissão feita de forma abrupta e sem processo; “sistematicamente” é a parte mais fraca da chave, porque indica método, não rapidez. “Concebidos”, no sentido de planejados ou criados, aceita “desenvolvidos” com alguma folga. As demais alternativas erram em ponto mais grave: “módico” e “irrisório” trazem sentido oposto ao de excessivo. Questão de vocabulário com substituições imperfeitas; a chave A é a mais defensável.',
+    comentario: '“Exorbitante” significa excessivo, e “demasiado” é a substituição mais segura. “Concebidos”, no sentido de planejados ou criados, aceita “desenvolvidos” com alguma folga. “Sumariamente” indica algo feito de forma abrupta e sem formalidades, e “sistematicamente” não tem esse sentido, por indicar método. As demais alternativas trazem sentido oposto ao de excessivo (“módico” e “irrisório”) ou palavras que não se encaixam no contexto. Gabarito discutível: a alternativa A é a que menos se afasta do sentido do conjunto.',
     origem: { banca: 'Instituto Bahia', orgao: 'Prefeitura de Olho d\'Água Grande/AL', cargo: 'Médico PSF', ano: 2023, numero: 7 },
   },
   {
@@ -900,6 +882,25 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     correta: 4,
     comentario: 'Prescindir de significa dispensar, e depauperar significa empobrecer e esgotar, o que dá o par dispensam e esgota (E). Exigir é o oposto de prescindir, e a alternativa A usa empobrece com sentido parecido, mas o verbo exigem não substitui prescindem. Preterir, contrariar e rechaçar não têm o sentido de dispensar. Deportar é expulsar do país, e dissipar e deplorar não substituem depauperar.',
     origem: { banca: 'Vunesp', orgao: 'Prefeitura Municipal da Estância Turística de Tremembé/SP', cargo: 'Médico do Trabalho (prova 041)', ano: 2026, numero: 10 },
+  },
+  {
+    id: 'lp-reescrita-qprova-0125',
+    temaId: 'lp-reescrita',
+    formato: 'multipla',
+    estilo: 'fundatec',
+    dificuldade: 3,
+    textoBaseId: 'tx-prova-p148-t1',
+    enunciado: 'Considere as propostas de reescrita dos complementos verbais das seguintes frases do texto:\n• A ONU tem como objetivo erradicar a pobreza até 2030. (l. 26).\n• temos uma chance considerável de virtualmente eliminar os males (l. 27 e 28).\n\nI. A ONU tem como objetivo erradicá-la até 2030.\nII. A ONU tem como objetivo erradicar-lhe até 2030.\nIII. Temos uma chance considerável de virtualmente eliminar-los.\nIV. Temos uma chance considerável de virtualmente eliminar-lhes.\n\nDesconsiderando-se aspectos relacionados ao processo de referenciação dos pronomes nos respectivos períodos, quais das propostas de reescritura estão INCORRETAS?',
+    alternativas: [
+      'Apenas I e II.',
+      'Apenas III e IV.',
+      'Apenas I, II e III.',
+      'Apenas II, III e IV.',
+      'I, II, III e IV.',
+    ],
+    correta: 3,
+    comentario: 'Gabarito D: II, III e IV estão incorretas. A I está correta: erradicar a pobreza tem a pobreza como objeto direto, substituído pelo pronome -la (erradicá-la). A II usa lhe, pronome dativo, que não substitui objeto direto. Na III, o pronome -os pede a supressão do r do infinitivo e o acento: eliminá-los, e não eliminar-los. A IV usa lhes, também dativo, inadequado para os males, que são objeto direto.',
+    origem: { banca: 'Fundatec', orgao: 'Instituto-Geral de Perícias do Rio Grande do Sul (IGP-RS)', cargo: 'Perito Médico-Legista', ano: 2017, numero: 8 },
   },
   {
     id: 'lp-regencia-qprova-0001',
@@ -1263,7 +1264,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'Prefiro mais obedecer os conselhos de meus amigos do que aturar às implicâncias de minha mãe.',
     ],
     correta: 2,
-    comentario: 'Pela chave, a C: “aconselhar” rege objeto direto de pessoa (“o aconselhei”) e a ação vem com “a” (a não confiar), e “não foram poucas as vezes” concorda com o plural. A B erra: “implicar”, com o sentido de acarretar, pede objeto direto (implica a inovação), e “práticas” não leva crase. A D erra: “acompanhar” é transitivo direto, sem crase, e “certificar-se de que” exige “de”. A E erra: “obedecer” pede “a” (aos conselhos) e “aturar” é transitivo direto, sem crase.',
+    comentario: 'Gabarito discutível: pela chave, a C está correta, pois “aconselhar” rege objeto direto de pessoa (“o aconselhei”) e a ação vem com “a” (“a não confiar”). A A também se sustenta, pois “informar a Vossa Senhoria de que” segue o padrão de informar alguém de algo. A B erra em “implicar”, usado como acarretar, que pede objeto direto, e em “práticas”, sem crase. A D erra em “acompanhar”, transitivo direto, e em “certificar-se de que”. A E erra em “obedecer”, que pede “a”.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Caçador/SC', cargo: 'Médico ESF', ano: 2024, numero: 9 },
   },
   {
@@ -1470,7 +1471,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'III e IV, apenas.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, a regência certa está em III e IV. \'Informar\' tem duas construções: \'informar alguém de algo\' (informei-o da alteração, IV) e \'informar algo a alguém\' (informei-lhe a alteração, III). A II mistura as duas, com \'o\' para a pessoa e \'a alteração\' sem a preposição. A I usa \'lhe\' com \'da alteração\', juntando as duas construções; o gabarito a considera errada, mas parte da gramática a aceita, e por isso o item é discutível. A alternativa E é a que o gabarito indica.',
+    comentario: 'Pelo gabarito, a regência certa está em III e IV. \'Informar\' tem duas construções: \'informar algo a alguém\' (informei-lhe a alteração, III) e \'informar alguém de algo\' (informei-o da alteração, IV). A II mistura as duas, com \'o\' para a pessoa e \'a alteração\' sem preposição. Gabarito discutível: a I, \'informei-lhe da alteração\', combina \'lhe\' com a construção \'de algo\'; a norma tradicional a rejeita, mas parte da gramática a aceita. Se a I fosse aceita, nenhuma alternativa traria as corretas exatas, o que confirma a leitura tradicional da E.',
     origem: { banca: 'IBFC', orgao: 'Ministério Público do Estado de São Paulo', cargo: 'Analista de Promotoria I (Área da Saúde – Médico Legista)', ano: 2013, numero: 10 },
   },
   {

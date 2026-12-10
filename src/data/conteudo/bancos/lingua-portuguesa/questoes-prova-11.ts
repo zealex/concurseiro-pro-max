@@ -3,23 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_11: QuestaoTreino[] = [
   {
-    id: 'lp-semantica-qprova-0132',
-    temaId: 'lp-semantica',
-    formato: 'multipla',
-    dificuldade: 1,
-    textoBaseId: 'tx-prova-p141-t1',
-    enunciado: 'Assinale a única alternativa a seguir que apresenta antônimo para a palavra **ressentida**:',
-    alternativas: [
-      'ofendida;',
-      'magoada;',
-      'satisfeita;',
-      'melindrada.',
-    ],
-    correta: 2,
-    comentario: 'Ressentida, no texto, significa magoada, com mágoa guardada. Ofendida, magoada e melindrada são sinônimos ou quase sinônimos dessa ideia de ofensa e mágoa. Satisfeita é o oposto, por expressar contentamento, e por isso é a única alternativa que serve como antônimo. Em questões de antonímia, convém confirmar o sentido da palavra no texto antes de procurar o contrário.',
-    origem: { banca: 'BIORIO', orgao: 'Prefeitura de Resende/RJ', cargo: 'Médico Legista', ano: 2012, numero: 2 },
-  },
-  {
     id: 'lp-semantica-qprova-0133',
     temaId: 'lp-semantica',
     formato: 'multipla',
@@ -33,7 +16,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'silepse de pessoa.',
     ],
     correta: 0,
-    comentario: 'A figura é a zeugma: omite-se um termo já expresso antes, aqui o verbo. Em \'Nenhum carinho, desperdiçado\', o verbo \'foi\' fica subentendido e retoma \'foi jogada fora\'. O polissíndeto seria a repetição de conectivos, e as silepses são concordâncias feitas com o sentido, e não com a forma gramatical (de gênero ou de pessoa). No caderno, o fragmento não tem negrito; ele é identificado pelas aspas do enunciado, que é o destaque usado.',
+    comentario: 'A figura é a zeugma: omite-se um termo já expresso antes, aqui o verbo. Em \'Nenhum carinho, desperdiçado\', o verbo \'foi\' fica subentendido e retoma \'foi jogada fora\'. O polissíndeto seria a repetição de conectivos, e as silepses são concordâncias feitas com o sentido, e não com a forma gramatical (de gênero ou de pessoa). O fragmento analisado é o trecho citado entre aspas no enunciado.',
     origem: { banca: 'BIORIO', orgao: 'Prefeitura de Resende/RJ', cargo: 'Médico Legista', ano: 2012, numero: 6 },
   },
   {
@@ -195,7 +178,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'A memória de trabalho consiste em um mecanismo cognitivo temporário responsável pelo processamento de informações durante atividades intelectuais complexas.',
     ],
     correta: 3,
-    comentario: 'O período original é literal: "espaço mental" e "manipulamos" são usados em sentido próprio. A alternativa D recria a ideia por metáfora ("mesa mental"), que é linguagem conotativa, e preserva o sentido de espaço temporário onde as informações são organizadas e usadas. As demais trocam termos por sinônimos e reordenam o período, mas continuam denotativas: "capacidade", "sistema", "processo" e "mecanismo" são definições literais.',
+    comentario: 'A alternativa D recria a ideia por metáfora (\'mesa mental\'), que é linguagem conotativa, e preserva o sentido de espaço temporário em que as informações são organizadas e usadas. As demais trocam termos por sinônimos ou definições literais, como \'capacidade\', \'sistema\', \'processo\' e \'mecanismo\', e não recorrem a figura de linguagem.',
     origem: { banca: 'ACCESS', orgao: 'Universidade Federal da Fronteira Sul (UFFS)', cargo: 'Médico - Área: Medicina do Trabalho', ano: 2026, numero: 10 },
   },
   {
@@ -900,7 +883,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'I, II e III.',
     ],
     correta: 4,
-    comentario: 'As três assertivas estão corretas, conforme o gabarito. “Graúdo” é adjetivo e flexiona em gênero e número (graúda, graúdos). Em “nenhum motivo é graúdo o suficiente”, o adjetivo se liga ao sujeito pelo verbo de ligação “é”, o que caracteriza predicativo do sujeito. No sentido de grande ou importante, “importante” mantém a ideia do trecho, como aceita a banca.',
+    comentario: 'Pelo gabarito, as três assertivas estão corretas. “Graúdo” é adjetivo e flexiona em gênero e número (graúda, graúdos). Em “nenhum motivo é graúdo o suficiente”, o adjetivo se liga ao sujeito pelo verbo de ligação “é”, o que caracteriza predicativo do sujeito. Gabarito discutível: no sentido de grande ou importante, “importante” não é sinônimo exato de “graúdo”, mas a chave aceita a troca.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Monte Castelo/SC', cargo: 'Médico (Clínico Geral)', ano: 2024, numero: 3 },
   },
   {
@@ -946,7 +929,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
     formato: 'multipla',
     dificuldade: 3,
     textoBaseId: 'tx-prova-p040-t1',
-    enunciado: '"É um fenômeno natural, percebido há mais de cem anos. De maneira geral, quando há o aumento da temperatura média do Pacífico Tropical persistente por alguns meses, cinco ou seis, o El Niño está configurado."\n\nCom base na análise sintática, julgue as afirmativas a seguir:\n\nI.O termo \'natural\' exerce função de adjunto adnominal, pois qualifica o substantivo fenômeno sem ser exigido por ele.\n\nII.Em \'**De maneira geral**\', a expressão destacada exerce função de adjunto adverbial de modo, termo acessório, pois indica a circunstância em que se dá o que é afirmado, integrando o núcleo do predicado verbal como elemento integrante, sem caráter essencial.\n\nIII.O verbo \'haver\', em \'quando há o aumento da temperatura...\', é empregado como verbo impessoal, na forma de oração subordinada adverbial temporal, apresentando valor existencial e função intransitiva.\n\nIV.A expressão fenômeno é núcleo do predicativo do sujeito de uma oração de sujeito oculto, identificável pelo contexto anterior.\n\nAssinale a alternativa que apresenta as proposições corretas.',
+    enunciado: '"É um fenômeno natural, percebido há mais de cem anos. De maneira geral, quando há o aumento da temperatura média do Pacífico Tropical persistente por alguns meses, cinco ou seis, o El Niño está configurado."\n\nCom base na análise sintática, julgue as afirmativas a seguir:\n\nI.O termo \'natural\' exerce função de adjunto adnominal, pois qualifica o substantivo fenômeno sem ser exigido por ele.\n\nII.Em \'De maneira geral\', a expressão destacada exerce função de adjunto adverbial de modo, termo acessório, pois indica a circunstância em que se dá o que é afirmado, integrando o núcleo do predicado verbal como elemento integrante, sem caráter essencial.\n\nIII.O verbo \'haver\', em \'quando há o aumento da temperatura...\', é empregado como verbo impessoal, na forma de oração subordinada adverbial temporal, apresentando valor existencial e função intransitiva.\n\nIV.A expressão fenômeno é núcleo do predicativo do sujeito de uma oração de sujeito oculto, identificável pelo contexto anterior.\n\nAssinale a alternativa que apresenta as proposições corretas.',
     alternativas: [
       'I, II, III e IV.',
       'I, II e IV, apenas.',
@@ -954,7 +937,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'II e III, apenas.',
     ],
     correta: 2,
-    comentario: 'Gabarito C (I e IV). A I está certa: \'natural\' qualifica \'fenômeno\' e não é exigido por ele, então é adjunto adnominal. A IV também: \'fenômeno\' é predicativo do sujeito de \'É um fenômeno natural\', cujo sujeito, o El Niño, está oculto. A II erra ao dizer que o adjunto adverbial integra o núcleo do predicado, porque ele é termo acessório. A III é a mais discutível: o \'haver\' impessoal, com valor existencial, em oração temporal parece correto, mas o gabarito a considera falsa.',
+    comentario: 'Gabarito C (I e IV). A I está certa: "natural" qualifica "fenômeno" e não é exigido por ele, sendo adjunto adnominal. A IV também: "fenômeno" é predicativo do sujeito oculto de "É um fenômeno natural", que é o El Niño. A II erra ao dizer que o adjunto adverbial integra o núcleo do predicado, pois é termo acessório. Gabarito discutível: a III é a mais contestável. Pela gramática tradicional, haver existencial é impessoal e intransitivo, e então a III seria verdadeira e nenhuma alternativa fecharia. A chave C pressupõe que "o aumento" seja objeto direto desse verbo. Mantida a chave C.',
     origem: { banca: 'AMEOSC', orgao: 'Prefeitura de São João do Oeste/SC', cargo: 'Médico da Estratégia de Saúde da Família', ano: 2026, numero: 26 },
   },
   {
@@ -1027,7 +1010,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'Dúvida.',
     ],
     correta: 0,
-    comentario: 'O termo destacado é o advérbio "mais", que intensifica o adjetivo "rigoroso" e expressa a circunstância de intensidade. Tempo, modo, negação e dúvida não se aplicam, porque nenhum deles indica o grau de uma qualidade. O "apenas" que aparece logo depois não é o termo destacado, e a questão só se resolve com o destaque visto na página.',
+    comentario: 'O termo destacado é o advérbio "mais", que intensifica o adjetivo "rigoroso" e expressa a circunstância de intensidade. Tempo, modo, negação e dúvida não se aplicam, porque nenhum deles indica o grau de uma qualidade. O "apenas" que aparece logo depois não é o termo destacado, e a circunstância pedida é a do "mais".',
     origem: { banca: 'FAU/Unicentro', orgao: 'Prefeitura Municipal de Céu Azul/PR', cargo: 'Médico E.S.F.', ano: 2025, numero: 4 },
   },
   {
@@ -1100,7 +1083,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'Aposto.',
     ],
     correta: 1,
-    comentario: 'O trecho destacado é o sujeito do predicado \'é necessário\': a expressão, em forma de oração reduzida de infinitivo, pratica a ação que o adjetivo \'necessário\' qualifica. Não há objeto direto ou indireto, porque o verbo \'levar\' não tem complemento de outra oração, nem predicativo ou aposto, que exigiriam outro verbo ou outra pausa.',
+    comentario: 'O trecho destacado é o sujeito de “é necessário”: a oração reduzida de infinitivo “levar documento com foto e se alimentar de forma saudável” é o que é necessário. Não se trata de objeto, predicativo nem aposto, que exigiriam outra estrutura na frase.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Gaspar/SC', cargo: 'Médico Clínico Geral', ano: 2020, numero: 3 },
   },
   {
@@ -1208,7 +1191,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'seis afirmativas corretas.',
     ],
     correta: 3,
-    comentario: 'Gabarito D (seis): I, III, IV, V, VII e VIII estão corretas; II e VI são falsas. A II erra ao chamar “amiúde” de proparoxítona, pois a tônica é o “ú”, na penúltima sílaba, e o acento vem do hiato i-u. A VI erra porque “estou” concorda com o sujeito “eu”, e não com “mais”. A IV é discutível: a vírgula da citação não consta da letra original.',
+    comentario: 'A correta é a D: seis afirmativas estão corretas (I, III, IV, V, VII e VIII). A II erra ao chamar “amiúde” de proparoxítona, pois a tônica é o “ú”, na penúltima sílaba, e a acentuação decorre do hiato i-u. A VI erra porque “estou” concorda com o sujeito “eu”, e não com “mais”. Gabarito discutível: a IV depende de a vírgula após “tolos” ser lida como expressiva, e não sintática; se a IV for considerada falsa, o total cai para cinco e a resposta seria a C.',
     origem: { banca: 'Creative Group', orgao: 'Prefeitura de Marcos Parente/PI', cargo: 'Médico ESF', ano: 2025, numero: 10 },
   },
   {
@@ -1385,7 +1368,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'Trata-se de aposto que explicita o conteúdo "fatores externos", introduzindo exemplos que especificam o referente mencionado.',
     ],
     correta: 4,
-    comentario: 'O trecho entre aspas exemplifica e explicita "fatores externos", sem exigência do verbo nem de preposição: é um aposto explicativo, função que não se confunde com complemento nominal, adjunto adverbial ou objeto direto. A alternativa B erra ao ver causa onde há apenas exemplificação; C e D tratam o trecho como oração coordenada e como objeto direto, o que não se sustenta. A marcação do trecho destacado é a que consta entre aspas no caderno.',
+    comentario: 'O trecho destacado, entre aspas, exemplifica e explicita \'fatores externos\', sem exigir verbo nem preposição: é um aposto explicativo, função que não se confunde com complemento nominal, adjunto adverbial ou objeto direto. A alternativa B erra ao ver causa onde há apenas exemplificação; C e D tratam o trecho como oração coordenada e como objeto direto, o que não se sustenta.',
     origem: { banca: 'ACCESS', orgao: 'Universidade Federal da Fronteira Sul (UFFS)', cargo: 'Médico - Área: Medicina do Trabalho', ano: 2026, numero: 1 },
   },
   {
@@ -1420,7 +1403,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'Todas as três frases apresentam o mesmo sujeito.',
     ],
     correta: 3,
-    comentario: 'Pelo gabarito, a incorreta é a D. "Fui até ele" e "Peguei" têm sujeito oculto, o narrador (eu), mas "Era bem pesado" se refere ao livro, que é outro sujeito. As frases curtas, separadas por ponto, reforçam cada informação, e a última traduz a impressão do narrador sobre o peso do livro. A pegadinha está em tratar o sujeito oculto como se fosse o mesmo em todas as frases.',
+    comentario: 'Gabarito D. Gabarito discutível: a alternativa A depende do sentido de \'oração absoluta\'. Se o termo significa oração independente, as três frases são absolutas; na acepção de oração reduzida, nenhuma delas é. A alternativa D é a incorreta: \'Fui até ele\' e \'Peguei\' têm o narrador como sujeito oculto, enquanto \'Era bem pesado\' se refere ao livro. As frases curtas reforçam cada informação (B), e a última expressa a impressão do narrador (C).',
     origem: { banca: 'IBFC', orgao: 'Prefeitura de Várzea Grande/MT', cargo: 'Perito (perícia médica)', ano: 2016, numero: 4 },
   },
   {
@@ -2012,7 +1995,7 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
       'ensaio acadêmico.',
     ],
     correta: 3,
-    comentario: 'Pela chave, a D: o texto narra os acontecimentos de 1912 a 1916 com base em fatos, e acrescenta reflexões sobre a memória da guerra. A A erra: o texto é baseado em fatos reais, sem personagens de ficção. A B e a C são gêneros jornalísticos, que tratam de um fato atual, e o texto é de divulgação histórica. A E exigiria argumentação formal e referências, que o fragmento não apresenta.',
+    comentario: 'Gabarito discutível: pela chave, a D (relato histórico), já que o texto narra os acontecimentos de 1912 a 1916 com base em fatos e acrescenta reflexões sobre a memória da guerra. A reportagem (C) também se sustenta, porque o fragmento vem de uma notícia de site oficial sobre uma exposição. A A erra: o texto é baseado em fatos reais, sem personagens de ficção. A E exigiria argumentação formal e referências, que o fragmento não apresenta.',
     origem: { banca: 'FEPESE', orgao: 'Prefeitura de Caçador/SC', cargo: 'Médico ESF', ano: 2024, numero: 3 },
   },
   {
@@ -2033,5 +2016,23 @@ export const QUESTOES_PROVA_11: QuestaoTreino[] = [
     correta: 2,
     comentario: 'A sequência é F - V - F - V. O Texto 01 é uma reportagem de divulgação científica, e não um relato cotidiano nem um artigo acadêmico: por isso a primeira e a terceira são falsas. O Texto 02 é um ato normativo, que disciplina matéria de competência e não pode contrariar regulamentos: a segunda é verdadeira. A quarta descreve bem a divulgação científica, com linguagem simples e sem jargões, e por isso é verdadeira.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Florianópolis/SC', cargo: 'Médico de Família e Comunidade', ano: 2024, numero: 11 },
+  },
+  {
+    id: 'lp-tipologia-qprova-0038',
+    temaId: 'lp-tipologia',
+    formato: 'multipla',
+    dificuldade: 2,
+    textoBaseId: 'tx-prova-p080-t2',
+    enunciado: 'Marque a alternativa CORRETA acerca da tipologia textual predominante empregada na construção textual do primeiro parágrafo do Texto II.',
+    alternativas: [
+      'Trata-se de um fragmento predominantemente narrativo, pois apresenta uma série de ações encadeadas.',
+      'Trata-se de um fragmento predominantemente descritivo, haja vista a construção visual de um cenário a partir da descrição de elementos que o compõem.',
+      'Trata-se de um fragmento predominantemente dissertativo argumentativo, pois defende o ponto de vista de um dos personagens e apresenta argumentos.',
+      'Trata-se de um fragmento predominantemente expositivo, pois visa informar as características físicas dos personagens.',
+      'Trata-se de um fragmento exclusivamente injuntivo, haja vista que tem como objetivo apresentar instruções de comportamento.',
+    ],
+    correta: 1,
+    comentario: 'O primeiro parágrafo monta o cenário: a família em torno do fogo, o frio, as goteiras, o vento e o barulho do rio. São descrições de elementos que compõem o ambiente, e por isso a tipologia predominante é a descritiva (alternativa B). Não há sequência de ações (A), defesa de tese (C), informação sobre características físicas (D) nem instruções (E).',
+    origem: { banca: 'CPCON/UEPB', orgao: 'Prefeitura de Cuité/PB', cargo: 'Médico Clínico Geral', ano: 2026, numero: 12 },
   },
 ];

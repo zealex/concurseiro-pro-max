@@ -1503,7 +1503,7 @@ export const QUESTOES_PROVA_10: QuestaoTreino[] = [
       'I e V, apenas.',
     ],
     correta: 4,
-    comentario: 'Gabarito E (I e V). No trecho, "cancelados" tem o sentido de tornar sem efeito os estudos, que a banca tomou como verdadeiro na I, e o dicionário traz "invalidar" como acepção, na V. A II e a IV descrevem o sentido de repúdio e boicote nas redes, que a banca não aplicou ao trecho, e a III (suspender o que foi planejado) não corresponde ao uso. A I e a II disputam o mesmo sentido, e a leitura de sentido figurado para a I é a mais discutível: vale a nota no banco.',
+    comentario: 'Gabarito discutível: pelo gabarito, a I (sentido denotativo, de tornar sem efeito os estudos) e a V (significado dicionarizado, invalidar) estão corretas. A II (cancelamento nas redes) e a IV (repúdio e boicote) descrevem outro uso, que o contexto dos estudos cancelados não sustenta, e a III não corresponde ao uso do trecho. A leitura de I como denotativa pode ser discutida.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Florianópolis/SC', cargo: 'Médico de Família e Comunidade', ano: 2024, numero: 5 },
   },
   {
@@ -1667,22 +1667,6 @@ export const QUESTOES_PROVA_10: QuestaoTreino[] = [
     correta: 1,
     comentario: 'Em \'a precisão de felicidade neste mundo duro\', \'precisão\' tem o sentido de necessidade, de exigência de algo: a felicidade faz falta neste mundo duro. As alternativas D e E trazem os sentidos de precisão como exatidão (\'correção\', \'medida exata\'), que não cabem no contexto. A alternativa A (\'maneira correta\') e a C (\'controle estabelecido\') também não correspondem ao trecho.',
     origem: { banca: 'IBFC', orgao: 'EBSERH', cargo: 'Médico - Medicina de Família e Comunidade', ano: 2023, numero: 4 },
-  },
-  {
-    id: 'lp-semantica-qprova-0110',
-    temaId: 'lp-semantica',
-    formato: 'multipla',
-    dificuldade: 2,
-    enunciado: 'VI ONTEM UM BICHO NA IMUNDÍCIE DO PÁTIO\nCATANDO COMIDA ENTRE OS DETRITOS.\n\nQUANDO ACHAVA ALGUMA COISA,\nNÃO EXAMINAVA NEM CHEIRAVA:\n\nENGOLIA COM VORACIDADE.\n\nO BICHO NÃO ERA UM CÃO,\nNÃO ERA UM GATO,\nNÃO ERA UM RATO.\n\nO BICHO...\n...MEU DEUS...\n\n...ERA UM HOMEM.\n(O bicho — Manuel Bandeira (Disponível em: https://suburbanodigital.blogspot.com/2019/07/tirinha-do-armandinho-vi-ontem-um-bicho-na-imundicie-do-patio.html. Acesso em: 27 abr. 2022.))\n\nNos quadrinhos de Armandinho, além da referência ao poema de Bandeira como estratégia textual para a construção da crítica, foi utilizada',
-    alternativas: [
-      'a apresentação de Armandinho como um personagem indiferente, a fim de representar a sociedade que invisibiliza as pessoas em situação de rua.',
-      'a figura de linguagem “hipérbole”, ao comparar exageradamente os animais citados no quarto quadrinho com o homem citado no último quadrinho.',
-      'a interjeição “Meu Deus”, no penúltimo quadrinho, a fim de demonstrar surpresa pela conclusão apresentada no último quadrinho.',
-      'a quebra de expectativa a respeito do comportamento mal-educado de um homem que comia como um animal.',
-    ],
-    correta: 2,
-    comentario: 'A interjeição “Meu Deus” aparece no penúltimo quadrinho, e a surpresa se resolve no último, com a revelação de que o “bicho” era um homem. Esse contraste é o recurso que a tirinha usa para criticar a indiferença. A alternativa B erra ao falar em hipérbole, pois não há comparação exagerada entre animais e homem. A D também menciona quebra de expectativa, mas atribui à tirinha uma crítica ao comportamento do homem, quando o foco é a indiferença social.',
-    origem: { banca: 'FUNDEP', orgao: 'Prefeitura Municipal de Lavras/MG', cargo: 'Médico Clínico Geral (código 343)', ano: 2022, numero: 14 },
   },
   {
     id: 'lp-semantica-qprova-0111',
@@ -1885,7 +1869,7 @@ export const QUESTOES_PROVA_10: QuestaoTreino[] = [
       'Elidir; dissensões; emigrar; incontinenti; inquirir.',
     ],
     correta: 4,
-    comentario: '“Elidir” significa eliminar, e “ilidir” significa refutar, por isso o primeiro espaço pede elidir. “Dissensão” é desacordo, na forma dissensões. Em III, quem deixa o próprio país de origem emigra; quem chega a outro país imigra. “Incontinenti” é advérbio (imediatamente), que preenche a lacuna da liminar, enquanto “incontinente” é adjetivo. “Inquirir” significa investigar ou apurar. A alternativa E reúne essas escolhas.',
+    comentario: '“Elidir” significa eliminar, e “ilidir” significa refutar, por isso o primeiro espaço pede elidir. “Dissensão” é desacordo, na forma dissensões. Em III, quem deixa o próprio país de origem emigra; quem chega a outro país imigra. “Incontinenti” é advérbio (imediatamente), que preenche a lacuna da liminar, enquanto “incontinente” é adjetivo. “Inquirir” significa investigar ou apurar. A alternativa E reúne essas escolhas. Gabarito discutível: no primeiro espaço, “ilidir” (refutar) também cabe na frase, o que deixaria a alternativa D como resposta possível.',
     origem: { banca: 'Instituto Bahia', orgao: 'Prefeitura de Olho d\'Água Grande/AL', cargo: 'Médico PSF', ano: 2023, numero: 10 },
   },
   {
@@ -2049,5 +2033,22 @@ export const QUESTOES_PROVA_10: QuestaoTreino[] = [
     correta: 3,
     comentario: 'Precipitar, nesse contexto, significa provocar antes do tempo, apressar. Antecipar e acelerar têm esse mesmo sentido, e irromper, no sentido de surgir de repente, cabe no trecho com menos naturalidade, mas não altera a ideia central. Adiar tem sentido oposto ao de precipitar, pois empurra algo para depois, e é a única palavra que não substitui o termo sem prejuízo. Na pergunta de exceção, a resposta é a que não serve, e não a que serve.',
     origem: { banca: 'BIORIO', orgao: 'Prefeitura de Resende/RJ', cargo: 'Médico Legista', ano: 2012, numero: 1 },
+  },
+  {
+    id: 'lp-semantica-qprova-0132',
+    temaId: 'lp-semantica',
+    formato: 'multipla',
+    dificuldade: 1,
+    textoBaseId: 'tx-prova-p141-t1',
+    enunciado: 'Assinale a única alternativa a seguir que apresenta antônimo para a palavra **ressentida**:',
+    alternativas: [
+      'ofendida;',
+      'magoada;',
+      'satisfeita;',
+      'melindrada.',
+    ],
+    correta: 2,
+    comentario: 'Ressentida, no texto, significa magoada, com mágoa guardada. Ofendida, magoada e melindrada são sinônimos ou quase sinônimos dessa ideia de ofensa e mágoa. Satisfeita é o oposto, por expressar contentamento, e por isso é a única alternativa que serve como antônimo. Em questões de antonímia, convém confirmar o sentido da palavra no texto antes de procurar o contrário.',
+    origem: { banca: 'BIORIO', orgao: 'Prefeitura de Resende/RJ', cargo: 'Médico Legista', ano: 2012, numero: 2 },
   },
 ];
