@@ -1694,7 +1694,7 @@ export const QUESTOES_PROVA_05: QuestaoTreino[] = [
       'Tireoide.',
     ],
     correta: 4,
-    comentario: 'O iodo é necessário para a síntese dos hormônios tireoidianos, a tiroxina (T4) e a triiodotironina (T3), produzidos pela tireoide. Por isso a deficiência de iodo leva a bócio e hipotireoidismo, e a iodação do sal foi a política para combater o problema. Baço, fígado, bexiga e estômago não produzem esses hormônios. Pelo gabarito, a informação vem do próprio site do Ministério da Saúde sobre deficiência de iodo. A alternativa correta é a E.',
+    comentario: 'O iodo é necessário para a síntese dos hormônios tireoidianos, a tiroxina (T4) e a triiodotironina (T3), produzidos pela tireoide. Por isso a deficiência de iodo leva a bócio e hipotireoidismo, e a iodação do sal foi a política para combater o problema. Baço, fígado, bexiga e estômago não produzem esses hormônios. A alternativa correta é a E.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Porto Mauá/RS', cargo: 'Médico Clínico Geral', ano: 2025, numero: 20 },
   },
   {

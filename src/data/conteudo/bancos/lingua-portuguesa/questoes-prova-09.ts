@@ -26,7 +26,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     formato: 'multipla',
     estilo: 'fgv',
     dificuldade: 2,
-    enunciado: 'Observe a seguinte frase:\n“Ele ficou esgotado porque correu muito”.\nA maneira de reescrevê-la que modifica o seu sentido original é:',
+    enunciado: 'Observe a seguinte frase:\n“Ele ficou esgotado porque correu muito”.\nA maneira de reescrevê-la que **modifica** o seu sentido original é:',
     alternativas: [
       'Se ele correu muito, ficou esgotado.',
       'Ele sentiu-se esgotado por ter corrido muito.',
@@ -44,7 +44,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     formato: 'multipla',
     estilo: 'fgv',
     dificuldade: 2,
-    enunciado: 'Em todas as frases abaixo, as orações adjetivas sublinhadas foram substituídas por termos de sentido equivalente.\nA única substituição que mostra um termo equivalente de sentido diferente do que se mostra na oração sublinhada é:',
+    enunciado: 'Em todas as frases abaixo, as orações adjetivas sublinhadas foram substituídas por termos de sentido equivalente.\nA única substituição que mostra um termo equivalente de sentido **diferente** do que se mostra na oração sublinhada é:',
     alternativas: [
       'O secretário tem um caráter **que muda frequentemente** / instável;',
       'Ele mostra um tipo de risada **que se comunica facilmente** / estridente;',
@@ -302,7 +302,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 2,
     textoBaseId: 'tx-prova-f027-t4',
-    enunciado: 'No texto 4 a frase inicial “Embora não exista uma resposta fechada” tem uma substituição inadequada em:',
+    enunciado: 'No texto 4 a frase inicial “Embora não exista uma resposta fechada” tem uma substituição **inadequada** em:',
     alternativas: [
       'Posto que não exista uma resposta fechada;',
       'Malgrado não existir uma resposta fechada;',
@@ -457,7 +457,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'Não morda um prazer antes de certificar-se de que não **tem** um anzol oculto. / arma.',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, a C: em “metas que ninguém mais pode ter”, “atingir” é o verbo de sentido específico (alcançar uma meta). Nas demais, a troca altera o sentido: “organizar” não cabe em “boas cartas”, “mostrar” não expressa a ideia de “ter opinião”, e “arma” não substitui “ter um anzol”. A troca “carece de” na A também parece adequada, o que torna o gabarito discutível; a dúvida fica no relatório.',
+    comentario: 'A chave dá a C: em “metas que ninguém mais pode ter”, “atingir” é o verbo de sentido específico (alcançar uma meta). Nas demais, a troca altera o sentido: “organizar” não cabe em “boas cartas”, “mostrar” não expressa a ideia de “ter opinião”, e “arma” não substitui “ter um anzol”. A troca “carece de” na A também mantém o sentido, o que torna a chave contestável. Gabarito discutível: a banca adotou esta chave, e outra leitura é defensável (ver a dúvida registrada no relatório de revisão).',
     origem: { banca: 'FGV', orgao: 'Polícia Militar do Acre', cargo: '2º Tenente Estagiário da Saúde – Clínico Geral', ano: 2023, numero: 5 },
   },
   {
@@ -1044,7 +1044,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'casos de adultério.',
     ],
     correta: 0,
-    comentario: '“Digitação” é substantivo derivado de verbo transitivo (digitar mensagens) e exige complemento com a preposição “de”. Nas demais, a preposição não é exigida pelo termo anterior: “fones de ouvido” é nome fixo, “letras de seus celulares” indica posse, “teclados de computadores” indica finalidade ou composição, e “casos de adultério” é complemento de um termo que não rege a preposição nesse caso.',
+    comentario: '“Digitação” é substantivo derivado de verbo transitivo (digitar mensagens) e exige complemento com a preposição “de”. Nas demais, a preposição não é exigida pelo termo anterior: “fones de ouvido” é nome fixo, “letras de seus celulares” indica posse, “teclados de computadores” indica finalidade ou composição, e “casos de adultério” indica o assunto dos casos, sem regência obrigatória.',
     origem: { banca: 'FGV', orgao: 'Tribunal de Justiça do Piauí (TJPI)', cargo: 'Analista Judiciário – Apoio Especializado – Médico', ano: 2015, numero: 24 },
   },
   {
@@ -1173,7 +1173,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'Se eu quiser sua opinião, pedirei para você preencher os formulários apropriados.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a B é a única sem desvio: “qualquer coisa” é pronome indefinido que pede verbo no singular (“é”), e a oração “que eu realmente goste de fazer” modifica esse antecedente. A alternativa A falha na regência de “ir”, que pede “a”: o relativo deveria vir como “aonde” ou “a que” (mundos a que nunca fomos). Em C, D e E, as construções são aceitas por parte da norma culta, o que torna a questão discutível; a dúvida fica no relatório.',
+    comentario: 'A chave dá a B como a única sem desvio: “qualquer coisa” é pronome indefinido que pede verbo no singular (“é”), e a oração “que eu realmente goste de fazer” modifica esse antecedente. A alternativa A falha na regência de “ir”, que pede “a”: o relativo deveria vir como “aonde” ou “a que” (mundos a que nunca fomos). A C também é gramatical, o que dá duas respostas (B e C), e a questão foi marcada como gabarito contestado. Gabarito discutível: a banca adotou esta chave, e outra leitura é defensável (ver a dúvida registrada no relatório de revisão).',
     origem: { banca: 'FGV', orgao: 'Polícia Militar do Acre', cargo: '2º Tenente Estagiário da Saúde – Clínico Geral', ano: 2023, numero: 2 },
   },
   {
@@ -1191,7 +1191,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       'Precisar **de** dinheiro é uma condição dos que têm vontade **de** progredir.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, a E: “precisar de dinheiro” e “vontade de progredir” são regências obrigatórias, em que o termo anterior exige a preposição. Nas demais, o “de” ou é complemento de nomes como “espécie”, “capacidade” e “complexo”, ou aparece contraído com artigo (da, do), sem ser exigido pelo termo anterior. Por isso a banca só aceita a E como exigência da regência.',
+    comentario: 'A chave dá a E, em que “precisar de” e “vontade de” exigem a preposição. Nas demais, o “de” ou é complemento de nomes como “espécie”, “capacidade” e “complexo”, ou aparece contraído com artigo (da, do), sem ser exigido pelo termo anterior. A D também tem preposição exigida (“dar-se conta de”), e a questão foi marcada como gabarito contestado. Gabarito discutível: a banca adotou esta chave, e outra leitura é defensável (ver a dúvida registrada no relatório de revisão).',
     origem: { banca: 'FGV', orgao: 'Polícia Militar do Acre', cargo: '2º Tenente Estagiário da Saúde – Clínico Geral', ano: 2023, numero: 4 },
   },
   {
@@ -1529,7 +1529,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     estilo: 'cebraspe',
     dificuldade: 2,
     textoBaseId: 'tx-prova-c030-t1',
-    enunciado: 'Julgue os itens que se seguem, em relação a estruturas linguísticas do texto CG1A1-I.\nNo final do primeiro parágrafo, a substituição da forma verbal “há” por tem, ainda que gramaticalmente correta, conferiria ao texto um tom de informalidade que destoaria do restante do texto.',
+    enunciado: 'Julgue os itens que se seguem, em relação a estruturas linguísticas do texto CG1A1-I.\nNo final do primeiro parágrafo, a substituição da forma verbal “há” por **tem**, ainda que gramaticalmente correta, conferiria ao texto um tom de informalidade que destoaria do restante do texto.',
     gabaritoCE: true,
     comentario: 'Certo. ‘Há algum tempo’ é a forma tradicional e mais formal; ‘tem algum tempo’ é aceito no uso brasileiro, mas soa coloquial. O item separa gramaticalidade de adequação ao registro: a troca seria correta e, ao mesmo tempo, alteraria o tom de um texto formal e impessoal. Essa distinção é o núcleo da questão.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Cachoeiro de Itapemirim/ES', cargo: 'Médico – Clínico Geral', ano: 2024, numero: 8 },
@@ -1631,7 +1631,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     formato: 'multipla',
     estilo: 'fgv',
     dificuldade: 1,
-    enunciado: '**Quando oiei a terra ardendo**\n**Qual fogueira de São João**\n**Eu preguntei a Deus do céu, uai**\n**Por que tamanha judiação?**\n\nNos versos de Luiz Gonzaga, o eu poético narra, em primeira pessoa, suas impressões sobre um determinado assunto. Para isso, ele utiliza construções linguísticas próprias, constatadas pelo uso',
+    enunciado: 'Quando oiei a terra ardendo\nQual fogueira de São João\nEu preguntei a Deus do céu, uai\nPor que tamanha judiação?\n\nNos versos de Luiz Gonzaga, o eu poético narra, em primeira pessoa, suas impressões sobre um determinado assunto. Para isso, ele utiliza construções linguísticas próprias, constatadas pelo uso',
     alternativas: [
       'de uma norma linguística regional, a fim de caracterizar a cultura e o modo de vida do interior.',
       'do termo comparativo “qual”, que estabelece uma analogia entre terra e fogueira.',
@@ -1752,7 +1752,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
       '“pesquise pacotes econômicos para celular”.',
     ],
     correta: 4,
-    comentario: 'Gabarito E. “Pesquise pacotes econômicos para celular” usa linguagem neutra, sem diminutivo afetivo, verbo coloquial ou expressão figurada. Os demais itens trazem marcas de registro informal: “dinheirinho” é diminutivo afetivo, “pechinche” é verbo de uso coloquial e “prato cheio” é expressão figurada. A questão pede que o candidato separe o registro formal do informal, mesmo quando todos os trechos são compreensíveis.',
+    comentario: 'Gabarito E. “Pesquise pacotes econômicos para celular” usa linguagem neutra, sem diminutivo afetivo, verbo coloquial ou expressão figurada. Os demais itens trazem marcas de registro informal, como a locução “está indo”, de uso mais corrente na fala, em B: “dinheirinho” é diminutivo afetivo, “pechinche” é verbo de uso coloquial e “prato cheio” é expressão figurada. A questão pede que o candidato separe o registro formal do informal, mesmo quando todos os trechos são compreensíveis.',
     origem: { banca: 'FGV', orgao: 'Câmara Municipal do Recife/PE', cargo: 'Médico', ano: 2014, numero: 15 },
   },
   {
@@ -1819,11 +1819,11 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     textoBaseId: 'tx-prova-f035-t1',
     enunciado: 'A linguagem marcadamente informal do texto 1 não se manifesta apenas no vocabulário: ela se evidencia também pela presença de certas estratégias sintáticas e morfológicas. A única alternativa em que a estratégia identificada NÃO corresponde, no contexto, a um uso informal é:',
     alternativas: [
-      'emprego de estrutura com gerúndio, como se vê em “estudando animais marinhos” (Texto 1, 2º parágrafo);',
-      'emprego de adjetivo formado por abreviação vocabular, como se vê em “Deprê e niilista” (Texto 1, 3º parágrafo);',
-      'emprego do sufixo de aumentativo “-ão”, como se vê em “seres vivos grandões” (Texto 1, 7º parágrafo);',
-      'emprego do sufixo de diminutivo “-inho”, como se vê em “com o cone e o rabinho para frente” (Texto 1, 9º parágrafo);',
-      'emprego da construção “dar para”, como se vê em “dá para encontrar um fóssil mais antigo” (Texto 1, 14º parágrafo).',
+      'emprego de estrutura com gerúndio, como se vê em “**estudando animais marinhos**” (Texto 1, 2º parágrafo);',
+      'emprego de adjetivo formado por abreviação vocabular, como se vê em “**Deprê** e niilista” (Texto 1, 3º parágrafo);',
+      'emprego do sufixo de aumentativo “-ão”, como se vê em “seres vivos **grandões**” (Texto 1, 7º parágrafo);',
+      'emprego do sufixo de diminutivo “-inho”, como se vê em “com o cone e o **rabinho** para frente” (Texto 1, 9º parágrafo);',
+      'emprego da construção “dar para”, como se vê em “**dá para** encontrar um fóssil mais antigo” (Texto 1, 14º parágrafo).',
     ],
     correta: 0,
     comentario: 'A estrutura com gerúndio em “estudando animais marinhos” descreve uma ação em curso, recurso comum da escrita formal e sem marca de oralidade. As demais são marcas informais: “Deprê” (abreviação de depressão), os sufixos afetivos “-ão” e “-inho” (“grandões”, “rabinho”) e “dar para” com sentido de possibilidade, típico da fala. Por isso a alternativa A é a que não corresponde a uso informal.',
@@ -1835,7 +1835,7 @@ export const QUESTOES_PROVA_09: QuestaoTreino[] = [
     formato: 'multipla',
     estilo: 'fgv',
     dificuldade: 2,
-    enunciado: 'Assinale a opção que apresenta uma variação popular de linguagem.',
+    enunciado: 'Assinale a opção que apresenta uma **variação popular** de linguagem.',
     alternativas: [
       'Meu computador parou de funcionar; eu já deveria ter trocado o bloco de alimentação, o que se chama comumente power supply.',
       'Ah! Não! Roubaram meu dinheiro! Estou desesperado!',

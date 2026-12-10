@@ -250,7 +250,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Com o objetivo de manter a soberania brasileira sobre os rios amazônicos, a diplomacia brasileira pautou-se, no período imperial, pelos princípios do Congresso de Viena, de cunho altamente protecionista no tocante à utilização mercantil de rios internacionais.',
     ],
     correta: 1,
-    comentario: 'Correta, pelo gabarito. Os debates no parlamento e a política adotada para a navegação contribuíram para que o rio Amazonas fosse aberto a todas as bandeiras, como indica a alternativa B. As demais têm erros históricos: os Estados Unidos tiveram papel ativo nas negociações sobre a navegação (A); a abertura não excluiu afluentes como os citados (C); a data e a causa da alternativa D não correspondem ao processo; e o Congresso de Viena defendeu a liberdade de navegação nos rios internacionais, e não o protecionismo (E).',
+    comentario: 'Correta, pelo gabarito. Os debates no parlamento e a política adotada para a navegação contribuíram para que o rio Amazonas fosse aberto a todas as bandeiras, como indica a alternativa B. As demais têm erros históricos: os Estados Unidos tiveram papel ativo nas negociações sobre a navegação (A); a abertura não excluiu afluentes como os citados (C); a alternativa D erra a data, pois a abertura foi decretada em 1866, e não em 1855; e o Congresso de Viena defendeu a liberdade de navegação nos rios internacionais, e não o protecionismo (E).',
     origem: { banca: 'Cebraspe', orgao: 'Ministério Público do Estado de Rondônia (MPE/RO)', cargo: 'Cargo 9: Médico', ano: 2023, numero: 25 },
   },
   {
@@ -339,7 +339,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'I, II e III.',
     ],
     correta: 3,
-    comentario: 'Pelo gabarito, a D: I e II estão corretas. A I trata da mortalidade indígena no primeiro ciclo da borracha, pela transmissão de doenças contra as quais não havia resistência; a II descreve a mão de obra servil que acompanhou a expansão pecuária dos anos 1970. A III é dada como falsa: a maior parte da população indígena acreana não estava nas áreas urbanas, fora das Terras Indígenas. Quem toma a III como verdadeira chega à alternativa E.',
+    comentario: 'Pelo gabarito, a D: I e II estão corretas. A I trata da mortalidade indígena no primeiro ciclo da borracha, pela transmissão de doenças contra as quais não havia resistência; a II descreve a mão de obra servil que acompanhou a expansão pecuária dos anos 1970. Pelo gabarito, a III é falsa: a maior parte da população indígena acreana não estava nas áreas urbanas, fora das Terras Indígenas. Quem toma a III como verdadeira chega à alternativa E.',
     origem: { banca: 'FGV', orgao: 'Polícia Militar do Acre', cargo: '2º Tenente Estagiário da Saúde – Clínico Geral', ano: 2023, numero: 13 },
   },
   {
@@ -375,7 +375,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'selou a paz entre o Brasil e a Bolívia, com o recuo das fronteiras bolivianas a favor do Brasil, a partir dos rios Guaporé e Mamoré, passando por Beni e seguindo uma linha reta que recebeu o nome de Cunha Gomes.',
     ],
     correta: 1,
-    comentario: 'Pelo gabarito, a B: o Tratado de Petrópolis (1903) formalizou a permuta de territórios e compensações entre Brasil e Bolívia, como a construção da ferrovia Madeira-Mamoré, e foi sancionado pelo presidente Rodrigues Alves. As alternativas A e C invertem a história: o território acreano era boliviano, não peruano, e a Bolívia não o reconheceu como parte do Brasil. A D inverte quem recebe a soberania. Vale distinguir cessão de território e compensação, que é o ponto central da questão.',
+    comentario: 'Pelo gabarito, a B: o Tratado de Petrópolis (1903) formalizou a permuta de territórios e compensações entre Brasil e Bolívia, como a construção da ferrovia Madeira-Mamoré, e foi sancionado pelo presidente Rodrigues Alves. A alternativa A erra ao falar em Peru, porque o Acre era território boliviano. A C inverte o sentido do tratado, que transferiu o Acre à soberania brasileira. A D inverte quem recebe a soberania. Vale distinguir cessão de território e compensação, que é o ponto central da questão.',
     origem: { banca: 'FGV', orgao: 'Polícia Militar do Acre', cargo: '2º Tenente Estagiário da Saúde – Clínico Geral', ano: 2023, numero: 11 },
   },
   {
@@ -393,7 +393,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'F – F – V.',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito, a C (V – V – F). As duas primeiras afirmativas são aceitas: a Revolução Acreana começou em 6 de agosto de 1902, e a Lei 4.070 criou o estado em 15 de junho de 1962. A terceira é dada como falsa pelo gabarito, embora 17 de novembro seja a data da assinatura do Tratado de Petrópolis (1903). Essa leitura é discutível, porque a data do tratado coincide com o enunciado; a dúvida fica registrada no relatório.',
+    comentario: 'Pelo gabarito, a C (V – V – F). As duas primeiras afirmativas são aceitas: a Revolução Acreana começou em 6 de agosto de 1902, e a Lei 4.070 criou o estado em 15 de junho de 1962. A terceira é dada como falsa pelo gabarito, embora 17 de novembro seja a data da assinatura do Tratado de Petrópolis (1903), que o enunciado cita; o caderno não traz a base para afastar a afirmativa III.',
     origem: { banca: 'FGV', orgao: 'Polícia Militar do Acre', cargo: '2º Tenente Estagiário da Saúde – Clínico Geral', ano: 2023, numero: 12 },
   },
   {
@@ -499,7 +499,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'I, II e III estiverem corretas.',
     ],
     correta: 3,
-    comentario: 'Pelo gabarito oficial, I e II são corretas: a plataforma fica em Anápolis, centro logístico do Centro-Oeste, e a integração dos modais aeroviário, rodoviário e ferroviário favorece uma distribuição rápida e eficiente. A III é a afirmativa considerada incorreta pelo gabarito, porque atribui à localização um motivo (o maior centro universitário de Goiás) que a banca não aceitou. Por isso a alternativa D. O mapa do projeto é ilustrativo, e o enunciado pode ser lido sem ele.',
+    comentario: 'Pelo gabarito oficial, I e II são corretas: a plataforma está em Anápolis, cidade marcada no mapa e citada na afirmativa III, e a integração dos modais aeroviário, rodoviário e ferroviário favorece uma distribuição rápida e eficiente. A III é a considerada incorreta pelo gabarito: a afirmação de que Anápolis é o maior centro universitário de Goiás não pode ser confirmada pelo enunciado. Por isso a alternativa D. O mapa é ilustrativo; a localização já consta do texto.',
     origem: { banca: 'FGV', orgao: 'Tribunal de Justiça do Estado de Goiás (TJGO)', cargo: 'Analista Judiciário – Área Especializada – Médico Clínico', ano: 2014, numero: 20 },
   },
   {
@@ -587,17 +587,6 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     correta: 0,
     comentario: 'O texto liga os surtos de varíola em Goiás à Guerra do Paraguai: a província servia de base de ligação entre a administração central e o palco do conflito, e o contato entre Goiás e a região do confronto se intensificou. O trânsito de pessoas, tropas e mercadorias explica a difusão da doença, por isso a alternativa A. As demais não aparecem no texto, e a D é uma acusação sem respaldo, já que o texto não trata de escravizados.',
     origem: { banca: 'Instituto Verbena (IV/UFG)', orgao: 'Prefeitura de Valparaíso de Goiás/GO', cargo: 'Médico Clínico Geral', ano: 2026, numero: 18 },
-  },
-  {
-    id: 'reg-ma-geografia-qprova-0001',
-    temaId: 'reg-ma-geografia',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    enunciado: 'Tendo como referência inicial as figuras precedentes e considerando que o estado do Maranhão situa-se em uma região controlada por massas de ar quente, julgue os próximos itens.\nA maior pluviosidade nos meses de março e abril na porção norte do estado do Maranhão é efeito da zona de convergência intertropical (ZCIT).',
-    gabaritoCE: true,
-    comentario: 'Certo. A zona de convergência intertropical (ZCIT) migra com o sol e atinge o norte do Maranhão no início do ano, quando a maior parte da chuva cai. O climograma de São Luís mostra o pico de precipitação em março e abril, em torno de 450 mm, compatível com o item. O item é de climatologia regional e pode ser respondido sem a leitura detalhada do gráfico.',
-    origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 39 },
   },
   {
     id: 'reg-ma-geografia-qprova-0002',
@@ -735,7 +724,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'O transporte rodoviário, principalmente a rodovia BR 163, permite a entrega da soja para o Rio de Janeiro, principal mercado consumidor.',
     ],
     correta: 2,
-    comentario: 'A BR-364 liga o estado a São Paulo e ao porto de Santos, e a rodovia é a principal rota de escoamento que a questão cobra. A alternativa A erra ao dar à ferrovia o papel principal; a B restringe a hidrovia a conexões internas, o que não corresponde ao uso para exportação; e a D erra ao apontar o Rio de Janeiro como destino principal da soja. Pelo gabarito, a correta é a C.',
+    comentario: 'Pelo gabarito, a rodovia é a principal rota de escoamento que a questão cobra; a BR-364 liga o estado a São Paulo, mas o trajeto até o porto de Santos não foi conferido no caderno. A alternativa A erra ao dar à ferrovia o papel principal; a B restringe a hidrovia a conexões internas, o que não corresponde ao uso para exportação; e a D erra ao apontar o Rio de Janeiro como destino principal da soja. Pelo gabarito, a correta é a C.',
     origem: { banca: 'FGV', orgao: 'Secretaria de Estado de Saúde de Mato Grosso (SES-MT)', cargo: 'Médico do Trabalho', ano: 2024, numero: 24 },
   },
   {
@@ -875,7 +864,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'O rio Piauí, por ser perene durante todo o ano, alimenta as lagoas Grande e Escura, que servem à agricultura.',
     ],
     correta: 2,
-    comentario: 'A C está correta: o texto apresenta a planície litorânea como a faixa mais baixa e situa os baixos planaltos e tabuleiros em áreas mais elevadas, o que faz o relevo ganhar altitude na direção do interior. A fala em sertão, que o texto não menciona, e em contiguidade que não aparece. B traz altitudes e localização que o texto não informa. D atribui ao rio Piauí perenidade e uso agrícola das lagoas, sem base no trecho.',
+    comentario: 'A C está correta: o texto apresenta a planície litorânea como a faixa mais baixa e situa os baixos planaltos e tabuleiros em áreas mais elevadas, o que faz o relevo ganhar altitude na direção do interior. A traz sertão e contiguidade, termos que o texto não usa. B traz altitudes e localização que o texto não informa. D atribui ao rio Piauí perenidade e uso agrícola das lagoas, sem base no trecho.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Estância/SE', cargo: 'Médico – Área: Medicina (Clínico-Geral)', ano: 2021, numero: 15 },
   },
   {
@@ -892,7 +881,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'revolta de Canudos.',
     ],
     correta: 0,
-    comentario: 'A A está correta: 20 de novembro é a data da Consciência Negra, e a exposição celebrada nessa data trata da cultura afro-brasileira. As demais opções tratam de temas em outras datas ou de outros episódios da história nacional, sem relação com o dia 20 de novembro. O tema de exposições locais depende da programação do Memorial, por isso a resposta vem do gabarito oficial.',
+    comentario: 'A A está correta, pelo gabarito: 20 de novembro é a data da Consciência Negra, e a exposição celebrada nessa data trata da cultura afro-brasileira. As demais opções tratam de temas em outras datas ou de outros episódios da história nacional, sem relação com o dia 20 de novembro. O tema de exposições locais depende da programação do Memorial, por isso a resposta vem do gabarito oficial.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Estância/SE', cargo: 'Médico – Área: Medicina (Clínico-Geral)', ano: 2021, numero: 16 },
   },
   {
@@ -946,7 +935,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'rio Atibaia – rio Jaguari – ribeirão Quilombo',
     ],
     correta: 0,
-    comentario: 'Pela ordem do texto, a primeira lacuna é a bacia que reúne o Jacaré, o Jacarezinho e o Ponte Funda, que o gabarito identifica como rio Jaguari. A segunda é a bacia que ocupa a maior parte do município, o rio Atibaia. A terceira é a segunda maior bacia, com os córregos Betel, do Deserto e do Jardim Europa, o ribeirão Quilombo. Só a sequência de A respeita essas três posições.',
+    comentario: 'Pela ordem do texto, a primeira lacuna é a bacia que reúne o Jacaré, o Jacarezinho e o Ponte Funda, que o gabarito identifica como rio Jaguari. Pelo gabarito, a segunda é o rio Atibaia, bacia que ocupa a maior parte do município, e a terceira, a segunda maior, com os córregos Betel, do Deserto e do Jardim Europa, é o ribeirão Quilombo. Só a sequência de A respeita essas três posições.',
     origem: { banca: 'FGV', orgao: 'Prefeitura de Paulínia/SP', cargo: 'Médico Plantonista (Clínico)', ano: 2016, numero: 25 },
   },
   {
@@ -1001,7 +990,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'O desenvolvimento do setor terciário, sobretudo na região norte do município, graças à presença da Rhodia, Shell, Ipiranga, ExxonMobil e Braskem, entre outras.',
     ],
     correta: 1,
-    comentario: 'O impacto econômico da refinaria aparece na B: arrecadação ligada à produtividade da REPLAN e crescimento da riqueza municipal. As demais trazem situações que não correspondem ao histórico do município, como nomeação de prefeitos pelo governo estadual, queda populacional e valorização urbana por obras de lazer. A E ainda confunde setor terciário com empresas que atuam na indústria petroquímica.',
+    comentario: 'Pelo gabarito oficial, o impacto econômico da refinaria está na B: arrecadação ligada à produtividade da REPLAN e crescimento da riqueza municipal. As demais trazem situações que não correspondem ao histórico do município, como nomeação de prefeitos pelo governo estadual, queda populacional e valorização urbana por obras de lazer. A E ainda confunde setor terciário com empresas que atuam na indústria petroquímica.',
     origem: { banca: 'FGV', orgao: 'Prefeitura de Paulínia/SP', cargo: 'Médico Plantonista (Clínico)', ano: 2016, numero: 28 },
   },
   {
@@ -2018,5 +2007,23 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     correta: 1,
     comentario: 'Pelo gabarito, a B: a diversidade da indústria catarinense ajuda a explicar a geração de empregos na transformação e a menor desocupação. Os dados vêm do enunciado e não os conferi fora dele, então a justificativa fica atribuída à chave. As demais são causas que o enunciado não sustenta: a logística (C) não aparece no texto, e a reforma da previdência (D) não trata do emprego industrial.',
     origem: { banca: 'FURB', orgao: 'Prefeitura de Gaspar/SC', cargo: 'Médico Clínico Geral', ano: 2020, numero: 21 },
+  },
+  {
+    id: 'reg-sc-historia-qprova-0001',
+    temaId: 'reg-sc-historia',
+    formato: 'multipla',
+    estilo: 'fepese',
+    dificuldade: 2,
+    enunciado: 'Santa Catarina é conhecida por sua rica diversidade cultural, influenciada por diferentes grupos de imigrantes.\n\nQual festa popular do estado celebra a herança germânica e é uma das maiores do Brasil?',
+    alternativas: [
+      'O Festival de Dança de Joinville, focado em danças folclóricas brasileiras.',
+      'A Festa Nacional da Maçã, que ocorre na região serrana do estado.',
+      'A Regata Internacional de Vela, sediada na capital Florianópolis.',
+      'O Carnaval de Laguna, conhecido pelos desfiles de escolas de samba.',
+      'A Oktoberfest, realizada anualmente em Blumenau.',
+    ],
+    correta: 4,
+    comentario: 'A Oktoberfest de Blumenau celebra a colonização alemã do Vale do Itajaí e está entre as maiores festas do país. As demais alternativas trazem festas de outras origens ou temas: Joinville tem festival de dança, a Festa da Maçã é da região serrana, a regata acontece em Florianópolis e o Carnaval de Laguna não tem a herança germânica como eixo. O erro mais comum é confundir festas regionais de origem europeia com a herança alemã.',
+    origem: { banca: 'FEPESE', orgao: 'Prefeitura de Cunha Porã/SC', cargo: 'Médico ESF', ano: 2025, numero: 12 },
   },
 ];

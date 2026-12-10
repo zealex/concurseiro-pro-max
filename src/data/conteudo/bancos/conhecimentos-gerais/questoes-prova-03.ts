@@ -233,7 +233,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Julgue os itens subsequentes, levando em consideração temas diversos da atualidade.\nNo Brasil, o sucesso da aplicação da terceira dose da vacina contra a covid-19 foi um dos fatores que impulsionaram a campanha de aplicação de uma quarta dose do imunizante, já disponível para imunossuprimidos e idosos.',
     gabaritoCE: false,
-    comentario: 'Errado, pelo gabarito oficial. A quarta dose foi recomendada, em 2022, para imunossuprimidos e idosos, mas o item atribui ao sucesso da terceira dose uma relação causal que a banca não aceitou como correta. A armadilha é a relação de causa entre campanhas sucessivas, afirmada sem respaldo no enunciado. Questão de atualidade: conferir as datas e as justificativas oficiais da campanha antes de reutilizar.',
+    comentario: 'Errado, pelo gabarito oficial. Pelo gabarito, a quarta dose da campanha de 2022 era voltada a imunossuprimidos e idosos, e o item atribui ao sucesso da terceira dose uma relação causal que a banca não aceitou como correta. A armadilha é a relação de causa entre campanhas sucessivas, afirmada sem respaldo no enunciado. Questão de atualidade: conferir as datas e as justificativas oficiais da campanha antes de reutilizar.',
     origem: { banca: 'Cebraspe', orgao: 'Fundação Universidade de Brasília (FUB)', cargo: 'Médico – Área: Trabalho', ano: 2022, numero: 44 },
   },
   {
@@ -342,6 +342,7 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
     ],
     correta: 3,
     comentario: 'Pelo gabarito, a D: a política brasileira de saúde mental combina modelo integrado com direitos humanos e prevenção, em oposição à segregação. As demais descrevem práticas antigas ou desvios: isolamento de pessoas (A), tratamento de doença mental como desajuste moral (B), ampliação de internações de longa permanência (C) e a identificação e denúncia de usuários (E), que contraria a lógica do cuidado em rede. Trata-se de conhecimento sobre o modelo do SUS, e o comentário é próprio.',
+    fundamento: 'Doutrina: modelo de atenção psicossocial e reforma psiquiátrica (substituição do modelo asilar)',
     origem: { banca: 'FGV', orgao: 'FHEMIG', cargo: 'Médico – Clínica Médica', ano: 2023, numero: 16 },
   },
   {
@@ -549,24 +550,6 @@ export const QUESTOES_PROVA_03: QuestaoTreino[] = [
     correta: 1,
     comentario: 'O caso expôs o conflito entre a segurança e a privacidade digital, já que o celular guardava dados pessoais e estratégicos. Por isso B é a discussão que o caso levantou. A trata de liberdade de expressão, que não foi o eixo da disputa. C inverte o foco para a privacidade das empresas, e D e E tratam de temas gerais, como o uso ilegal da tecnologia e o esquecimento digital, que não estavam no centro do episódio.',
     origem: { banca: 'FGV', orgao: 'Companhia Pernambucana de Saneamento (COMPESA)', cargo: 'Analista de Gestão – Médico do Trabalho', ano: 2016, numero: 16 },
-  },
-  {
-    id: 'cg-tecnologia-qprova-0003',
-    temaId: 'cg-tecnologia',
-    formato: 'multipla',
-    estilo: 'fgv',
-    dificuldade: 2,
-    enunciado: 'Em 2023, a Volkswagen criou a campanha publicitária “Volkswagen 70 anos” para lançar a versão moderna da Kombi. As imagens mostram Maria Rita, filha de Elis Regina, dirigindo o veículo lançado pela montadora e, num dado momento, Elis aparece ao lado, dirigindo uma kombi original, e as duas cantam juntas Como Nossos Pais, de autoria de Belchior. O dueto só foi possível pelo uso de Inteligência Artificial (IA) que “trouxe à vida” a cantora morta em 1982. Enquanto muitos fãs e internautas elogiaram e se emocionaram com a propaganda, outros questionaram se é ético usar a imagem de uma pessoa que não está mais viva em um contexto fictício usando deep fake. O debate chegou ao Conar (Conselho Nacional de Autorregulamentação Publicitária), que abriu um processo para avaliar a peça publicitária.\nAdaptado de https://www.bbc.com/portuguese/articles/cx9p9x01y84o\n\nCom base no relato do episódio, analise as afirmativas sobre o aspecto ético do uso de imagens geradas por IA pela indústria audiovisual.\nI. O fato de a campanha não alertar os espectadores que as imagens foram produzidas com uso de IA pode gerar desinformação e distorção da realidade.\nII. A adoção da tecnologia deep fake na indústria audiovisual preocupa o sindicato de atores e cantores, que questionam o direito de recriar vozes e imagens de artistas que faleceram.\nIII. O uso, considerado descontextualizado por uma parcela da sociedade, de uma música escrita como crítica ao regime militar levantou dúvidas sobre o direito de herdeiros autorizarem o uso da imagem/voz de uma pessoa que já morreu para recriar cenas ficcionais.\nEstá correto o que se afirma em',
-    alternativas: [
-      'I, apenas.',
-      'I e II, apenas.',
-      'I e III, apenas.',
-      'II e III, apenas.',
-      'I, II e III.',
-    ],
-    correta: 4,
-    comentario: 'Pelo gabarito, a E: as três afirmativas estão corretas. A I aponta o risco de desinformação quando o público não sabe que a imagem foi gerada por IA; a II resume a preocupação de sindicatos de atores e cantores com a recriação de vozes e imagens de artistas mortos; a III trata da dúvida sobre o direito de herdeiros autorizarem o uso da imagem de quem já morreu, a partir do caso relatado, em que uma música escrita como crítica ao regime militar foi usada fora de contexto.',
-    origem: { banca: 'FGV', orgao: 'Polícia Militar do Acre', cargo: '2º Tenente Estagiário da Saúde – Clínico Geral', ano: 2023, numero: 17 },
   },
   {
     id: 'cg-tecnologia-qprova-0004',

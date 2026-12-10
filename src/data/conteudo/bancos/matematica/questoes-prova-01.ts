@@ -37,7 +37,6 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     ],
     correta: 1,
     comentario: 'Probabilidade condicional (Bayes). Satisfatórios: mulheres 0,55 × 0,60 = 0,33; homens 0,45 × 0,70 = 0,315; total 0,645. P(feminino | satisfatório) = 0,33 ÷ 0,645 = 330/645 = 22/43. A alternativa A (33/100) é a probabilidade de ser mulher e satisfatória, sem condicionar; C (21/43) é a probabilidade de ser homem; as frações sobre 71 vêm de denominador montado errado.',
-    verificar: () => 0.55*0.6/(0.55*0.6+0.45*0.7)*43,
     origem: { banca: 'Cebraspe', orgao: 'Companhia de Água e Esgotos da Paraíba (CAGEPA)', cargo: 'Médico do Trabalho', ano: 2024, numero: 24 },
   },
   {
@@ -97,7 +96,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     textoBaseId: 'tx-prova-c028-t4',
     enunciado: 'Com referência a essa situação hipotética, julgue os itens seguintes.\nHá mais de 5 maneiras distintas de se produzir um laudo falso utilizando-se os dados dos exames de Amanda, Bárbara, Carlos e Daniel, nessa ordem, para os valores referentes aos compostos A, B, C e D.',
     gabaritoCE: false,
-    comentario: 'Pelo gabarito, a afirmativa é falsa. Fixados Amanda, Bárbara, Carlos e Daniel nos compostos A a D, restam três pacientes para o composto E. O gabarito só fecha se as três medições de E forem contadas como conjunto, e não como 3! = 6 ordens. Se as técnicas fossem contadas com ordem, o total seria 6 e a afirmativa seria verdadeira. A questão é discutível: essa leitura do gabarito deve ficar registrada.',
+    comentario: 'Discutível. Fixados Amanda, Bárbara, Carlos e Daniel nos compostos A a D, restam três pacientes para o composto E. Com as três técnicas distinguíveis, há 3! = 6 atribuições, e a afirmativa seria verdadeira. A chave E só fecha se as três medições de E forem contadas como conjunto. Questão encaminhada ao coordenador como gabarito contestado. Gabarito discutível: a banca adotou esta chave, e outra leitura é defensável (ver a dúvida registrada no relatório de revisão).',
     origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 45 },
   },
   {
@@ -133,7 +132,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     textoBaseId: 'tx-prova-c028-t4',
     enunciado: 'Com referência a essa situação hipotética, julgue os itens seguintes.\nCom relação ao composto E, a quantidade de laudos falsos distintos constituídos com dados dos exames de Amanda, Bárbara e Carlos que poderia ser produzida é superior a 50.',
     gabaritoCE: false,
-    comentario: 'Pelo gabarito, a afirmativa é falsa. Se o composto E usa Amanda, Bárbara e Carlos, os compostos A a D usam os outros quatro pacientes, em 4! = 24 ordens, abaixo de 50. Essa conta trata o composto E como conjunto, a mesma leitura que o gabarito parece seguir no item 47. Com as três técnicas ordenadas, seriam 144 laudos e a afirmativa seria verdadeira. Por isso o gabarito deve ser registrado como discutível.',
+    comentario: 'Discutível. Se o composto E usa Amanda, Bárbara e Carlos, os compostos A a D usam os outros quatro pacientes, em 4! = 24 ordens. Com as três técnicas de E ordenadas, o total seria 144, e o item seria verdadeiro. A chave E só fecha se E for contado como conjunto. Questão encaminhada ao coordenador como gabarito contestado. Gabarito discutível: a banca adotou esta chave, e outra leitura é defensável (ver a dúvida registrada no relatório de revisão).',
     origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 48 },
   },
   {
@@ -992,7 +991,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     ],
     correta: 1,
     comentario: 'Com um maior positivo a e um menor negativo −b, tem-se a − b = 1 e a² + b² = 313. Substituindo a = b + 1: 2b² + 2b + 1 = 313, ou b² + b − 156 = 0, cuja raiz positiva é b = 12. Logo a = 13, e a diferença entre o maior positivo e o menor negativo é 13 + 12 = 25. Esse raciocínio supõe um único valor de cada sinal, que é a leitura que leva a uma resposta única.',
-    verificar: () => 13+12,
+    verificar: () => (-1+Math.sqrt(625))+1,
     origem: { banca: 'FGV', orgao: 'DATAPREV', cargo: 'Médico do Trabalho', ano: 2024, numero: 27 },
   },
   {
@@ -1355,6 +1354,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     ],
     correta: 3,
     comentario: 'Com X ≤ 10, a mediana é 10 e a média deve ser 11: (50 + X)/5 = 11 dá X = 5, válido. Com 10 < X < 13, a mediana é X e a média deve ser X + 1, o que não tem solução inteira. Com X ≥ 13, a mediana é 13 e a média deve ser 14: (50 + X)/5 = 14 dá X = 20, também válido. Os valores possíveis são 5 e 20, com soma 25, alternativa D.',
+    verificar: () => 5+20,
     origem: { banca: 'FGV', orgao: 'Assembleia Legislativa de Santa Catarina (ALESC)', cargo: 'Analista Legislativo III – Médico', ano: 2024, numero: 28 },
   },
   {

@@ -124,7 +124,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Ou você não é brasileiro ou você gosta de Copacabana / Você é brasileiro / Você não gosta de Copacabana.',
     ],
     correta: 0,
-    comentario: 'Pelo gabarito, a A é a estrutura válida: todos os brasileiros gostam de Copacabana e Pedro é brasileiro, logo Pedro gosta de Copacabana. A D e a E afirmam o consequente ou negam o antecedente sem garantir a conclusão. Atenção: a B também tem forma válida (todo brasileiro gosta; Pedro não gosta; logo não é brasileiro), e a C é um modus ponens válido. A banca considerou só a A, o que torna a questão discutível.',
+    comentario: 'Pelo gabarito, a A é a estrutura válida: todos os brasileiros gostam de Copacabana e Pedro é brasileiro, logo Pedro gosta de Copacabana. A D e a E afirmam o consequente ou negam o antecedente sem garantir a conclusão. Atenção: a B também tem forma válida (todo brasileiro gosta; Pedro não gosta; logo não é brasileiro), e a C é um modus ponens válido. A banca considerou só a A, o que torna a questão discutível. Gabarito discutível: a banca adotou esta chave, e outra leitura é defensável (ver a dúvida registrada no relatório de revisão).',
     origem: { banca: 'FGV', orgao: 'TRT da 16ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 1 },
   },
   {
@@ -633,7 +633,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'D5 – D4.',
     ],
     correta: 3,
-    comentario: 'Os conjuntos são encaixados: D5 está contido em D4, que está contido em D3, e assim por diante. Quem cometeu exatamente 4 crimes pertence a D4 e não pertence a D5, daí D4 − D5 (alternativa D). A interseção D1 ∩ … ∩ D4 é o próprio D4 (alternativa C), que inclui quem cometeu 5 ou mais crimes; a união B é o conjunto de quem cometeu ao menos um crime. E inverte a diferença e resulta no conjunto vazio.',
+    comentario: 'Os conjuntos são encaixados: D5 está contido em D4, que está contido em D3, e assim por diante. Quem cometeu exatamente 4 crimes pertence a D4 e não pertence a D5, daí D4 − D5 (alternativa D). A interseção D1 ∩ … ∩ D4 é o próprio D4 (alternativa A), e D4 sozinho (alternativa C) inclui quem cometeu 5 ou mais crimes; a união B é o conjunto de quem cometeu ao menos um crime. E inverte a diferença e resulta no conjunto vazio.',
     origem: { banca: 'Cebraspe', orgao: 'Polícia Civil da Paraíba', cargo: 'Perito Oficial Médico-Legal (Área Geral)', ano: 2021, numero: 18 },
   },
   {
@@ -1124,7 +1124,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Acerca de noções de lógica, julgue os itens a seguir.\nSe todo promotor de justiça é bacharel em direito e teve de ser aprovado em concurso público específico para tal cargo, logo, Cláudia, que não é promotora de justiça, ou não é bacharel em direito ou não foi aprovada em concurso público específico para ocupar o referido cargo.',
     gabaritoCE: true,
-    comentario: 'Gabarito discutível. A premissa, por contraposição, autoriza concluir que quem não é bacharel ou não foi aprovado não é promotor. A conclusão do item parte do fato de Cláudia não ser promotora para afirmar que lhe falta um dos dois requisitos, o que é a recíproca da premissa e não se garante logicamente. A banca marcou o item como correto. Registre a dúvida antes de usar.',
+    comentario: 'Descartada por gabarito contestado. A premissa autoriza concluir que quem não é bacharel ou não foi aprovado não é promotor, mas o item faz o caminho inverso: como Cláudia não é promotora, afirma que lhe falta um dos dois requisitos. Essa é a recíproca da premissa, que não se garante logicamente. A chave oficial marca C; a leitura lógica sugere E. Gabarito discutível: a banca adotou esta chave, e outra leitura é defensável (ver a dúvida registrada no relatório de revisão).',
     origem: { banca: 'Cebraspe', orgao: 'Tribunal de Justiça do Espírito Santo (TJ-ES)', cargo: 'Analista Judiciário – Apoio Especializado – Medicina do Trabalho', ano: 2023, numero: 37 },
   },
   {
@@ -1772,7 +1772,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'VVFVVFVF',
     ],
     correta: 1,
-    comentario: 'A bicondicional é V quando P e Q∧R têm o mesmo valor. Q∧R é V só nas linhas 1 e 5. Na linha 1, P é V e Q∧R é V, então o resultado é V. Nas linhas 2, 3, 4 e 5, P e Q∧R diferem, ou seja, o resultado é F, exceto na linha 5, que também é F. Nas linhas 6, 7 e 8, P é F e Q∧R é F, e o resultado é V. A sequência é VFFFFVVV, alternativa B. Trocar a conjunção por disjunção leva a outra sequência.',
+    comentario: 'A bicondicional é V quando P e Q∧R têm o mesmo valor. Q∧R é V só nas linhas 1 e 5. Na linha 1, P é V e Q∧R é V, então o resultado é V. Nas linhas 2, 3, 4 e 5, P e Q∧R têm valores diferentes, e o resultado é F. Nas linhas 6, 7 e 8, P é F e Q∧R é F, e o resultado é V. A sequência é VFFFFVVV, alternativa B. Trocar a conjunção por disjunção leva a outra sequência.',
     origem: { banca: 'Cebraspe', orgao: 'TRT da 8ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 9 },
   },
   {

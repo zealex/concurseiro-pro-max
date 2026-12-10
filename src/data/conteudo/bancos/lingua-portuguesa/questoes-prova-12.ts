@@ -3,25 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_12: QuestaoTreino[] = [
   {
-    id: 'lp-tipologia-qprova-0037',
-    temaId: 'lp-tipologia',
-    formato: 'multipla',
-    estilo: 'furb',
-    dificuldade: 2,
-    textoBaseId: 'tx-prova-p035-t1',
-    enunciado: 'A respeito dos gêneros a que pertencem o Texto 01 e o Texto 02, analise as afirmações a seguir. Marque V, para verdadeiras, e F, para falsas:\n\n(__)O Texto 01 pertence a um gênero do campo jornalístico cuja função é relatar acontecimentos cotidianos, com a forte presença de elementos narrativos e descritivos. Geralmente, circula em jornais e revistas cotidianas.\n(__)O Texto 02 pertence a um gênero que consiste em atos administrativos normativos que partem de autoridades superiores, mas não do chefe do executivo, por meio dos quais disciplinam matéria da sua competência específica. Os textos deste gênero não podem contrariar os regulamentos e os regimentos, mas explicá-los.\n(__)O Texto 01 pertence a um gênero que tem como objetivo a publicação dos resultados de uma pesquisa aprofundada e, para isso, utiliza-se uma linguagem acadêmica, ou seja, formal e técnica. Geralmente, circula em anais de eventos e periódicos científicos.\n(__)O Texto 01 pertence a um gênero textual que tem como objetivo apresentar uma pesquisa científica ou aspectos científicos por meio de uma linguagem simples e didática, sem jargões técnico-científicos.\n\nAssinale a alternativa que apresenta a sequência correta:',
-    alternativas: [
-      'F - F - V - V.',
-      'V - V - V - F.',
-      'F - V - F - V.',
-      'F - F - F - F.',
-      'V - V - F - V.',
-    ],
-    correta: 2,
-    comentario: 'A sequência é F - V - F - V. O Texto 01 é uma reportagem de divulgação científica, e não um relato cotidiano nem um artigo acadêmico: por isso a primeira e a terceira são falsas. O Texto 02 é um ato normativo, que disciplina matéria de competência e não pode contrariar regulamentos: a segunda é verdadeira. A quarta descreve bem a divulgação científica, com linguagem simples e sem jargões, e por isso é verdadeira.',
-    origem: { banca: 'FURB', orgao: 'Prefeitura de Florianópolis/SC', cargo: 'Médico de Família e Comunidade', ano: 2024, numero: 11 },
-  },
-  {
     id: 'lp-tipologia-qprova-0038',
     temaId: 'lp-tipologia',
     formato: 'multipla',
@@ -604,8 +585,8 @@ export const QUESTOES_PROVA_12: QuestaoTreino[] = [
       'Tem-lhes dado o dinheiro necessário;',
       'O dinheiro necessário lhes teria sido dado.',
     ],
-    correta: 2,
-    comentario: 'Na voz passiva analítica, o objeto direto da voz ativa (“o dinheiro necessário”) vira sujeito, e o verbo auxiliar “ser” vai ao tempo do verbo principal, aqui o futuro do presente: “será dado”. Em B, a construção é de voz passiva sintética, que não parte do mesmo sujeito; em D, o verbo “ter” não forma passiva; em A e E, o tempo verbal ou a estrutura alteram a frase.',
+    correta: 1,
+    comentario: 'Na voz passiva sintética, o pronome “se” é índice de apassivação, o objeto direto (“o dinheiro necessário”) passa a sujeito e o verbo mantém o presente de “dá”: “Dá-se-lhes o dinheiro necessário”. Em C, a passiva analítica troca o presente por “será dado”, e por isso não mantém o tempo original. Em A e E, o modo ou o tempo verbal também muda, e em D o verbo “ter” não forma passiva.',
     origem: { banca: 'FGV', orgao: 'Ministério Público da União (MPU)', cargo: 'Analista do MPU – Clínica Médica', ano: 2025, numero: 10 },
   },
   {
@@ -614,7 +595,7 @@ export const QUESTOES_PROVA_12: QuestaoTreino[] = [
     formato: 'multipla',
     estilo: 'fgv',
     dificuldade: 1,
-    enunciado: 'A frase abaixo que mostra uma forma verbal inaceitável em relação à norma culta da língua portuguesa é:',
+    enunciado: 'A frase abaixo que mostra uma forma verbal **inaceitável** em relação à norma culta da língua portuguesa é:',
     alternativas: [
       'Se você requerer o diploma, ele lhe será dado;',
       'Se você dispuser de dinheiro, tudo fica mais fácil;',

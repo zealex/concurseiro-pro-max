@@ -3,25 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_05: QuestaoTreino[] = [
   {
-    id: 'lp-interpretacao-qprova-0226',
-    temaId: 'lp-interpretacao',
-    formato: 'multipla',
-    estilo: 'fundatec',
-    dificuldade: 2,
-    textoBaseId: 'tx-prova-p013-t1',
-    enunciado: 'Analise as assertivas abaixo sobre o que é expresso no texto:\nI. O ambiente escolar pode se tornar mais interessante quando os estudantes assumem um papel de protagonismo de seu próprio aprendizado.\nII. Uma proposta educativa com o viés do protagonismo estudantil prevê metodologias centralizadas na figura do professor como detentor do conhecimento.\nIII. O trabalho individual é crucial em uma proposta de ensino com protagonismo do estudante.\nIV. Em uma proposta de ensino com protagonismo do estudante, professores e alunos trabalham de forma colaborativa e trocam informações com o objetivo de se aprofundarem em determinado assunto.\n\nQuais estão corretas?',
-    alternativas: [
-      'Apenas I e IV.',
-      'Apenas II e III.',
-      'Apenas I, II e III.',
-      'Apenas II, III e IV.',
-      'I, II, III e IV.',
-    ],
-    correta: 0,
-    comentario: 'Pelo texto, a I é verdadeira, pois o protagonismo torna o ambiente mais estimulante, e a IV também, já que professor e aluno trocam informações e se aprofundam no assunto. A II é falsa, porque essa proposta desloca o eixo do professor para o estudante. A III erra ao destacar o trabalho individual, quando o texto valoriza a colaboração em equipe. Resposta: apenas I e IV, alternativa A.',
-    origem: { banca: 'FUNDATEC', orgao: 'Prefeitura de Vila Maria/RS', cargo: 'Médico Clínico Geral 20h', ano: 2024, numero: 1 },
-  },
-  {
     id: 'lp-interpretacao-qprova-0227',
     temaId: 'lp-interpretacao',
     formato: 'multipla',
@@ -1426,6 +1407,17 @@ export const QUESTOES_PROVA_05: QuestaoTreino[] = [
     origem: { banca: 'IBFC', orgao: 'Prefeitura de Várzea Grande/MT', cargo: 'Perito (perícia médica)', ano: 2016, numero: 1 },
   },
   {
+    id: 'lp-interpretacao-qprova-0305',
+    temaId: 'lp-interpretacao',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 1,
+    enunciado: 'No que se refere aos aspectos linguísticos do texto CG1A1CCC (tirinha, com os balões “Óxe!... sai daí, doido!” e “Relaxa, véi! A gente é da turma da Zika!”), julgue os itens subsequentes.\nO emprego das palavras “doido” e “véi” indica que há uma relação simétrica e informal entre os interlocutores.',
+    gabaritoCE: true,
+    comentario: 'Pelo gabarito, o item está correto. As palavras “doido” e “véi” são tratamentos informais, usados entre pessoas próximas, e aparecem em trocas de réplica entre os dois mosquitos. A simetria está na reciprocidade dos tratamentos, e a informalidade, na gíria. A resposta depende só do texto dos balões, por isso a questão não exige a leitura do desenho.',
+    origem: { banca: 'Cebraspe', orgao: 'Polícia Militar do Maranhão', cargo: '1º Tenente PM – Médico', ano: 2017, numero: 11 },
+  },
+  {
     id: 'lp-invariaveis-qprova-0003',
     temaId: 'lp-invariaveis',
     formato: 'certo-errado',
@@ -1523,7 +1515,7 @@ export const QUESTOES_PROVA_05: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 2,
     textoBaseId: 'tx-prova-f003-t2',
-    enunciado: 'Leia o texto a seguir.',
+    enunciado: 'Leia o texto a seguir.\nAssinale a opção em que o termo precedido da preposição **de** mostra função diferente das demais.',
     alternativas: [
       'o músculo **do** coração.',
       'a circulação **do** sangue.',
@@ -1616,7 +1608,7 @@ export const QUESTOES_PROVA_05: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 1,
     textoBaseId: 'tx-prova-f022-t1',
-    enunciado: 'Entre os **advérbios** sublinhados abaixo, aquele que mostra o valor de tempo é:',
+    enunciado: 'Entre os advérbios sublinhados abaixo, aquele que mostra o valor de tempo é:',
     alternativas: [
       '“**Atualmente**, a grande maioria dos casos de adultério é combinada por telefones pessoais, pois dessa forma não há tanto risco de outra pessoa atender às ligações”;',
       '“Isso sem falar em reuniões familiares, que são **constantemente** atrapalhadas (ou ignoradas) por filhos e filhas”;',
@@ -1718,7 +1710,7 @@ export const QUESTOES_PROVA_05: QuestaoTreino[] = [
       'adição e alternância.',
     ],
     correta: 2,
-    comentario: 'Pelo gabarito oficial, a resposta é C: “tanto... quanto” soma os homens e os animais, e “ou” é tratado como adição entre os que saíam e os que tropeçavam. Vale registrar a dúvida: a leitura gramatical mais usual dá a “ou” o valor de alternância, o que levaria a E (adição e alternância). A banca, porém, adotou C, e a questão fica marcada como discutível.',
+    comentario: 'Pelo gabarito oficial, a resposta é C: “tanto... quanto” soma os homens e os animais, e “ou” é tratado como adição entre os que saíam e os que tropeçavam. Há uma dúvida: a leitura gramatical mais usual dá a “ou” o valor de alternância, o que levaria a E (adição e alternância). A banca, porém, adotou C, e a questão é discutível.',
     origem: { banca: 'FGV', orgao: 'Tribunal de Justiça do Estado da Bahia (TJBA)', cargo: 'Analista Judiciário – Área de Apoio Especializado – Medicina', ano: 2015, numero: 16 },
   },
   {
@@ -1747,7 +1739,7 @@ export const QUESTOES_PROVA_05: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 2,
     textoBaseId: 'tx-prova-f027-t2',
-    enunciado: 'No texto 2 há duas ocorrências do vocábulo mais: “a noção de juventude que a gente tem é bem mais recente” e “cada vez mais gente passava a desfrutar”. Sobre essas ocorrências, a afirmação correta é:',
+    enunciado: 'No texto 2 há duas ocorrências do vocábulo mais: “a noção de juventude que a gente tem é bem **mais** recente” e “cada vez **mais** gente passava a desfrutar”. Sobre essas ocorrências, a afirmação correta é:',
     alternativas: [
       'na primeira ocorrência é um termo adverbial determinado por outro advérbio (bem);',
       'na segunda ocorrência é um advérbio de intensidade, ligado ao termo “gente”;',
@@ -1766,7 +1758,7 @@ export const QUESTOES_PROVA_05: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 2,
     textoBaseId: 'tx-prova-f035-t1',
-    enunciado: '“Para convencer a família de que conseguiria sustentar sua prima-noiva, ele saiu em turnê pelo sul da Europa [...]” (Texto 1, 2º parágrafo)\nNessa passagem, a preposição “para” expressa ideia de finalidade.\nA mesma ideia é expressa por essa preposição em:',
+    enunciado: '“**Para** convencer a família de que conseguiria sustentar sua prima-noiva, ele saiu em turnê pelo sul da Europa [...]” (Texto 1, 2º parágrafo)\nNessa passagem, a preposição “para” expressa ideia de finalidade.\nA mesma ideia é expressa por essa preposição em:',
     alternativas: [
       '“O que, no século 19, equivalia a contar **para** seu tio-do-pavê-e-futuro-sogro que você largaria Medicina da USP [...]” (Texto 1, 2º parágrafo);',
       '“O que, no século 19, equivalia a contar para seu tio-do-pavê-e-futuro-sogro que você largaria Medicina da USP **para** ser músico.” (Texto 1, 2º parágrafo);',

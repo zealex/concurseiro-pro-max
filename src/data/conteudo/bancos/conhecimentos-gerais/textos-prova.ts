@@ -52,13 +52,6 @@ export const TEXTOS_PROVA: TextoBase[] = [
     texto: 'Eles chegaram num fluxo incessante. No auge, eram cerca de dez mil imigrantes por dia, e de um milhão dirigindo-se à Europa desde o começo deste ano. Era um cenário em que pessoas empurravam bebês em carrinhos, bem como pais idosos em cadeiras de rodas, e levavam nas meias as economias de uma vida inteira. Vieram à procura de uma nova realidade, mas, sob muitos aspectos, eram eles os arautos de uma nova época. Atualmente, estima-se que há sessenta milhões de refugiados pelo mundo, o que representa um número maior do que em qualquer outro momento registrado na história, e eles estão se deslocando em quantidades inéditas desde a Segunda Guerra Mundial.',
   },
   {
-    id: 'tx-prova-f028-t4',
-    titulo: 'Texto da prova FGV · DATAPREV · 2024',
-    autoria: 'Autoria não informada no caderno de prova',
-    dominioPublico: false,
-    texto: 'A adoção de tecnologias digitais muitas vezes é vista como resposta para dilemas ambientais. O avanço da internet, por exemplo, permitiu a diminuição do uso de papel, que foi substituído por bytes. Entretanto, os data centers ao redor do mundo consomem aproximadamente 2% de toda eletricidade do planeta, emitindo por exemplo, quantidades similares de carbono, comparadas as da indústria aérea.',
-  },
-  {
     id: 'tx-prova-p040-t1',
     titulo: 'Chegada do El Niño amplia monitoramento e ações de preparação',
     autoria: 'https://www.gov.br/mdr/pt-br/noticias/chegada-do-el-nino-amplia-monitoramento-e-acoes-de-preparacao',

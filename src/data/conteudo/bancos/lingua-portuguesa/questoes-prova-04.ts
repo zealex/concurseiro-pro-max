@@ -3,18 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_04: QuestaoTreino[] = [
   {
-    id: 'lp-interpretacao-qprova-0106',
-    temaId: 'lp-interpretacao',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    textoBaseId: 'tx-prova-c041-t1',
-    enunciado: 'A respeito de aspectos linguísticos do texto precedente bem como das ideias nele veiculadas, julgue os próximos itens.\nNo texto, a autora põe em xeque o conceito de direitos humanos e demonstra duvidar da sua real aplicabilidade desde seu surgimento no século XVIII, mesmo que tenham sido assegurados na Declaração dos Direitos do Homem e do Cidadão.',
-    gabaritoCE: false,
-    comentario: 'A autora não questiona o conceito de direitos humanos. Ela analisa o contexto em que as declarações do século XVIII foram formuladas e mostra que a universalidade proclamada excluía grupos inteiros, como os sem propriedade, os escravos e as mulheres. A crítica recai sobre a aplicação restrita e sobre o sentido de emancipação dessas declarações, e a autora pretende justamente compreender melhor o conceito. O item transforma uma crítica histórica em dúvida sobre o próprio conceito, por isso está errado.',
-    origem: { banca: 'Cebraspe', orgao: 'Superior Tribunal de Justiça (STJ)', cargo: 'Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica)', ano: 2024, numero: 2 },
-  },
-  {
     id: 'lp-interpretacao-qprova-0107',
     temaId: 'lp-interpretacao',
     formato: 'certo-errado',
@@ -47,7 +35,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     textoBaseId: 'tx-prova-c041-t2',
     enunciado: 'Considerando o fragmento desse conto apresentado anteriormente, julgue os itens a seguir.\nA menção aos anúncios sobre escravos fugidos em folhas de jornais públicos tem como objetivo apontar a eficácia do sistema de captura de escravos fugidios no sistema escravagista do Brasil.',
     gabaritoCE: false,
-    comentario: 'Os anúncios ilustram como funcionava a recompensa pela captura: o dono publicava os sinais do fugido, o bairro onde ele andava e a gratificação oferecida. O autor descreve esse mecanismo, mas não avalia sua eficácia. Além disso, o texto observa que os escravos fugiam com frequência e que muitos não gostavam da escravidão. O item confunde descrição com avaliação, por isso está errado.',
+    comentario: 'Os anúncios ilustram como funcionava a recompensa pela captura: o dono publicava os sinais do fugido, o bairro onde ele andava e a gratificação oferecida. O autor descreve esse mecanismo, mas não avalia sua eficácia. Além disso, o texto observa que os escravos fugiam com frequência e que nem todos gostavam da escravidão. O item confunde descrição com avaliação, por isso está errado.',
     origem: { banca: 'Cebraspe', orgao: 'Superior Tribunal de Justiça (STJ)', cargo: 'Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica)', ano: 2024, numero: 9 },
   },
   {
@@ -95,7 +83,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     textoBaseId: 'tx-prova-c044-t1',
     enunciado: 'Com base nas ideias veiculadas no texto CG1A1-I, julgue os itens a seguir.\nO trecho ‘são eles que violam o direito natural e podem ser punidos ou ‘destruídos’ como animais selvagens’, no penúltimo período do segundo parágrafo, exprime a perspectiva de James Tully.',
     gabaritoCE: true,
-    comentario: 'O trecho reproduz a posição de James Tully, que o texto apresenta como “uma autoridade em direitos indígenas”. A frase explica como a visão colonial trata os povos nativos e aponta a consequência que Tully vê nessa visão. A perspectiva citada é a dele, e o item está correto.',
+    comentario: 'Questão descartada por divergência de gabarito. Pelo texto, o trecho é citado como implicação do pensamento colonial que Tully aponta, e não como posição dele, o que sustenta a letra E da chave oficial. A letra C, usada na transcrição, pressupõe que a frase exprime a perspectiva de Tully.',
     origem: { banca: 'Cebraspe', orgao: 'Tribunal de Justiça do Espírito Santo (TJ-ES)', cargo: 'Analista Judiciário – Apoio Especializado – Medicina do Trabalho', ano: 2023, numero: 4 },
   },
   {
@@ -380,7 +368,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     textoBaseId: 'tx-prova-c046-t1',
     enunciado: 'Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir.\nInfere-se do texto que Nick Szabo somente concretizou sua proposta de contratos inteligentes em 2014.',
     gabaritoCE: false,
-    comentario: 'Gabarito E. O texto diz que a proposta de Szabo, dos anos 90, “ficou só na ideia” por muito tempo. Em 2014, quem lançou a Ethereum foi Vitalik Buterin, e o texto não atribui a Szabo a concretização da proposta. A inferência exigiria essa informação, que não está no texto, por isso o item é errado.',
+    comentario: 'Gabarito E. O texto diz que a proposta de Szabo, dos anos 90, “ficou só na ideia” por muito tempo. Segundo o texto, em 2014 quem lançou a Ethereum foi Vitalik Buterin, e ele não atribui a Szabo a concretização da proposta. A inferência exigiria essa informação, que não está no texto, por isso o item é errado.',
     origem: { banca: 'Cebraspe', orgao: 'Tribunal de Justiça do Estado do Amazonas (TJ-AM)', cargo: 'Analista Judiciário – Especialidade: Médico do Trabalho', ano: 2019, numero: 6 },
   },
   {
@@ -549,7 +537,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 1,
     textoBaseId: 'tx-prova-f003-t1',
-    enunciado: 'Leia o texto a seguir.',
+    enunciado: 'Leia o texto a seguir.\nAssinale a opção que indica a finalidade principal desse texto.',
     alternativas: [
       'Procurar ensinar o leitor sobre o funcionamento de seu corpo.',
       'Informar o leitor sobre o papel dos nutrientes na saúde da tireoide.',
@@ -586,7 +574,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 1,
     textoBaseId: 'tx-prova-f003-t2',
-    enunciado: 'Leia o texto a seguir.',
+    enunciado: 'Leia o texto a seguir.\nA finalidade principal desse pequeno texto é a de',
     alternativas: [
       'prevenir doenças cardíacas.',
       'promover a busca pela saúde.',
@@ -859,7 +847,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     formato: 'multipla',
     estilo: 'fgv',
     dificuldade: 1,
-    enunciado: 'Todas as opções a seguir enumeram, respectivamente, um tema textual e uma frase pertinente a ele; todas da autoria de Machado de Assis.\nAssinale a opção em que a relação tema/frase está inadequada.',
+    enunciado: 'Todas as opções a seguir enumeram, respectivamente, um tema textual e uma frase pertinente a ele; todas da autoria de Machado de Assis.\nAssinale a opção em que a relação tema/frase está **inadequada**.',
     alternativas: [
       'Religião – “Jesus disse: não se colhem figos dos abrolhos”.(Helena)',
       'Aparências – “As coisas boas são belas por si mesmas; por isso é comum vermos um rosto feio abrigando um elevado espírito.” (Contos)',
@@ -1345,7 +1333,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
       '“Atualmente, a grande maioria dos casos de adultério é combinada por telefones pessoais, pois dessa forma não há tanto risco de outra pessoa atender às ligações...”.',
     ],
     correta: 4,
-    comentario: 'Pelo gabarito, E é o segmento sem imprecisão, pois afirma o fato sem modalizadores. Nos demais, há expressões que deixam a afirmação em aberto: “supostamente”, “poderia ser”, “parece o mesmo” e “possivelmente”. A alternativa E ainda traz “a grande maioria”, que é vago, por isso a banca a tomou como base e a leitura exige cuidado.',
+    comentario: 'Pelo gabarito, E é o segmento sem imprecisão, pois afirma o fato sem modalizadores. Nos demais, há expressões que deixam a afirmação em aberto: “supostamente”, “poderia ser”, “parece o mesmo” e “possivelmente”. A expressão “a grande maioria”, em E, é vaga, o que torna a escolha discutível.',
     origem: { banca: 'FGV', orgao: 'Tribunal de Justiça do Piauí (TJPI)', cargo: 'Analista Judiciário – Apoio Especializado – Médico', ano: 2015, numero: 26 },
   },
   {
@@ -1624,7 +1612,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
       'demonstrando que a vingança não é fruto do bom-senso.',
     ],
     correta: 2,
-    comentario: 'Heródoto relativiza o rapto ao sugerir que as mulheres colaboraram: “sem o próprio consentimento delas decerto não teriam as mulheres sido raptadas”. Pelo gabarito oficial, a estratégia é a de indicar essa colaboração (C). Vale registrar a leitura mais estrita: o texto fala das mulheres em geral, e a alternativa C menciona Helena. As demais contradizem o texto, que condena a vingança e não aceita os raptos como normais.',
+    comentario: 'Heródoto relativiza o rapto ao sugerir que as mulheres colaboraram: “sem o próprio consentimento delas decerto não teriam as mulheres sido raptadas”. Pelo gabarito oficial, a estratégia é a de indicar essa colaboração (C). Há outra leitura, mais estrita: o texto fala das mulheres em geral, e a alternativa C menciona Helena. As demais contradizem o texto, que condena a vingança e não aceita os raptos como normais.',
     origem: { banca: 'FGV', orgao: 'Tribunal de Justiça do Estado da Bahia (TJBA)', cargo: 'Analista Judiciário – Área de Apoio Especializado – Medicina', ano: 2015, numero: 9 },
   },
   {
@@ -1999,5 +1987,24 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     correta: 2,
     comentario: 'I e II estão corretas. Pelo texto, não conseguir terminar a relação é obsessão, e não amor (l. 01 a 12), e a dependência tem um único objetivo, manter-se junto (l. 13). A III inverte a causa: o autor atribui o adiamento do fim à obsessão, e o motivo que ele dá é o receio de morrer sozinho, não o amor.',
     origem: { banca: 'Fundatec', orgao: 'Prefeitura de Monte Castelo/SC', cargo: 'Médico (Clínico Geral)', ano: 2024, numero: 1 },
+  },
+  {
+    id: 'lp-interpretacao-qprova-0226',
+    temaId: 'lp-interpretacao',
+    formato: 'multipla',
+    estilo: 'fundatec',
+    dificuldade: 2,
+    textoBaseId: 'tx-prova-p013-t1',
+    enunciado: 'Analise as assertivas abaixo sobre o que é expresso no texto:\nI. O ambiente escolar pode se tornar mais interessante quando os estudantes assumem um papel de protagonismo de seu próprio aprendizado.\nII. Uma proposta educativa com o viés do protagonismo estudantil prevê metodologias centralizadas na figura do professor como detentor do conhecimento.\nIII. O trabalho individual é crucial em uma proposta de ensino com protagonismo do estudante.\nIV. Em uma proposta de ensino com protagonismo do estudante, professores e alunos trabalham de forma colaborativa e trocam informações com o objetivo de se aprofundarem em determinado assunto.\n\nQuais estão corretas?',
+    alternativas: [
+      'Apenas I e IV.',
+      'Apenas II e III.',
+      'Apenas I, II e III.',
+      'Apenas II, III e IV.',
+      'I, II, III e IV.',
+    ],
+    correta: 0,
+    comentario: 'Pelo texto, a I é verdadeira, pois o protagonismo torna o ambiente mais estimulante, e a IV também, já que professor e aluno trocam informações e se aprofundam no assunto. A II é falsa, porque essa proposta desloca o eixo do professor para o estudante. A III erra ao destacar o trabalho individual, quando o texto valoriza a colaboração em equipe. Resposta: apenas I e IV, alternativa A.',
+    origem: { banca: 'FUNDATEC', orgao: 'Prefeitura de Vila Maria/RS', cargo: 'Médico Clínico Geral 20h', ano: 2024, numero: 1 },
   },
 ];

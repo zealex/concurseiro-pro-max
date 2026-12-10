@@ -857,7 +857,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     dificuldade: 3,
     enunciado: 'A respeito do Sistema Eletrônico de Informações (SEI), julgue os próximos itens.\nApós incluir um documento em um processo no SEI, o usuário não pode editá-lo após a assinatura, ainda que o processo não tenha sido concluído, o que garante integridade e autenticidade na gestão documental.',
     gabaritoCE: true,
-    comentario: 'Correto pelo gabarito definitivo. No preliminar, a resposta era E, mas a banca deferiu recurso e alterou o gabarito para C (justificativas de alteração publicadas pelo Cebraspe). O SEI derruba a assinatura quando um documento assinado é editado, o que assegura integridade e autenticidade.',
+    comentario: 'Correto, pelo gabarito definitivo. O SEI derruba a assinatura quando um documento assinado é editado, o que assegura integridade e autenticidade.',
     origem: { banca: 'Cebraspe', orgao: 'Fundação Universidade de Brasília (FUB)', cargo: 'Médico – Área: Trabalho', ano: 2025, numero: 40 },
   },
   {
@@ -868,7 +868,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Julgue os itens que se seguem, relativos ao sistema eletrônico de informações (SEI).\nDocumentos classificados como imprescindíveis à segurança da sociedade ou do Estado devem ser inseridos no SEI/MGI com a especificação de sigilosos.',
     gabaritoCE: false,
-    comentario: 'Informações classificadas em grau de sigilo seguem o regime próprio da Lei 12.527/2011, art. 24, e não são tratadas como um documento sigiloso comum do SEI. O item dá a essas informações um tratamento de processo eletrônico que a norma não prevê. Pelo gabarito oficial, a afirmativa está errada.',
+    comentario: 'Pelo gabarito oficial, a afirmativa está errada. A classificação de informações imprescindíveis segue o art. 24 da Lei 12.527/2011, e o item atribui ao SEI um tratamento que a banca considerou incorreto. A regra operacional do sistema deve ser conferida no manual do SEI/MGI.',
     fundamento: 'Lei 12.527/2011, art. 24',
     origem: { banca: 'Cebraspe', orgao: 'Ministério da Previdência Social', cargo: 'Perito Médico Federal', ano: 2024, numero: 49 },
   },
@@ -1000,7 +1000,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Julgue os próximos itens, relativos a sistema operacional.\nNo Windows 10, ainda que não se possa fazer becape de configurações como aplicativos instalados, informações de rede e senha Wi-Fi, é possível fazer becape de pastas e arquivos do usuário, como documentos e imagens no OneDrive.',
     gabaritoCE: false,
-    comentario: 'Errado, pelo gabarito. A parte final está correta: pastas e arquivos do usuário podem ser copiados para o OneDrive. A primeira oração, porém, afirma uma limitação que o Windows 10 não tem: o recurso de sincronização de configurações pode levar informações de rede e perfis Wi-Fi para outro dispositivo. Por isso a afirmação composta é considerada errada na correção oficial.',
+    comentario: 'Errado, pelo gabarito. A parte final está correta: pastas e arquivos do usuário podem ser copiados para o OneDrive. A primeira oração, que nega a possibilidade de becape de configurações, rede e senha Wi-Fi, é o trecho que a correção oficial considerou errado; essa regra de becape não foi conferida na documentação da Microsoft nesta revisão, e a correção se apoia no gabarito.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Cachoeiro de Itapemirim/ES', cargo: 'Médico – Clínico Geral', ano: 2024, numero: 21 },
   },
   {
@@ -1011,7 +1011,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Julgue os próximos itens, relativos a sistema operacional.\nNo Windows 10, o Sensor de Armazenamento (storage sense) pode liberar espaço de unidade automaticamente, excluindo, por padrão, Arquivos temporários, itens na Lixeira, na pasta de Downloads e no OneDrive do usuário.',
     gabaritoCE: false,
-    comentario: 'Errado, pelo gabarito. Por padrão, o Sensor de Armazenamento remove arquivos temporários e itens da Lixeira, mas não apaga por padrão os arquivos da pasta Downloads nem os do OneDrive. Essas duas exclusões dependem de configuração expressa do usuário. O item transforma uma opção em comportamento padrão, e o candidato deve decorar o que é padrão e o que é opcional.',
+    comentario: 'Errado, pelo gabarito. Pelo gabarito, o Sensor de Armazenamento apaga por padrão apenas os arquivos temporários e os itens da Lixeira; a exclusão de Downloads e do OneDrive não é padrão, e essa configuração não foi conferida na documentação da Microsoft nesta revisão. O item transforma uma opção em comportamento padrão, e o candidato deve decorar o que é padrão e o que é opcional.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Cachoeiro de Itapemirim/ES', cargo: 'Médico – Clínico Geral', ano: 2024, numero: 22 },
   },
   {
@@ -1045,7 +1045,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'configura a exibição de vídeo.',
     ],
     correta: 0,
-    comentario: 'A A está correta: no Windows XP, Criar uma Imagem do Sistema gera uma cópia de segurança do sistema, que pode ser usada para restaurá-lo. B descreve a personalização da área de trabalho, C descreve os comandos de edição copiar, recortar e colar, e D descreve as configurações de vídeo.',
+    comentario: 'A A está correta, pelo gabarito: a opção Criar uma Imagem do Sistema faz uma cópia de segurança do sistema, usada para restaurá-lo. B descreve a personalização da área de trabalho, C descreve os comandos de edição copiar, recortar e colar, e D descreve as configurações de vídeo.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Estância/SE', cargo: 'Médico – Área: Medicina (Clínico-Geral)', ano: 2021, numero: 21 },
   },
   {
@@ -1096,7 +1096,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Uma hive de perfil de usuário (user profile) é um grupo de chaves, subchaves e valores no registro, subordinadas à chave HKEY_USERS, carregadas em memória quando o usuário loga ou o sistema operacional inicia.',
     ],
     correta: 4,
-    comentario: 'A hive de perfil do usuário fica subordinada à chave HKEY_USERS e é carregada na memória quando o usuário faz login ou quando o sistema inicia, o que corresponde à alternativa E. A C erra ao dizer que cada usuário compartilha hives padrão, pois o perfil é individual. A B erra porque a barra invertida é separador de níveis e não pode compor o nome de uma chave. A A e a D também trazem afirmações incorretas sobre o registro.',
+    comentario: 'A hive de perfil do usuário fica subordinada à chave HKEY_USERS e é carregada na memória quando o usuário faz login ou quando o sistema inicia, o que corresponde à alternativa E. A C erra ao dizer que cada usuário compartilha hives padrão, pois o perfil é individual. A B erra porque a barra invertida é separador de níveis e não pode compor o nome de uma chave. A D também erra ao falar em estrutura colunar, já que o registro é hierárquico. Pelo gabarito, a A não é a afirmação correta.',
     origem: { banca: 'FGV', orgao: 'AMAZUL (Amazônia Azul Tecnologias de Defesa S.A.)', cargo: 'Analista em Desenvolvimento de Tecnologia Nuclear e Defesa – Médico do Trabalho', ano: 2026, numero: 23 },
   },
   {
@@ -1730,7 +1730,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Formatar → Estilo de página padrão.',
     ],
     correta: 1,
-    comentario: 'O menu Estilos do Writer traz o estilo “Título”, que define tamanho e formato de títulos de seções. Os demais caminhos não entregam esse recurso: “Editar → Título” e “Editar → Referência” não existem nesse menu, e “Formatar → Estilo de página padrão” cuida da página, não do título.',
+    comentario: 'Pelo gabarito, a opção é Estilos → Título, que define tamanho e formato de títulos de itens ou seções. “Formatar → Estilo de página padrão” cuida da página, não do título, e as demais trajetórias de menu não correspondem a esse recurso.',
     origem: { banca: 'Cebraspe', orgao: 'TRT da 8ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 12 },
   },
   {
@@ -1748,7 +1748,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'Formatar → Espaçamento.',
     ],
     correta: 4,
-    comentario: 'A distância entre linhas e parágrafos é controlada pela opção Espaçamento do menu Formatar. Colar especial pertence a Editar, Limites do texto a Exibir e Quebra de página a Inserir, e nenhum desses trata do espaçamento. A opção de disposição do texto também não cuida dessa distância.',
+    comentario: 'Pelo gabarito, a opção é Formatar → Espaçamento, que controla a distância entre linhas e parágrafos. Colar especial pertence a Editar, Limites do texto a Exibir e Quebra de página a Inserir, e nenhum desses trata do espaçamento. A opção de disposição do texto também não cuida dessa distância.',
     origem: { banca: 'Cebraspe', orgao: 'TRT da 8ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 13 },
   },
   {

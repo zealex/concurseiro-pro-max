@@ -277,7 +277,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'Tipos de funções e Operadores.',
     ],
     correta: 3,
-    comentario: 'No assistente de funções do Calc, a guia Funções lista as categorias e as funções disponíveis para criar a fórmula, e a guia Estrutura mostra a construção da fórmula já inserida. A alternativa D reúne esses dois nomes. As demais trazem guias inexistentes ou nomes de outras partes do programa, como Operadores, que é uma categoria.',
+    comentario: 'No assistente de funções do Calc, a guia Funções lista as categorias e as funções disponíveis para criar a fórmula, e a guia Estrutura mostra a construção da fórmula já inserida. A alternativa D reúne esses dois nomes. As demais alternativas trazem nomes que não correspondem às duas guias do assistente.',
     origem: { banca: 'Cebraspe', orgao: 'TRT da 8ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 14 },
   },
   {
@@ -1131,7 +1131,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     formato: 'multipla',
     estilo: 'fgv',
     dificuldade: 2,
-    enunciado: 'No que concerne aos conceitos relacionados a redes de computadores, assinale a alternativa que apresenta uma associação incorreta.',
+    enunciado: 'No que concerne aos conceitos relacionados a redes de computadores, assinale a alternativa que apresenta uma associação **incorreta**.',
     alternativas: [
       'Computação em nuvem: utiliza o modelo de computação distribuída, em que não existe a demanda de conhecimento do local físico de armazenamento de recursos e/ou dados.',
       'Extranet: uma rede privada estendida baseada na internet que permite acesso remoto via autenticação, permitindo, assim, o acesso externo aos serviços de uma intranet a entes credenciados.',
@@ -1194,7 +1194,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
       'I e III.',
     ],
     correta: 3,
-    comentario: 'Pelo gabarito oficial, somente a III está correta (D). A I é falsa, porque o navegador pode perguntar o destino de cada download antes de gravá-lo, sem precisar refazer a escolha de pasta. A II é a afirmativa discutível: versões do Chrome oferecem também a opção de continuar de onde parou na inicialização, e a banca a considerou falsa. Vale registrar essa dúvida, porque a configuração depende da versão do navegador.',
+    comentario: 'Pelo gabarito oficial, somente a III está correta (D). A I é falsa, porque o navegador pode perguntar o destino de cada download antes de gravá-lo, sem precisar refazer a escolha de pasta. A II é a afirmativa discutível: versões do Chrome oferecem também a opção de continuar de onde parou na inicialização, e a banca a considerou falsa. A resposta depende da versão do navegador.',
     origem: { banca: 'FGV', orgao: 'Tribunal de Justiça do Estado da Bahia (TJBA)', cargo: 'Analista Judiciário – Área de Apoio Especializado – Medicina', ano: 2015, numero: 36 },
   },
   {

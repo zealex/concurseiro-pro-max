@@ -3,6 +3,18 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_07: QuestaoTreino[] = [
   {
+    id: 'lp-pontuacao-qprova-0009',
+    temaId: 'lp-pontuacao',
+    formato: 'certo-errado',
+    estilo: 'cebraspe',
+    dificuldade: 2,
+    textoBaseId: 'tx-prova-c005-t2',
+    enunciado: 'Julgue os itens que se seguem, relativos às ideias e a aspectos linguísticos do texto precedente.\nA supressão das vírgulas que isolam a expressão “publicados no Diário Oficial da União” (segundo período do primeiro parágrafo) manteria a correção gramatical do texto.',
+    gabaritoCE: true,
+    comentario: 'Certo. "Publicados no Diário Oficial da União" é oração adjetiva reduzida de particípio. Entre vírgulas é explicativa; sem elas passa a restritiva ("os dados publicados no DOU mostram..."). O sentido muda levemente, mas a frase continua correta, e o item só pergunta sobre a correção gramatical.',
+    origem: { banca: 'Cebraspe', orgao: 'Dataprev', cargo: 'Médico do Trabalho', ano: 2023, numero: 15 },
+  },
+  {
     id: 'lp-pontuacao-qprova-0010',
     temaId: 'lp-pontuacao',
     formato: 'certo-errado',
@@ -66,7 +78,7 @@ export const QUESTOES_PROVA_07: QuestaoTreino[] = [
       'o sinal de dois-pontos fosse substituído por ponto final e o vocábulo “se” subsequente fosse grafado com letra inicial maiúscula.',
     ],
     correta: 4,
-    comentario: 'Correta. No último período, o dois-pontos introduz a explicação “se os empreendedores possuem responsabilidades...”. Trocá-lo por ponto final faz da oração um novo período, que exige letra maiúscula no “se”, de modo que a correção se mantém. A A elimina a vírgula que separa o adjunto deslocado “Em se tratando de justiça climática”, o que quebra a estrutura. A B pede maiúscula depois de dois-pontos, o que a norma não exige. A C remove a vírgula que separa o sujeito do predicado depois do adjunto. A D troca o dois-pontos por vírgula, o que não corresponde à relação de explicação.',
+    comentario: 'Correta. No último período, o dois-pontos introduz a explicação “se os empreendedores possuem responsabilidades...”. Trocá-lo por ponto final faz da oração um novo período, que exige letra maiúscula no “se”, de modo que a correção se mantém. A A elimina a vírgula que separa o adjunto deslocado “Em se tratando de justiça climática”, o que quebra a estrutura. A B pede maiúscula depois de dois-pontos, o que a norma não exige. A C remove a vírgula que separa a oração condicional da oração principal, depois do segmento entre parênteses. A D troca o dois-pontos por vírgula, o que não corresponde à relação de explicação.',
     origem: { banca: 'Cebraspe', orgao: 'Ministério Público do Estado de Rondônia (MPE/RO)', cargo: 'Cargo 9: Médico', ano: 2023, numero: 8 },
   },
   {
@@ -111,18 +123,6 @@ export const QUESTOES_PROVA_07: QuestaoTreino[] = [
     gabaritoCE: true,
     comentario: 'Certo. O último período começa com a oração concessiva ‘Embora alguém possa imaginar cérebros biológicos artificiais’, que vem antes da oração principal ‘hoje toda a ação em inteligência artificial está centrada em computadores digitais’. Quando a subordinada antecede a principal, a vírgula que a separa é exigida pela norma, e o candidato não deve tratá-la como opcional.',
     origem: { banca: 'Cebraspe', orgao: 'Prefeitura Municipal de Cachoeiro de Itapemirim/ES', cargo: 'Médico – Clínico Geral', ano: 2024, numero: 5 },
-  },
-  {
-    id: 'lp-pontuacao-qprova-0018',
-    temaId: 'lp-pontuacao',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 2,
-    textoBaseId: 'tx-prova-c029-t1',
-    enunciado: 'Em relação às ideias e a aspectos linguísticos do texto 1A1, julgue os itens que se seguem.\nNo último parágrafo do texto, o trecho que segue os dois pontos — “quando houver (...) particular” — apresenta duas das possíveis exceções apontadas no período para a inexigibilidade de mandado de busca e apreensão.',
-    gabaritoCE: false,
-    comentario: 'Gabarito oficial: E, mas a leitura do texto pede cautela. O trecho citado traz duas exceções: “uma razão especial, além da normal necessidade da aplicação da lei” e “quando os interesses do Estado superarem os do particular”. Isso sugere que a afirmativa está certa. O caso é discutível: registro a outra leitura e recomendo conferir a justificativa da banca antes de tratá-lo como definitivo.',
-    origem: { banca: 'Cebraspe', orgao: 'Polícia Científica de Alagoas (POLC/AL)', cargo: 'Perito Médico-Legista', ano: 2022, numero: 4 },
   },
   {
     id: 'lp-pontuacao-qprova-0019',
@@ -306,7 +306,7 @@ export const QUESTOES_PROVA_07: QuestaoTreino[] = [
       'Rejeito as doutrinas do arbítrio. Abomino as ditaduras de todo gênero, militares ou científicas, coroadas ou populares. Detesto os estados de sítio, as suspensões de garantias, as razões de estado, as leis de salvação pública. Odeio as combinações hipócritas do absolutismo dissimulado sob as formas democráticas e republicanas. Oponho-me aos governos de seitas, aos governos de facção, aos governos de ignorância.',
     ],
     correta: 4,
-    comentario: 'Gabarito E. A alternativa E mantém as palavras e o sentido do trecho e muda só a pontuação, com as maiúsculas devidas. As demais alteram a pontuação de forma indevida: a B separa o verbo do complemento (“oponho-me, aos governos”); a C separa adjetivos de seus substantivos (“combinações, hipócritas, do absolutismo”); a D separa locuções preposicionadas (“estados, de sítio”). A mantém as vírgulas entre “militares” e “ou científicas”, o que o gabarito considera inadequado para a enumeração de alternativas.',
+    comentario: 'Gabarito E. A alternativa E mantém as palavras e o sentido do trecho e muda só a pontuação, com as maiúsculas devidas. As demais alteram a pontuação de forma indevida: a B separa o verbo do complemento (“oponho-me, aos governos”); a C separa adjetivos de seus substantivos (“combinações, hipócritas, do absolutismo”); a D separa locuções preposicionadas (“estados, de sítio”). A alternativa A mantém vírgulas em torno de “ou científicas” e “ou populares”, o que o gabarito considera inadequado.',
     origem: { banca: 'Cebraspe', orgao: 'Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ)', cargo: 'Analista Judiciário – Assistencial – Médico', ano: 2020, numero: 6 },
   },
   {
@@ -524,7 +524,7 @@ export const QUESTOES_PROVA_07: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 2,
     textoBaseId: 'tx-prova-f035-t1',
-    enunciado: '“O coanoflagelado se move assim porque as microvilosidades atuam como ‘boca’ [...]” (Texto 1, 10º parágrafo)\n“A diferença é que eles abanam coletivamente seus flagelos – lembre-se, os ‘rabinhos’ [...]” (Texto 1, 11º parágrafo)\nNas passagens acima, as aspas em “boca” e “rabinhos” desempenham a função de:',
+    enunciado: '“O coanoflagelado se move assim porque as microvilosidades atuam como ‘**boca**’ [...]” (Texto 1, 10º parágrafo)\n“A diferença é que eles abanam coletivamente seus flagelos – lembre-se, os ‘**rabinhos**’ [...]” (Texto 1, 11º parágrafo)\nNas passagens acima, as aspas em “boca” e “rabinhos” desempenham a função de:',
     alternativas: [
       'indicar a presença de um estrangeirismo;',
       'marcar o emprego de discurso direto;',
@@ -1296,7 +1296,7 @@ export const QUESTOES_PROVA_07: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Assinale a frase em que há **problema** de norma culta em função da confusão entre “todo-a” / “todo o - toda a”.',
     alternativas: [
-      'Toda alegria é uma vitória, e uma vitória é uma vitória, por menor que seja.',
+      '**Toda alegria** é uma vitória, e uma vitória é uma vitória, por menor que seja.',
       'Quem não sabe chorar de **todo o coração** também não sabe rir.',
       'Ele chorou **todo o dia** após receber a notícia trágica.',
       '**Todo trabalho** ficou manchado do vinho derramado.',
@@ -1496,7 +1496,7 @@ export const QUESTOES_PROVA_07: QuestaoTreino[] = [
     estilo: 'fgv',
     dificuldade: 1,
     textoBaseId: 'tx-prova-f035-t1',
-    enunciado: '“Um é Maomé indo à montanha, o outro atrai a montanha para Maomé.” (Texto 1, 11º parágrafo)\nNessa referência intertextual, os pronomes “um” e “outro” retomam, respectivamente:',
+    enunciado: '“**Um** é Maomé indo à montanha, o **outro** atrai a montanha para Maomé.” (Texto 1, 11º parágrafo)\nNessa referência intertextual, os pronomes “um” e “outro” retomam, respectivamente:',
     alternativas: [
       'coanoflagelados e esponjas-do-mar;',
       'tentáculos de uma água-viva e filamento maior;',

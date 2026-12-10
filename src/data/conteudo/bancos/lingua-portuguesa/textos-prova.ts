@@ -948,6 +948,13 @@ export const TEXTOS_PROVA: TextoBase[] = [
     texto: '“Diante do risco de esgotamento dos recursos naturais, cresce a necessidade de soluções alternativas a partir da árvore, um recurso renovável que é capaz de gerar, hoje, novas fontes ambientalmente corretas para a sociedade e que possam contribuir, por exemplo, para a redução significativa do uso do plástico e de outros produtos de origem fóssil. O olhar para o futuro do novo Propósito está também no reforço do conceito forte-e-gentil, que apresenta o equilíbrio entre a busca por resultados e a maneira com a qual a Suzano se relaciona com seus diversos públicos. Orientada sempre pela certeza de que o mundo que queremos depende do que fazemos e, também, do jeito como fazemos, buscando ser melhores a cada dia.”',
   },
   {
+    id: 'tx-prova-p107-t2',
+    titulo: 'Texto da prova FACAPE · Prefeitura de Afrânio/PE · 2025',
+    autoria: 'Disponível em: https://pareotsunamideplastico.org (adaptado)',
+    dominioPublico: false,
+    texto: '“É inegável que a invenção do plástico foi um\n\ngrande avanço para o mundo. Mas também é\n\ninegável que o plástico se tornou um grande\n\nproblema para o mundo. Porque um material\n\nque foi criado para durar séculos, passou a ser\n\nusado uma única vez. Em uma questão de\n\nminutos, canudos, copos, mexedores e\n\nembalagens transformam-se em lixo. Ou\n\nmelhor, numa quantidade inimaginável de lixo.\n\nO Brasil produz, todos os anos, 500 bilhões de\n\nitens de plástico descartáveis. Esses resíduos\n\nnão possuem valor para a reciclagem. E, para\n\npiorar, uma parte enorme desses materiais descartados vai parar na natureza e, principalmente, nos oceanos.”',
+  },
+  {
     id: 'tx-prova-p107-t3',
     titulo: 'Texto da prova FACAPE · Prefeitura de Afrânio/PE · 2025',
     autoria: 'Disponível em: https://oakparfoundation.org (adaptado)',

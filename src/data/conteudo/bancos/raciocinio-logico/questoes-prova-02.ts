@@ -28,7 +28,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'V, F, F.',
     ],
     correta: 2,
-    comentario: 'A afirmação dada só vai de corredor para magro. A conclusão 1 inverte essa relação e é falsa, pois ser magro não garante ser corredor. A conclusão 2 é a recíproca do condicional, e também é falsa. A conclusão 3 é a contrapositiva da afirmação dada e é verdadeira. Logo F, F, V, alternativa C.',
+    comentario: 'A afirmação dada só vai de corredor para magro. A conclusão 1 inverte essa relação e é falsa, pois ser magro não garante ser corredor. A conclusão 2 nega os dois termos do condicional (é a inversa), o que equivale a dizer que todo magro é corredor: também é falsa. A conclusão 3 é a contrapositiva da afirmação dada e é verdadeira. Logo F, F, V, alternativa C.',
     origem: { banca: 'FGV', orgao: 'TRT da 16ª Região', cargo: 'Analista Judiciário – Medicina', ano: 2022, numero: 13 },
   },
   {
@@ -190,7 +190,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'H aparece na quinta coluna da quinta linha.',
     ],
     correta: 2,
-    comentario: 'Correta. Cada linha é a anterior deslocada uma casa para a direita, com volta ao início: a segunda linha é VILHENA, a terceira começa com A, a quarta com N, a quinta com E e a sexta com H. A primeira linha, portanto, é IL HENA V. Assim, na quarta linha, a primeira coluna tem N, o que confirma a alternativa C. As demais erram a posição: o V da primeira linha está na sétima coluna, e não na quarta, e os outros elementos também ficam deslocados.',
+    comentario: 'Correta. Cada linha é a anterior deslocada uma casa para a direita, com volta ao início: a segunda linha é VILHENA, a terceira começa com A, a quarta com N, a quinta com E e a sexta com H. A primeira linha, portanto, é I L H E N A V. Assim, na quarta linha, a primeira coluna tem N, o que confirma a alternativa C. As demais erram a posição: o V da primeira linha está na sétima coluna, e não na quarta, e os outros elementos também ficam deslocados.',
     origem: { banca: 'Cebraspe', orgao: 'Ministério Público do Estado de Rondônia (MPE/RO)', cargo: 'Cargo 9: Médico', ano: 2023, numero: 10 },
   },
   {
@@ -265,25 +265,6 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     correta: 2,
     comentario: 'A partir de 6: 2·6 + 1 = 13, logo 3; 2·3 + 1 = 7; 2·7 + 1 = 15, logo 5; 2·5 + 1 = 11, logo 1; 2·1 + 1 = 3. A partir do 2º termo, a sequência repete 3, 7, 5, 1 em ciclos de quatro. Como 2024 − 2 = 2022 e 2022 deixa resto 2 na divisão por 4, o termo é o 3º do ciclo: 5, alternativa C. Esquecer de descontar o primeiro termo leva a outro resto e a outro algarismo.',
     origem: { banca: 'FGV', orgao: 'Assembleia Legislativa de Santa Catarina (ALESC)', cargo: 'Analista Legislativo III – Médico', ano: 2024, numero: 27 },
-  },
-  {
-    id: 'rl-sequencias-qprova-0006',
-    temaId: 'rl-sequencias',
-    formato: 'multipla',
-    estilo: 'fgv',
-    dificuldade: 2,
-    enunciado: 'A figura abaixo mostra uma circunferência com nove pontos numerados de 1 a 9. A expressão “dar um pulo” significa mover-se de um ponto da circunferência para o ponto seguinte no sentido anti-horário.\n\nJoão está no ponto número 6 da figura e dará 2023 pulos.\n\nApós os pulos, João estará no ponto número',
-    alternativas: [
-      '2.',
-      '4.',
-      '5.',
-      '7.',
-      '8.',
-    ],
-    correta: 1,
-    comentario: 'Cada pulo avança um ponto no sentido anti-horário, e os pontos formam um anel de 9. Numerando as posições a partir de zero, o ponto 6 é a posição 5. Após 2023 pulos, a posição é (5 + 2023) mod 9 = 3, ou seja, o ponto 4 (B). Contar um a um não é prático; o resto da divisão por 9 resolve. Pela figura, 1 fica à direita e a numeração segue o sentido anti-horário.',
-    verificar: () => ((6-1+2023)%9)+1,
-    origem: { banca: 'FGV', orgao: 'Prefeitura de São José dos Campos/SP', cargo: 'Médico Clínico Geral', ano: 2023, numero: 24 },
   },
   {
     id: 'rl-sequencias-qprova-0007',
@@ -587,7 +568,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
       'exatamente 116 laranjas verdes.',
     ],
     correta: 0,
-    comentario: 'São 120 laranjas. Supondo que cada uma é verde ou madura, se houvesse 5 verdes, escolher essas 5 com mais uma laranja daria um grupo de 6 com apenas 1 madura, o que contraria a condição. Logo, há no máximo 4 verdes, e portanto no mínimo 120 − 4 = 116 maduras. As alternativas sobre verdes não se seguem, e B não é conclusão válida.',
+    comentario: 'São 120 laranjas. Supondo que cada uma é verde ou madura, se houvesse 5 verdes, escolher essas 5 com mais uma laranja daria um grupo de 6 com apenas 1 madura, o que contraria a condição. Logo, há no máximo 4 verdes, e portanto no mínimo 120 − 4 = 116 maduras. C e E não se seguem, e B não é conclusão válida. D também é verdadeira (há no máximo 4 verdes), o que torna o item discutível; o gabarito oficial aponta A.',
     origem: { banca: 'FGV', orgao: 'Tribunal de Justiça do Piauí (TJPI)', cargo: 'Analista Judiciário – Apoio Especializado – Médico', ano: 2015, numero: 40 },
   },
   {

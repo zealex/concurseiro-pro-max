@@ -3,7 +3,7 @@
 Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICINA/`, fora do git.
 "Específicas" são as questões de conhecimentos específicos (medicina, SUS, ética); "Gerais" são as demais seções do caderno (Português, RLM, Informática, legislação, conhecimentos gerais). Formato: aproveitadas/transcritas.
 
-**167 provas no banco** · específicas 5344/5763 · gerais 3838/4879 · descartes: desatualizada 68, anulada 273, duplicada 865, fora-do-escopo 25, imagem 200, ilegivel 7, gabarito-contestado 22.
+**167 provas no banco** · específicas 5344/5763 · gerais 3833/4879 · descartes: desatualizada 67, anulada 273, duplicada 862, fora-do-escopo 25, imagem 199, ilegivel 6, gabarito-contestado 33.
 
 | Código | Ano | Banca | Órgão | Cargo | Específicas | Gerais | Descartes |
 |---|---|---|---|---|---|---|---|
@@ -11,9 +11,9 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F004 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico | 37/40 | 20/20 | anulada 3 |
 | F005 | 2026 | FGV | Ministério Público do Estado do Espírito Santo | Agente Especializado – Médico do Trabalho | 40/40 | 0/20 | duplicada 20 |
 | F006 | 2026 | FGV | EBSERH | Médico – Clínica Médica | 43/45 | 15/15 | anulada 2 |
-| F007 | 2026 | FGV | EBSERH | Médico – Medicina de Emergência | 29/45 | 0/15 | duplicada 30, desatualizada 1 |
+| F007 | 2026 | FGV | EBSERH | Médico – Medicina de Emergência | 29/45 | 1/15 | duplicada 29, desatualizada 1 |
 | F008 | 2026 | FGV | EBSERH | Médico – Medicina do Trabalho | 26/45 | 0/15 | duplicada 30, fora-do-escopo 3, anulada 1 |
-| F009 | 2026 | FGV | EBSERH | Médico – Medicina Preventiva e Social | 29/45 | 1/15 | duplicada 29, desatualizada 1 |
+| F009 | 2026 | FGV | EBSERH | Médico – Medicina Preventiva e Social | 29/45 | 0/15 | duplicada 30, desatualizada 1 |
 | F010 | 2026 | FGV | AMAZUL (Amazônia Azul Tecnologias de Defesa S.A.) | Analista em Desenvolvimento de Tecnologia Nuclear e Defesa – Médico do Trabalho | 23/30 | 30/30 | fora-do-escopo 6, desatualizada 1 |
 | P026 | 2026 | FEPESE | Prefeitura de Caxambu do Sul/SC | Médico ESF (S09) | 10/10 | 15/15 |  |
 | P040 | 2026 | AMEOSC | Prefeitura de São João do Oeste/SC | Médico da Estratégia de Saúde da Família | 20/20 | 15/15 |  |
@@ -26,7 +26,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C015 | 2025 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 49/50 | anulada 1 |
 | C027 | 2025 | Cebraspe | Polícia Federal | Médico Clínico | 67/70 | 49/50 | imagem 1, anulada 3 |
 | C042 | 2025 | Cebraspe | Tribunal de Contas do Estado de Minas Gerais (TCE/MG) | Médico | 43/50 | 28/30 | anulada 8, imagem 1 |
-| C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | 50/50 | anulada 1, imagem 4 |
+| C045 | 2025 | Cebraspe | Tribunal de Justiça do Estado do Pará (TJ-PA) | Analista Judiciário – Especialidade: Medicina | 63/68 | 49/50 | anulada 1, imagem 4, gabarito-contestado 1 |
 | C051 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Clínica Geral) | 66/70 | 50/50 | desatualizada 1, anulada 3 |
 | C052 | 2025 | Cebraspe | Tribunal Regional Federal da 6ª Região (TRF-6) | Analista Judiciário – Área: Apoio Especializado – Especialidade: Medicina (Ramo: Medicina do Trabalho) | 68/70 | 0/50 | anulada 2, duplicada 50 |
 | F013 | 2025 | FGV | Assembleia Legislativa do Estado do Amazonas (ALE-AM) | Analista Legislativo – Médico Clínico Geral | 40/40 | 38/40 | imagem 1, anulada 1 |
@@ -48,17 +48,17 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P051 | 2025 | UNESC | Prefeitura de Morro da Fumaça/SC | Médico Clínico Geral | 20/20 | 18/20 | anulada 2 |
 | P061 | 2025 | Instituto Evo | Prefeitura de Romelândia/SC | Médico Clínico Geral | 8/10 | 27/30 | anulada 2, imagem 3 |
 | P067 | 2025 | VUNESP | Prefeitura de Sorocaba/SP | Médico I – Clínico Geral | 29/30 | 10/10 | imagem 1 |
-| P107 | 2025 | FACAPE | Prefeitura de Afrânio/PE | Médico PSF | 10/10 | 17/20 | gabarito-contestado 2, imagem 1 |
-| P108 | 2025 | Creative Group | Prefeitura de Marcos Parente/PI | Médico ESF | 10/10 | 28/30 | gabarito-contestado 1, imagem 1 |
+| P107 | 2025 | FACAPE | Prefeitura de Afrânio/PE | Médico PSF | 10/10 | 18/20 | imagem 1, gabarito-contestado 1 |
+| P108 | 2025 | Creative Group | Prefeitura de Marcos Parente/PI | Médico ESF | 10/10 | 29/30 | imagem 1 |
 | P122 | 2025 | DECORP | Prefeitura de Rodrigues Alves/AC | Médico Clínico Geral | 10/10 | 19/20 | anulada 1 |
 | C002 | 2024 | Cebraspe | Companhia de Água e Esgotos da Paraíba (CAGEPA) | Médico do Trabalho | 39/40 | 28/30 | imagem 1, anulada 2 |
 | C003 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Nacional Unificado – TSE) | Analista Judiciário – Medicina (Clínica Médica) | 64/70 | 50/50 | anulada 2, imagem 4 |
 | C004 | 2024 | Cebraspe | Justiça Eleitoral (Concurso Unificado – TSE) | Analista Judiciário – Medicina do Trabalho | 67/70 | 0/50 | anulada 2, desatualizada 1, duplicada 50 |
 | C023 | 2024 | Cebraspe | Ministério da Previdência Social | Perito Médico Federal | 56/63 | 55/57 | anulada 8, desatualizada 1 |
-| C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | 44/50 | imagem 8, anulada 6 |
+| C024 | 2024 | Cebraspe | Ministério Público do Estado do Tocantins | Analista Ministerial Especializado – Medicina | 62/70 | 43/50 | imagem 8, anulada 6, gabarito-contestado 1 |
 | C030 | 2024 | Cebraspe | Prefeitura Municipal de Cachoeiro de Itapemirim/ES | Médico – Clínico Geral | 39/40 | 60/60 | desatualizada 1 |
 | C041 | 2024 | Cebraspe | Superior Tribunal de Justiça (STJ) | Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica) | 65/70 | 46/50 | desatualizada 2, anulada 5, imagem 2 |
-| F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | 39/40 | desatualizada 1, anulada 1 |
+| F028 | 2024 | FGV | DATAPREV | Médico do Trabalho | 29/30 | 38/40 | desatualizada 1, anulada 1, gabarito-contestado 1 |
 | F029 | 2024 | FGV | Assembleia Legislativa de Santa Catarina (ALESC) | Analista Legislativo III – Médico | 38/39 | 39/40 | desatualizada 1, imagem 1 |
 | F030 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico do Trabalho | 42/44 | 33/36 | anulada 3, desatualizada 1, imagem 1 |
 | F031 | 2024 | FGV | Secretaria de Estado de Saúde de Mato Grosso (SES-MT) | Médico | 28/34 | 5/46 | anulada 8, desatualizada 1, duplicada 37, imagem 1 |
@@ -72,17 +72,17 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P105 | 2024 | FACET | Prefeitura de Pedro Velho/RN | Médico Clínico Geral – PSF | 25/25 | 14/15 | anulada 1 |
 | C005 | 2023 | Cebraspe | Dataprev | Médico do Trabalho | 69/70 | 48/50 | desatualizada 1, anulada 2 |
 | C022 | 2023 | Cebraspe | Ministério Público do Estado de Rondônia (MPE/RO) | Cargo 9: Médico | 38/40 | 28/30 | imagem 2, anulada 2 |
-| C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | 18/20 | imagem 1, anulada 1 |
-| C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | 0/20 | imagem 4, duplicada 18, anulada 1 |
+| C036 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Clínico do Posto de Saúde da Família (PSF) | 30/30 | 17/20 | gabarito-contestado 1, imagem 1, anulada 1 |
+| C037 | 2023 | Cebraspe | Prefeitura Municipal de Camaçari/BA | Médico – Especialidade: Socorrista | 27/30 | 0/20 | imagem 4, gabarito-contestado 1, duplicada 17, anulada 1 |
 | C044 | 2023 | Cebraspe | Tribunal de Justiça do Espírito Santo (TJ-ES) | Analista Judiciário – Apoio Especializado – Medicina do Trabalho | 40/40 | 76/80 | imagem 2, anulada 2 |
-| F032 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Clínico Geral | 38/40 | 28/30 | anulada 2, desatualizada 1, imagem 1 |
-| F033 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Emergencista Adulto | 30/40 | 0/30 | duplicada 37, anulada 2, imagem 1 |
+| F032 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Clínico Geral | 38/40 | 27/30 | anulada 2, desatualizada 1, imagem 2 |
+| F033 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Emergencista Adulto | 30/40 | 0/30 | duplicada 36, anulada 2, imagem 2 |
 | F034 | 2023 | FGV | Prefeitura de São José dos Campos/SP | Médico Saúde da Família | 30/40 | 0/30 | duplicada 36, anulada 2, imagem 2 |
-| F035 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Especialidade Medicina – Clínica Geral | 29/30 | 40/40 | anulada 1 |
-| F036 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Medicina do Trabalho | 29/30 | 0/40 | fora-do-escopo 1, duplicada 40 |
-| F037 | 2023 | FGV | Polícia Militar do Acre | 2º Tenente Estagiário da Saúde – Clínico Geral | 24/24 | 36/36 |  |
-| F038 | 2023 | FGV | FHEMIG | Médico – Clínica Médica | 22/25 | 19/20 | anulada 3, desatualizada 1 |
-| F039 | 2023 | FGV | Fundação Hospitalar do Estado de Minas Gerais (FHEMIG) | Médico (MED) – Medicina de Emergência (Nível III) | 18/25 | 0/20 | duplicada 26, anulada 1 |
+| F035 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Especialidade Medicina – Clínica Geral | 29/30 | 39/40 | anulada 1, gabarito-contestado 1 |
+| F036 | 2023 | FGV | Tribunal de Justiça de Sergipe | Analista Judiciário – Medicina do Trabalho | 29/30 | 0/40 | fora-do-escopo 1, duplicada 39, gabarito-contestado 1 |
+| F037 | 2023 | FGV | Polícia Militar do Acre | 2º Tenente Estagiário da Saúde – Clínico Geral | 24/24 | 35/36 | gabarito-contestado 1 |
+| F038 | 2023 | FGV | FHEMIG | Médico – Clínica Médica | 22/25 | 17/20 | anulada 3, desatualizada 1, gabarito-contestado 2 |
+| F039 | 2023 | FGV | Fundação Hospitalar do Estado de Minas Gerais (FHEMIG) | Médico (MED) – Medicina de Emergência (Nível III) | 18/25 | 0/20 | duplicada 24, anulada 1, gabarito-contestado 2 |
 | P011 | 2023 | FUNDATEC | Prefeitura de Casca/RS | Médico Clínico Geral | 11/11 | 26/29 | imagem 3 |
 | P024 | 2023 | Objetiva Concursos | Prefeitura de Lavras do Sul/RS | Médico Clínico Geral | 14/14 | 23/24 | anulada 1 |
 | P025 | 2023 | Objetiva Concursos | Prefeitura de Diamante D'Oeste/PR | Médico Clínico Geral | 10/10 | 28/30 | imagem 1, ilegivel 1 |
@@ -96,12 +96,12 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | P114 | 2023 | Instituto Bahia | Prefeitura de Olho d'Água Grande/AL | Médico PSF | 15/15 | 20/25 | gabarito-contestado 3, anulada 2 |
 | P115 | 2023 | Prefeitura Municipal de Bauru | Prefeitura de Bauru/SP | Médico Clínico | 36/40 | — | imagem 1, desatualizada 2, anulada 1 |
 | C014 | 2022 | Cebraspe | Fundação Universidade de Brasília (FUB) | Médico – Área: Trabalho | 70/70 | 50/50 |  |
-| C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | 55/60 | anulada 6, imagem 1 |
+| C029 | 2022 | Cebraspe | Polícia Científica de Alagoas (POLC/AL) | Perito Médico-Legista | 58/60 | 54/60 | anulada 6, gabarito-contestado 1, imagem 1 |
 | C031 | 2022 | Cebraspe | Prefeitura de Maringá/PR | Médico Clínico Geral | 24/25 | 11/15 | anulada 4, imagem 1 |
 | C043 | 2022 | Cebraspe | Tribunal de Contas do Estado da Paraíba (TCE/PB) | Médico | 80/90 | 29/30 | anulada 5, imagem 6 |
 | C054 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina | 15/20 | 31/40 | imagem 4, anulada 10 |
 | C055 | 2022 | Cebraspe | TRT da 8ª Região | Analista Judiciário – Medicina do Trabalho | 20/20 | 0/20 | duplicada 19, anulada 1 |
-| F001 | 2022 | FGV | TRT da 16ª Região | Analista Judiciário – Medicina | 36/40 | 36/40 | anulada 2, desatualizada 2, imagem 3, ilegivel 1 |
+| F001 | 2022 | FGV | TRT da 16ª Região | Analista Judiciário – Medicina | 36/40 | 37/40 | anulada 2, desatualizada 1, imagem 3, gabarito-contestado 1 |
 | F002 | 2022 | FGV | TRT da 13ª Região | Analista Judiciário – Medicina | 39/40 | 29/30 | imagem 1, anulada 1 |
 | F011 | 2022 | FGV | TJDFT (Tribunal de Justiça do Distrito Federal e dos Territórios) | Analista Judiciário – Medicina do Trabalho | 35/40 | 20/20 | desatualizada 2, anulada 1, fora-do-escopo 2 |
 | F012 | 2022 | FGV | Polícia Militar do Amazonas | Oficial de Saúde PM – Médico Clínico Geral | 49/50 | 29/30 | anulada 1, imagem 1 |
@@ -113,8 +113,8 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C026 | 2021 | Cebraspe | Polícia Civil da Paraíba | Perito Oficial Médico-Legal (Área Geral) | 26/30 | 47/50 | anulada 7 |
 | C032 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina (Clínico-Geral) | 14/15 | 22/25 | imagem 4 |
 | C033 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Medicina do Trabalho | 14/15 | 0/25 | duplicada 23, imagem 3 |
-| C034 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Programa de Saúde da Família (PSF) | 13/15 | 1/25 | imagem 5, duplicada 21 |
-| C035 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Serviços de Verificação de Óbito (SVO) | 15/15 | 0/25 | duplicada 21, imagem 4 |
+| C034 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Programa de Saúde da Família (PSF) | 13/15 | 1/25 | imagem 4, duplicada 22 |
+| C035 | 2021 | Cebraspe | Prefeitura Municipal de Estância/SE | Médico – Área: Serviços de Verificação de Óbito (SVO) | 15/15 | 0/25 | duplicada 22, imagem 3 |
 | C039 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Clínica Médica | 68/70 | 48/50 | imagem 1, anulada 3 |
 | C040 | 2021 | Cebraspe | Secretaria de Estado da Saúde de Alagoas | Médico - Medicina do Trabalho | 70/70 | 0/50 | duplicada 48, anulada 2 |
 | P103 | 2021 | OMNI | Prefeitura de São Bento do Sapucaí/SP | Médico Clínico Geral | 10/10 | 11/15 | imagem 2, anulada 2 |
@@ -138,7 +138,7 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | C053 | 2017 | Cebraspe | TRT da 7ª Região | Analista Judiciário – Medicina do Trabalho | 57/60 | 28/30 | imagem 2, desatualizada 1, anulada 2 |
 | C013 | 2016 | Cebraspe | Fundação Universidade de Brasília (UnB) | Médico – Área: Clínica | 68/70 | 50/50 | imagem 2 |
 | C038 | 2016 | Cebraspe | Secretaria de Defesa Social de Pernambuco | Médico Legista | 62/70 | 30/30 | anulada 8 |
-| F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | 26/30 | anulada 3, desatualizada 3, fora-do-escopo 4, imagem 2 |
+| F020 | 2016 | FGV | Companhia Pernambucana de Saneamento (COMPESA) | Analista de Gestão – Médico do Trabalho | 22/30 | 27/30 | anulada 3, desatualizada 3, fora-do-escopo 4, imagem 1 |
 | F021 | 2016 | FGV | Prefeitura de Paulínia/SP | Médico Plantonista (Clínico) | 31/38 | 19/22 | imagem 5, desatualizada 3, anulada 2 |
 | C048 | 2015 | Cebraspe | Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT) | Analista Judiciário – Apoio Especializado – Medicina (Clínica Médica) | 55/60 | 48/50 | imagem 3, desatualizada 1, anulada 3 |
 | F022 | 2015 | FGV | Tribunal de Justiça do Piauí (TJPI) | Analista Judiciário – Apoio Especializado – Médico | 37/40 | 53/60 | anulada 2, desatualizada 1, imagem 7 |
@@ -146,15 +146,15 @@ Gerado por `scripts/provas-medicina/emitir.ts`. Os PDFs ficam em `PROVAS MEDICIN
 | F024 | 2015 | FGV | Tribunal de Justiça de Santa Catarina (TJSC) | Médico | 36/40 | 26/30 | imagem 5, desatualizada 3 |
 | F025 | 2015 | FGV | Tribunal de Justiça do Estado da Bahia (TJBA) | Analista Judiciário – Área de Apoio Especializado – Medicina | 27/30 | 40/40 | anulada 1, desatualizada 2 |
 | F026 | 2014 | FGV | Tribunal de Justiça do Estado de Goiás (TJGO) | Analista Judiciário – Área Especializada – Médico Clínico | 22/25 | 25/25 | anulada 2, desatualizada 1 |
-| F027 | 2014 | FGV | Câmara Municipal do Recife/PE | Médico | 28/30 | 39/40 | anulada 2, imagem 1 |
+| F027 | 2014 | FGV | Câmara Municipal do Recife/PE | Médico | 28/30 | 38/40 | anulada 2, imagem 1, gabarito-contestado 1 |
 | P117 | 2022 | METROCAPITAL Soluções | Prefeitura Municipal de Nova Odessa/SP | Médico Clínico Geral Mensalista | 19/20 | 16/20 | desatualizada 1, imagem 3, gabarito-contestado 1 |
 | P153 | 2026 | FUNDATEC | IPE Prev/RS | Perito e Auditor Médico | 19/20 | 37/40 | ilegivel 1, imagem 1, anulada 2 |
 | P124 | 2025 | Instituto Ágata | Prefeitura de Terra Santa/PA | Médico Clínico Geral | 10/10 | 20/20 |  |
 | P126 | 2025 | FUNDATEC | Instituto Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 28/30 | 28/30 | anulada 4 |
 | P131 | 2024 | Avança SP | Prefeitura de Caieiras/SP | Médico Legista | 25/25 | 23/25 | imagem 2 |
 | P162 | 2021 | UEG | Prefeitura de Ceres/GO | Médico Perito | 5/5 | 23/25 | gabarito-contestado 1, imagem 1 |
-| P143 | 2019 | Fundatec | Prefeitura de Foz do Iguaçu/PR | Médico Legista | 33/34 | 12/16 | anulada 1, gabarito-contestado 1, imagem 3 |
-| P136 | 2018 | NUCEPE (Uespi) | Polícia Civil do Piauí | Perito Médico Legista de 3ª Classe (Médico Legista) | 24/30 | 25/30 | anulada 8, imagem 2, gabarito-contestado 1 |
+| P143 | 2019 | Fundatec | Prefeitura de Foz do Iguaçu/PR | Médico Legista | 33/34 | 13/16 | anulada 1, imagem 3 |
+| P136 | 2018 | NUCEPE (Uespi) | Polícia Civil do Piauí | Perito Médico Legista de 3ª Classe (Médico Legista) | 24/30 | 26/30 | anulada 8, imagem 2 |
 | P148 | 2017 | Fundatec | Instituto-Geral de Perícias do Rio Grande do Sul (IGP-RS) | Perito Médico-Legista | 23/25 | 36/40 | anulada 4, gabarito-contestado 1, imagem 1 |
 | P157 | 2017 | IBEG | Instituto de Previdência dos Servidores Públicos de Viana/ES (IPREVI) | Médico Perito Previdenciário | 12/14 | 20/26 | imagem 6, gabarito-contestado 2 |
 | P147 | 2014 | FUNCAB | Secretaria de Estado da Segurança Pública de Sergipe (SSP/SE) | Perito Médico-Legal (3ª classe) | 15/16 | 28/30 | desatualizada 1, anulada 2 |

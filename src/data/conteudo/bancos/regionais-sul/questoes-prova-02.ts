@@ -3,24 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_02: QuestaoTreino[] = [
   {
-    id: 'reg-sc-historia-qprova-0001',
-    temaId: 'reg-sc-historia',
-    formato: 'multipla',
-    estilo: 'fepese',
-    dificuldade: 2,
-    enunciado: 'Santa Catarina é conhecida por sua rica diversidade cultural, influenciada por diferentes grupos de imigrantes.\n\nQual festa popular do estado celebra a herança germânica e é uma das maiores do Brasil?',
-    alternativas: [
-      'O Festival de Dança de Joinville, focado em danças folclóricas brasileiras.',
-      'A Festa Nacional da Maçã, que ocorre na região serrana do estado.',
-      'A Regata Internacional de Vela, sediada na capital Florianópolis.',
-      'O Carnaval de Laguna, conhecido pelos desfiles de escolas de samba.',
-      'A Oktoberfest, realizada anualmente em Blumenau.',
-    ],
-    correta: 4,
-    comentario: 'A Oktoberfest de Blumenau celebra a colonização alemã do Vale do Itajaí e está entre as maiores festas do país. As demais alternativas trazem festas de outras origens ou temas: Joinville tem festival de dança, a Festa da Maçã é da região serrana, a regata acontece em Florianópolis e o Carnaval de Laguna não tem a herança germânica como eixo. O erro mais comum é confundir festas regionais de origem europeia com a herança alemã.',
-    origem: { banca: 'FEPESE', orgao: 'Prefeitura de Cunha Porã/SC', cargo: 'Médico ESF', ano: 2025, numero: 12 },
-  },
-  {
     id: 'reg-sc-historia-qprova-0002',
     temaId: 'reg-sc-historia',
     formato: 'multipla',
@@ -149,7 +131,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Em relação aos aspectos socioeconômicos do estado do Tocantins, julgue os itens a seguir.\nO produto interno bruto (PIB) do estado do Tocantins está entre os cinco maiores do país e sua contribuição para o setor industrial equivale a cerca de dez por cento da indústria nacional.',
     gabaritoCE: false,
-    comentario: 'Errado, pelo gabarito oficial. O PIB do Tocantins não figura entre os cinco maiores do país, e sua participação na indústria nacional não chega aos dez por cento afirmados. Os números de contas regionais do IBGE devem ser conferidos antes de usar a questão, porque o item combina dois dados quantitativos. A banca considerou falsa a afirmação.',
+    comentario: 'Errado, pelo gabarito oficial. A banca considerou falso o item, que combina dois dados quantitativos: a posição do PIB do estado e a participação na indústria nacional. Os números de contas regionais do IBGE devem ser conferidos antes de usar a questão, porque o item combina dois dados quantitativos. A banca considerou falsa a afirmação.',
     origem: { banca: 'Cebraspe', orgao: 'Ministério Público do Estado do Tocantins', cargo: 'Analista Ministerial Especializado – Medicina', ano: 2024, numero: 42 },
   },
   {

@@ -566,7 +566,7 @@ export const QUESTOES_PROVA_01: QuestaoTreino[] = [
     dificuldade: 1,
     enunciado: 'Com base na Constituição do estado de Alagoas, julgue os itens a seguir.\nA municipalização dos recursos e ações dos serviços de saúde são diretrizes a serem observadas no sistema único de saúde e são expressamente previstas na Constituição do estado de Alagoas.',
     gabaritoCE: true,
-    comentario: 'A municipalização é diretriz do SUS, em linha com a descentralização prevista no art. 198, I, da CF/88, e o item afirma que a Constituição estadual a prevê expressamente. Pelo gabarito, a afirmação está correta. A pegadinha é supor que a diretriz seja só federal.',
+    comentario: 'Pelo gabarito, a afirmativa é correta: a municipalização é diretriz do SUS, ligada à descentralização do art. 198, I, da CF/88. O texto da Constituição estadual não foi conferido nesta transcrição, e a previsão expressa segue o gabarito.',
     fundamento: 'Constituição do Estado de Alagoas (dispositivo cobrado no enunciado); CF/88, art. 198, I',
     origem: { banca: 'Cebraspe', orgao: 'Secretaria de Estado da Saúde de Alagoas', cargo: 'Médico - Clínica Médica', ano: 2021, numero: 32 },
   },

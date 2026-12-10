@@ -3,18 +3,6 @@ import type { QuestaoTreino } from '../../../types';
 /** Questões reais de provas de concurso (gabarito definitivo). Gerado por scripts/provas-medicina/emitir.ts — edite a transcrição, não este arquivo. */
 export const QUESTOES_PROVA_05: QuestaoTreino[] = [
   {
-    id: 'srv-previdencia-complementar-qprova-0003',
-    temaId: 'srv-previdencia-complementar',
-    formato: 'certo-errado',
-    estilo: 'cebraspe',
-    dificuldade: 1,
-    enunciado: 'Com base na Lei n.º 12.618/2012, que dispõe sobre o regime de previdência complementar para os servidores públicos federais titulares de cargo efetivo, julgue os itens a seguir.\nA decisão do servidor de optar pela migração para o regime de previdência complementar é irrevogável e irretratável.',
-    gabaritoCE: true,
-    comentario: 'A Lei 12.618/2012 trata a opção do servidor pela migração para o regime de previdência complementar como ato irrevogável e irretratável: feita a escolha, ela não pode ser desfeita. O item reproduz essa regra, por isso está certo. A pegadinha é supor que o servidor poderia voltar ao regime anterior, o que a lei não admite. Trata-se de conhecimento literal, cobrado com o texto da norma.',
-    fundamento: 'Lei 12.618/2012 (dispositivo cobrado no enunciado)',
-    origem: { banca: 'Cebraspe', orgao: 'Superior Tribunal de Justiça (STJ)', cargo: 'Analista Judiciário – Especialidade Medicina (Ramo: Clínica Médica)', ano: 2024, numero: 20 },
-  },
-  {
     id: 'srv-previdencia-complementar-qprova-0004',
     temaId: 'srv-previdencia-complementar',
     formato: 'certo-errado',

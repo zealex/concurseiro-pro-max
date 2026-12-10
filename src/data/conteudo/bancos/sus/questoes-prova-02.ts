@@ -1387,7 +1387,7 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     dificuldade: 2,
     enunciado: 'Levando-se em consideração os aspectos sociais da saúde pública previstos no ordenamento legal, julgue os itens subsecutivos.\nPrevê-se a participação de representantes de entidades patronais nos conselhos de saúde, não havendo exigência de que essas entidades sejam da área da saúde.',
     gabaritoCE: true,
-    comentario: 'Pelo gabarito, a afirmativa é correta: a regra de composição dos conselhos admite entidades patronais, sem exigir que atuem no setor de saúde. O item faz leitura literal da norma. A pegadinha é achar que só entidades da área da saúde podem integrar o conselho.',
+    comentario: 'Pelo gabarito, a afirmativa é correta: a composição do conselho admite entidades patronais, sem exigir que atuem na área de saúde. A regra exata de composição não foi conferida no caderno.',
     fundamento: 'Lei 8.142/1990, art. 1º, § 2º (dispositivo cobrado no enunciado)',
     origem: { banca: 'Cebraspe', orgao: 'Secretaria de Estado da Saúde de Alagoas', cargo: 'Médico - Clínica Médica', ano: 2021, numero: 39 },
   },

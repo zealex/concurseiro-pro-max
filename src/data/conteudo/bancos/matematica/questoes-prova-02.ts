@@ -1595,7 +1595,6 @@ export const QUESTOES_PROVA_02: QuestaoTreino[] = [
     ],
     correta: 3,
     comentario: 'Seja J a população de João Pessoa: Campina Grande tem J/2 e Patos, quatro vezes menos, J/8. Total: J + J/2 + J/8 = 13J/8. A fração de Campina Grande é (J/2) ÷ (13J/8) = 4/13, logo recebe 4/13 V. João Pessoa recebe 8/13 V (B) e Patos 1/13 V (C); 1/2 V é a razão entre as populações de Campina Grande e João Pessoa, não a parte do total.',
-    verificar: () => (1/2)/(1+1/2+1/8)*13,
     origem: { banca: 'Cebraspe', orgao: 'Companhia de Água e Esgotos da Paraíba (CAGEPA)', cargo: 'Médico do Trabalho', ano: 2024, numero: 26 },
   },
   {

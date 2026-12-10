@@ -195,7 +195,7 @@ export const QUESTOES_PROVA_04: QuestaoTreino[] = [
     textoBaseId: 'tx-prova-c019-t1',
     enunciado: 'Com relação às ideias e aos sentidos do texto CG1A1AAA, julgue os próximos itens.\nInfere-se do texto que, na época da infância do narrador, não havia oferta de serviços básicos de saúde às populações de baixa renda, tal como a do Brás.',
     gabaritoCE: false,
-    comentario: 'Errado. O texto diz que a assistência médica não chegava efetivamente ao Brás fabril, o que indica assistência precária e insuficiente, e não a ausência total de oferta. O próprio relato mostra um pronto-socorro de pediatria em funcionamento, com bebês atendidos em sala própria. O item transforma a dificuldade de acesso em inexistência de serviços.',
+    comentario: 'Errado. O texto diz que a assistência médica não chegava efetivamente ao Brás fabril, o que indica assistência precária e insuficiente, e não a ausência total de oferta. O próprio relato mostra um pronto-socorro de pediatria em funcionamento, com bebês com diarreia e desidratação atendidos em uma sala. O item transforma a dificuldade de acesso em inexistência de serviços.',
     fundamento: 'CF/88, art. 196',
     origem: { banca: 'Cebraspe', orgao: 'Instituto Hospital de Base do Distrito Federal (IHBDF)', cargo: 'Médico – Emergência', ano: 2018, numero: 2 },
   },
