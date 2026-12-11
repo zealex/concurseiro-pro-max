@@ -80,6 +80,11 @@ export const RESUMOS_LIVRO_R02: ResumoTema[] = [
         texto:
           'A banca costuma explorar: (a) o verbo **ter** e **vir** com sujeito no plural e distante do verbo; (b) **viagem** (substantivo) e **viajem** (verbo); (c) a grafia de **ojeriza**, com J; (d) os **dígrafos** ch e sc, que não são sinônimos de x e de ss; (e) monossílabas que a banca trata como oxítonas (café, fé), caso em que a questão deve ser lida com atenção ao critério adotado. Lembre-se de que pronomes oblíquos átonos são ignorados na contagem de sílabas (*dá-lo*, *vê-los*) e que o hiato I e U não recebe acento antes de Z (raiz) nem de NH (rainha).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** as questões de ortografia pedem, quase sempre, a sequência correta de palavras preenchendo lacunas ou a alternativa em que todas as palavras estão bem grafadas. Concentram-se em três frentes: acentuação gráfica (proparoxítonas, hiatos e ditongos após o Acordo de 1990), hífen com prefixos (inter-, super-, hiper-, sub- e outros) e uso dos porquês (por que, porque, por quê, porquê). Também aparecem “a”, “há” e “à”, e “cerca de” e “a cerca de”. Nas questões de acentuação, confira primeiro se a palavra é proparoxítona ou hiato, antes de procurar outra regra.',
+      },
     ],
     fontes: [PESTANA],
     atualizadoEm: HOJE,

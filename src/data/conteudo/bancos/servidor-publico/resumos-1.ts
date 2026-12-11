@@ -70,6 +70,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Não troque as consequências: **sem posse no prazo → ato de provimento tornado sem efeito**; **sem exercício no prazo → exoneração**. E não some os prazos: os 15 dias do exercício contam da **posse**, não da publicação. Outra pegadinha clássica: a **readaptação** não depende de vaga (o servidor atua como excedente), e a **reversão por invalidez** também não.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema é cobrado sobretudo em Cebraspe, com foco em prazos e consequências. Padrões repetidos: posse só na nomeação; 30 dias para posse e 15 para exercício, com a consequência de cada perda (ato sem efeito ou exoneração); readaptação e reversão sem vaga, com servidor excedente; e formas de provimento (reversão, reintegração, recondução, redistribuição) em casos hipotéticos. A banca troca o prazo, o órgão que decide ou o efeito do descumprimento, e cobra a diferença entre o estágio probatório da lei e a estabilidade da Constituição.',
+      },
     ],
     fontes: [F_8112, F_CF, F_D12374],
     atualizadoEm: ATUALIZADO,
@@ -143,6 +148,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas frequentes: a **licença para capacitação é remunerada** e a de **interesses particulares não é**; **licença ao cônjuge não tem prazo** e é sem remuneração; o servidor em **estágio probatório** só pode obter as licenças do art. 81, I a IV (família, cônjuge, serviço militar e atividade política) e os afastamentos dos arts. 94, 95 e 96, além de curso de formação (art. 20, § 4º). Hora extra é **50%**; adicional noturno é **25%**.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca mistura conceitos com pegadinha de natureza jurídica. Padrões: indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) não se incorporam ao vencimento, e vantagens pecuniárias não têm a mesma garantia de irredutibilidade que o vencimento; a ajuda de custo está ligada à mudança de domicílio para nova sede, e não a deslocamentos temporários; e afastamentos para pós-graduação e licenças particulares aparecem em casos com prazos e remuneração trocados. Nas 8 questões de prova analisadas, o tema vem em casos hipotéticos que pedem o conceito correto de vencimento, indenização e licença.',
+      },
     ],
     fontes: [F_8112],
     atualizadoEm: ATUALIZADO,
@@ -215,6 +225,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Memorize as faixas do art. 117: **I a VIII e XIX → advertência**; **IX a XVI → demissão**; **XVII e XVIII → suspensão**. Sindicância só aplica **até 30 dias** de suspensão: acima disso é PAD. E cuidado: abandono exige **mais de 30 dias consecutivos**, enquanto inassiduidade são **60 dias intercalados** em 12 meses.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** é o tema com mais pegadinha de prazo e de hipótese. Padrões: qual inciso do art. 117 gera qual pena (advertência, suspensão ou demissão); PAD obrigatório, com rito sumário restrito a acumulação ilegal, abandono de cargo e inassiduidade habitual; sindicância limitada à suspensão de até 30 dias; absolvição criminal que nega a existência do fato ou a autoria afasta a responsabilidade administrativa; prescrição que volta a correr por inteiro nas hipóteses da Súmula 635 do STJ; e o dever de não cumprir ordem manifestamente ilegal. A banca troca o rito, o prazo e a penalidade, em casos de cargo em comissão e de acumulação.',
       },
     ],
     fontes: [F_8112, F_STJ635],

@@ -83,6 +83,10 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (1) o prazo de **10 dias** do preso conta da **execução da prisão**; (2) a **representação** é retratável **só até o oferecimento** da denúncia; (3) o inquérito é **dispensável**, mas, se existir, acompanha a denúncia; (4) o prazo de decadência conta do conhecimento da **autoria**, não da data do fato.',
       },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 18 questões, em Cebraspe, FUNCAB e outras bancas. A banca cobra o arquivamento do inquérito, que só o juiz decreta a requerimento do Ministério Público, e não de ofício (CPP, art. 28); a ação penal privada subsidiária da pública, cabível em caso de inércia do MP dentro do prazo (art. 29), e que não se autoriza por simples pedido de diligências; a decadência de seis meses da representação, contados da ciência da autoria (art. 38); e o inquérito como procedimento administrativo pré-processual. Desconfie de itens que tratam de arquivamento sem requerimento do MP ou de prazo sem termo inicial.',
+      },
     ],
     fontes: [CPP, CP, DROGAS, JECRIM, ADI_6298, L15438],
     atualizadoEm: ATUALIZADO,
@@ -154,6 +158,10 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (1) após a Lei 13.964/2019, o juiz **não decreta preventiva de ofício**, mas pode **revogá-la** de ofício (art. 316); (2) a temporária **não existe no processo**, só no inquérito; (3) “qualquer do povo **poderá**”, a polícia “**deverá**”; (4) a audiência de custódia é em **24 horas** e, desde 2026, por videoconferência como regra.',
+      },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 4 questões, de FUNCAB 2011 e Cebraspe 2016, 2021 e 2022. O padrão é a fronteira entre as prisões: a preventiva, decretada pelo juiz a requerimento do Ministério Público ou por representação da autoridade policial (art. 311); a temporária, de prazo fixo e cabível para os crimes do rol da Lei 7.960/1989; e a fiança, que a autoridade policial só concede para infração com pena máxima não superior a quatro anos (CPP, art. 322). A banca também cobrou que a audiência de custódia vale para prisão temporária e preventiva, e não só para o flagrante. Confirme sempre a hipótese do art. 302 no flagrante.',
       },
     ],
     fontes: [CPP, L15358, TEMPORARIA, HEDIONDOS, SUMULA_145],
@@ -243,6 +251,10 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (1) **debilidade** permanente é lesão **grave**; **perda ou inutilização** é **gravíssima**; (2) **aceleração de parto** é grave, **aborto** é gravíssima; (3) **confissão não supre** o corpo de delito, mas a **prova testemunhal** supre se os vestígios desapareceram; (4) o assistente técnico atua **depois** do laudo oficial; (5) a fixação é a etapa em que a **descrição no laudo é indispensável**.',
+      },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 14 questões, em boa parte de FUNCAB 2011 e Cebraspe 2022. A banca cobra a classificação das provas: as declarações do ofendido não são testemunho (art. 201), e o indício é a circunstância conhecida e provada que permite concluir outra (art. 239). Cai também o valor do laudo: o juiz não fica adstrito a ele e pode aceitá-lo ou rejeitá-lo, no todo ou em parte (art. 182); e a perícia na falta de perito oficial é feita por duas pessoas idôneas com curso superior (art. 159, § 1º). O silêncio do réu não pode ser interpretado em seu desfavor (art. 186, parágrafo único). Caem ainda a prova ilícita (art. 157) e os meios de obtenção de prova da Lei 12.850/2013, como a colaboração premiada e a ação controlada.',
       },
     ],
     fontes: [CPP, CP],

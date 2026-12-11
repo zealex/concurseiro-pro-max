@@ -48,6 +48,10 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas clássicas: (a) o art. 3º manda **erradicar** a pobreza e a marginalização, mas só **reduzir** as desigualdades sociais e regionais. “Erradicar as desigualdades” está errado. (b) **Valores sociais do trabalho e da livre iniciativa** formam um único fundamento; a livre iniciativa está no art. 1º, IV. (c) O asilo do art. 4º, X, é o **asilo político**. (d) A integração prevista é com a **América Latina**, e não com o Mercosul ou com “as Américas”. (e) “Todo o poder emana do povo” e é exercido por representantes **ou diretamente**; item que diga “exclusivamente por representantes” está errado.',
       },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 10 questões, de bancas variadas. O padrão é copiar incisos dos arts. 1º, 3º e 4º e trocar uma palavra: um objetivo no lugar de um fundamento, ou um princípio das relações internacionais no lugar de um objetivo. Também aparecem itens sobre o preâmbulo, que não tem força normativa segundo o entendimento do STF, e sobre a dignidade da pessoa humana, sempre ao lado dos direitos humanos. Quando a prova cobra a Constituição estadual, ela repete os objetivos prioritários com outras palavras. Confira o artigo antes de confiar na palavra.',
+      },
     ],
     fontes: [CF],
     atualizadoEm: ATUALIZADO,
@@ -109,6 +113,10 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas de remédios e de prisão: (a) só **HC e HD** são gratuitos pela Constituição; (b) a ação popular é do **cidadão**, isto é, do eleitor; pessoa jurídica e estrangeiro não a propõem; (c) o requisito de **um ano de funcionamento** no MS coletivo não se aplica a partido político; (d) o inciso LXVII ainda fala em prisão civil do **depositário infiel**, mas a **Súmula Vinculante 25** do STF diz que essa prisão é ilícita, qualquer que seja a modalidade do depósito. Hoje, só cabe prisão civil do devedor de **alimentos**.',
+      },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 43 questões, a maior do bloco de Constituição. Os temas mais cobrados são a inviolabilidade do domicílio e o sigilo das comunicações, em que a banca troca o horário, o motivo e o tipo de ordem; a reunião, que exige aviso e não autorização; e os remédios constitucionais, com a pergunta de qual ação protege qual direito. Também caem a liberdade religiosa, a proteção de dados pessoais, a imprescritibilidade e a extradição de brasileiros. Quando o item diz que um direito fundamental é absoluto, desconfie: a regra é a restrição, sempre com respeito ao núcleo essencial.',
       },
     ],
     fontes: [CF, SV_25],
@@ -173,6 +181,10 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) Deputado Federal exige 21 anos; Senador, 35. (b) Analfabeto pode votar (facultativo), mas é **inelegível**. (c) No art. 15, só a incapacidade civil **absoluta** suspende direitos políticos, e a condenação criminal precisa ter **transitado em julgado**. (d) O SUS prioriza as atividades **preventivas**, sem prejuízo das assistenciais; não o contrário. (e) Iniciativa privada no SUS é **complementar**, nunca substitutiva. (f) A **EC 141/2026** (publicada em 16/10/2026) mudou o art. 7º, XIII, para 8 horas diárias e **40 horas semanais**, antes 44. A transição está no art. 6º da própria emenda: limite de **42 horas** dois meses após a publicação e de **40 horas** um ano depois desse primeiro marco. O inciso XV passa a prever “repouso semanal remunerado de **2 (dois) dias**, um dos quais preferencialmente aos domingos”, com vigência dois meses após a publicação (art. 10, I). Confira o edital: provas com edital anterior podem cobrar a redação antiga.',
+      },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 23 questões. A banca cobra os direitos sociais do art. 6º e os direitos dos trabalhadores do art. 7º, como aviso prévio e trabalho de menores. Pergunta se os domésticos têm a integralidade dos direitos dos urbanos e rurais: não têm, porque a equiparação é parcial. Nos direitos políticos, cai a impugnação de mandato, cujo prazo é de quinze dias contados da diplomação. Na nacionalidade, aparecem o registro em repartição brasileira e os cargos privativos de brasileiro nato. O mínimo existencial e a reserva do possível também rendem itens. Atenção aos prazos e às exceções: são a maior fonte de erro.',
       },
     ],
     fontes: [CF, EC_131, EC_140, EC_141, LC_141],

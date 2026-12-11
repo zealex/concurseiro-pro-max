@@ -67,6 +67,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (a) a cidade mais antiga é **São Francisco do Sul**, e não Florianópolis; (b) Florianópolis chamava-se **Desterro**, e o nome mudou em **1894** (Revolução Federalista), não na Farroupilha; (c) a primeira colônia alemã foi **São Pedro de Alcântara (1829)**, anterior a Blumenau (1850) e Joinville (1851); (d) a República Juliana foi em **Laguna**, e não em Lages; (e) a capitania foi criada em **1738**, e não em 1853 (essa é a data do Paraná).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas oito questões analisadas, a banca cobra o povoamento (açorianos, sambaquis, colônias alemãs e italianas), os símbolos e as festas populares ligadas à imigração, personagens ligados ao estado (como Anita Garibaldi) e conflitos como o Contestado e a Revolução Federalista. O padrão é trocar a origem do povo, a data do conflito ou o símbolo oficial, e apresentar como “correta” uma afirmação genérica e longa. Antes de marcar, confira o nome exato, a data e quem foi o protagonista.',
+      },
     ],
     fontes: [SC_HISTORIA, SC_CONHECA_CONSTITUICAO, SC_SEF_CAPITAL, SC_UFSC_SILVA_PAES, SC_UFSC_FORTALEZAS, SC_ACORIANOS, SC_JOINVILLE],
     atualizadoEm: ATUALIZADO,
@@ -125,6 +130,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) a **capital (Florianópolis) não é a maior cidade**, pois Joinville é mais populosa; (b) SC é o **menor** estado do Sul em área, mas o **mais denso**; (c) o rio **Uruguai** nasce da junção do **Pelotas** com o **Canoas** e marca a divisa SC–RS; (d) o **Itajaí-Açu** pertence à vertente **atlântica**; (e) símbolos (Constituição Estadual, art. 3º): **bandeira, hino, armas e selo**. A bandeira atual vem da Lei nº 975/1953 e a flor-símbolo é a orquídea **Laelia purpurata**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas sete questões analisadas, a banca cobra a extensão e a posição do estado no Sul, a hidrografia (bacias do Uruguai e do Itajaí), a economia regionalizada (agroindústria do oeste, carvão do sul e a condição sanitária de zona livre de febre aftosa sem vacinação) e dados de mercado de trabalho e exportação com ano específico. O erro mais comum é trocar a bacia de uma região, usar um dado sem o ano ou tomar um número de exportação como permanente. Confira sempre a região e o ano do dado.',
       },
     ],
     fontes: [IBGE_CENSO, IBGE_ESTIMATIVA, IBGE_REGIOES, SC_GEOGRAFIA, SC_ECONOMIA, SC_EPAGRI, SC_CONSTITUICAO, SC_SIMBOLOS],

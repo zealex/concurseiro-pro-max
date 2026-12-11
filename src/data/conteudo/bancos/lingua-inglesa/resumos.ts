@@ -90,6 +90,11 @@ export const RESUMOS: ResumoTema[] = [
           'Na dúvida entre duas, fique com a que está **mais próxima do texto**, não a mais “bonita”.',
         ],
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas provas analisadas, o texto em inglês é de saúde, ciência ou epidemiologia, e as questões vêm em certo/errado (Cebraspe) ou em múltipla escolha. A banca mais explora a **inferência**: o item afirma mais do que o texto diz, por exemplo transformando *suggests* em certeza ou alterando um dado, como quem foi observado. Também volta a **referência pronominal** (*it*, *which*, *her*, *the former*) e a pergunta sobre o que **não** aparece no texto. No item de Cebraspe, o erro costuma ser uma palavra só. Localize o trecho antes de julgar.',
+      },
     ],
     fontes: [NLM, CAMBRIDGE, SWAN],
     atualizadoEm: HOJE,
@@ -171,6 +176,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Contexto manda. *Attend* pode ser “comparecer” (*attend a lecture*) ou “prestar assistência” (*a ward attended by midwives*); *drug* é “medicamento” ou “droga ilícita”; *exquisite pain* é dor **intensa**, não “esquisita”. Em questão de sinônimo, **substitua a alternativa na frase** e veja se o sentido se mantém. E cuidado com *since*: pode ser causa (“já que”) ou tempo (“desde”).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem só seis questões, pouco para um padrão firme. Ainda assim, o vocabulário aparece em contexto, e não como lista de falsos cognatos. A banca cobra o **sinônimo de expressão** (um verbo ou idiom do texto trocado por outro de sentido equivalente), a **classe gramatical** de uma mesma palavra (*rate* ou *browse* como verbo ou substantivo), a **grafia** correta de palavras em lacunas e o sentido de **prefixos** como *un-*. Em itens de verdadeiro ou falso, a pegadinha é a substituição: a palavra parece servir, mas muda o sentido na frase. Teste a troca no próprio texto.',
+      },
     ],
     fontes: [CAMBRIDGE, MERRIAM, OXFORD],
     atualizadoEm: HOJE,
@@ -248,6 +258,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**Would** não é sempre condicional: pode ser futuro do passado (*the theory would only be accepted decades later* = só seria aceita décadas depois) ou hábito passado (*he would visit the ward every morning*). E **present perfect** com *since/for* indica situação que continua: *has been in the ICU since Monday* = ainda está na UTI.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas provas analisadas, a gramática aparece a serviço do sentido. A banca cobra o **conectivo** pelo valor lógico (contraste, consequência ou adição, como *yet*, *thus* e *and*), o **modal** pela função (*should* como sugestão, e não como obrigação) e a **voz passiva** e o **tempo verbal** em frases do próprio texto. Em itens com várias afirmativas (I, II e III), uma delas costuma falhar por detalhe: a regra de plural dos substantivos (*-y* após consoante vira *-ies*; *-is* vira *-es*), o valor de um tempo verbal ou o sentido de um phrasal verb. Localize a frase no texto e identifique a função antes de julgar.',
       },
     ],
     fontes: [SWAN, MURPHY, CAMBRIDGE],

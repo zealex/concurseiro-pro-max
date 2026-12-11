@@ -51,6 +51,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'A Comissão de Ética **não aplica advertência, suspensão nem demissão**: a única pena do Código é a **censura** (XXII). E o Código alcança a vida particular: a embriaguez é vedada **no serviço ou fora dele habitualmente** (XV, n). Detalhe de prova: a lista de deveres do inciso XIV **pula a alínea “k”** (vai de “j” para “l”).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o Decreto 1.171/1994 é a principal fonte de questões de ética, com pegadinhas de ênfase. A única pena que a Comissão de Ética aplica é a censura, e a banca troca essa pena por advertência ou suspensão. A verdade não pode ser omitida ou falseada, mesmo quando contrária aos interesses da própria pessoa. O servidor não decide apenas entre legal e ilegal, justo e injusto, conveniente e inconveniente, mas com base em todos os princípios morais do código. O direito de greve não afasta o dever de zelar pela defesa da vida e da segurança coletiva. Na amostra de dezesseis questões, o código aparece com frequência alta.',
+      },
     ],
     fontes: [F_D1171, F_L8112],
     atualizadoEm: ATUALIZADO,
@@ -157,6 +162,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Conflito **não exige dano ao erário nem vantagem** (art. 4º, § 2º). A **quarentena de 6 meses** (art. 6º, II) alcança os agentes do art. 2º, mas a proibição de usar **informação privilegiada vale a qualquer tempo e para todo agente do Executivo federal** (art. 6º, I, c/c art. 10). O impedimento pode ser dispensado pela CEP ou pela CGU quando verificada a inexistência de conflito ou sua irrelevância (art. 8º, VI).',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a Lei 12.813/2013 é cobrada no que configura conflito e no que não configura. A pegadinha mais frequente é exigir dano ao erário ou vantagem recebida, quando a lei caracteriza o conflito pelo confronto entre interesse público e privado, sem exigir dano. Também cai o alcance: quem se submete integralmente à lei (art. 2º) e o que se estende a todos os agentes do Executivo federal (art. 10), além da divisão de competências entre a CEP e a CGU. Aparecem ainda a quarentena do art. 6º, II, e a declaração anual do art. 9º, I. Como a amostra tem apenas três questões de prova, o tema aparece pouco nas provas analisadas.',
       },
     ],
     fontes: [F_L12813],

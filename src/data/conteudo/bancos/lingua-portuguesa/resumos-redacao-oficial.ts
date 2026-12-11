@@ -86,6 +86,11 @@ export const RESUMOS_REDACAO_OFICIAL: ResumoTema[] = [
         texto:
           '**Decreto nº 9.758/2019**: na administração pública federal, o único pronome de tratamento na comunicação com agentes públicos federais é “senhor” (flexionado em gênero e número), e ficam vedadas Vossa Excelência/Excelentíssimo, Vossa Senhoria, Vossa Magnificência, doutor, ilustre/ilustríssimo, digno/digníssimo e respeitável; no endereçamento, omitem-se pronome e nome do agente, salvo exceções. O decreto não se aplica às comunicações com autoridades estrangeiras e organismos internacionais, nem às com agentes de outros Poderes, Ministério Público, Defensoria, Tribunais de Contas e outros entes federativos quando estes exigirem tratamento especial previsto em norma própria. As provas continuam cobrando o **Manual de 2018**: quando o enunciado citar o Manual, responda pelo Manual. Pegadinhas clássicas: “Excelentíssimo” para Ministro (errado), fecho “Atenciosamente” ao Presidente (errado), “A Sua Senhoria o Senhor” (errado), crase em “À Sua Excelência” (errado) e data “01 de Fevereiro” (errado).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra é quase toda de Cebraspe, e boa parte dos itens usa as Normas de Padronização de Documentos da Universidade de Brasília, e não o Manual da Presidência. Confira sempre qual norma o enunciado indica, porque vocativo, fecho e tratamento variam entre elas. Os temas recorrentes são o vocativo da autoridade, o fecho (cujas regras variam conforme a hierarquia), o uso de verbos na primeira pessoa e o emprego de “Sua” ou “Vossa Excelência” no corpo do texto. Também caem as características da linguagem oficial: a informalidade não faz parte delas.',
+      },
     ],
     fontes: [MANUAL, DECRETO_9758],
     atualizadoEm: HOJE,

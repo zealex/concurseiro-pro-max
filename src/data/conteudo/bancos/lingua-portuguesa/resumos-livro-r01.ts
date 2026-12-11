@@ -72,6 +72,11 @@ export const RESUMOS_LIVRO_R01: ResumoTema[] = [
         texto:
           '**Ortoépia e prosódia**: ortoépia é a pronúncia correta dos sons; prosódia trata da posição correta da sílaba tônica. Desviar a tônica é a **silabada**: fósforo se fala FÓS-fo-ro (não fos-FO-ro), ônibus se fala ÔNI-bus e lâmpada se fala LÂM-pa-da.\n\n**Nasal não é consoante**: em campo, o m não forma encontro consonantal com o p; ele só marca a nasalização da vogal anterior.\n\n**Acordo Ortográfico de 1990** (em vigor no Brasil desde 2009): o trema foi abolido, exceto em nomes próprios estrangeiros e seus derivados (Müller, mülleriano). Também não se acentuam mais os ditongos abertos ei e oi em paroxítonas: assembleia, jiboia, heroico.\n\n**Ditongos finais**: palavras como cárie e área são lidas como paroxítonas com ditongo crescente (cá-rie, á-rea), e não como proparoxítonas com hiato. É a leitura que a banca costuma usar.\n\n**Divergências**: a classificação do L em fim de sílaba (sal, mal) como semivogal e o timbre aberto ou fechado de e e o dividem gramáticos. A banca costuma cobrar esses pontos pouco e não os trata como regra geral. Em boa parte do Brasil, o e e o o finais soam como i e u (pente, povo), mas isso é pronúncia, não grafia.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra é pequena (nove questões), mas as cobranças se repetem: classificação quanto à sílaba tônica (oxítona, paroxítona, proparoxítona), contagem de fonemas de uma palavra, diferença entre letra e fonema e identificação de dígrafos. Em bancas como FAU, Fundatec e FEPESE, o enunciado costuma pedir a palavra que não apresenta determinado fenômeno, e a resposta é a única que foge do padrão. Na dúvida, pronuncie a palavra devagar, separe os sons e só depois conte as letras.',
+      },
     ],
     fontes: [PESTANA],
     atualizadoEm: HOJE,

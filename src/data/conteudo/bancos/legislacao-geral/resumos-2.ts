@@ -79,6 +79,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (a) o art. 2º-A da Lei 7.716 fala em raça, cor, etnia ou **procedência nacional** — **religião não está nele**; a injúria religiosa continua no **CP, art. 140, § 3º**; (b) população negra = **pretos e pardos**, por **autodeclaração**; (c) a perda do cargo pela Lei 7.716 **não é automática**; (d) racismo é **inafiançável e imprescritível** (CF, art. 5º, XLII), ao passo que a tortura é inafiançável e insuscetível de graça ou anistia, mas **não** imprescritível.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas provas analisadas, o Estatuto da Igualdade Racial cai quase sempre pelo art. 1º. A banca cobra as definições de discriminação racial, de desigualdade racial e de ações afirmativas, e a pegadinha é trocar um elemento da definição, como a finalidade da distinção ou o tipo de origem. Também cai a Política Nacional de Saúde Integral da População Negra e a valorização da herança cultural nos meios de comunicação. Na parte penal, a banca confunde a injúria racial da Lei 7.716 com a injúria comum do Código Penal. Estatutos estaduais de igualdade racial têm texto próprio: confira a lei citada no enunciado. Não confunda com a Lei 12.990/2014, que trata da reserva de vagas em concursos federais.',
+      },
     ],
     fontes: [LEI_12288, LEI_7716, LEI_14532, CP, CF],
     atualizadoEm: ATUALIZADO,
@@ -137,6 +142,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) o impedimento é de **longo prazo**, e a deficiência surge da **interação com barreiras**; (b) a avaliação é **biopsicossocial** e por **equipe multiprofissional** — item que diga “exclusivamente médica” está errado; (c) a notificação do art. 26 vai à **autoridade policial e ao MP**, além dos Conselhos — diferente do Estatuto da Pessoa Idosa, em que a notificação vai à autoridade sanitária; (d) a curatela é **medida extraordinária**, dura o menor tempo possível e não alcança o voto, o casamento e a saúde; (e) na emergência, vale o **protocolo médico** (art. 9º, § 2º).',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas provas analisadas, a LBI é cobrada com frequência, quase sempre pelo texto literal. Os padrões: (1) a pessoa com deficiência não é obrigada a usufruir de benefício de ação afirmativa; (2) a banca atribui a uma das partes, poder público ou instituição privada, obrigações que a lei não prevê da mesma forma para ela, como a oferta de educação bilíngue; (3) a tipologia de barreiras (arquitetônica, urbanística, de transporte, de comunicação, atitudinal e tecnológica), com a troca do nome do tipo; (4) a avaliação da deficiência, que é biopsicossocial; (5) a incapacidade absoluta, que a LBI restringiu aos menores de 16 anos. Em provas com foco em acessibilidade, cobram-se também as Leis 10.048/2000 e 10.098/2000.',
       },
     ],
     fontes: [LEI_13146],
@@ -253,6 +263,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) a DUDH é **resolução da Assembleia Geral**, de **1948**, e não tratado; (b) o Pacto é de **1969**, mas foi promulgado no Brasil em **1992**; (c) o indivíduo **não** acessa diretamente a Corte; peticiona à **Comissão**; (d) Comissão e Corte têm **7** membros cada; (e) a única prisão civil admitida é a do **devedor de alimentos** (Pacto, art. 7.7; SV 25); (f) a pena de morte não se aplica a quem tinha menos de 18 anos **ou mais de 70** na data do delito, nem à mulher grávida.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas provas analisadas, o tema cai com frequência, em dois focos: a Convenção Americana (Pacto de São José) e a DUDH. Na Convenção, a banca testa a violação de direitos em casos concretos, como a busca domiciliar sem mandado, que fere a privacidade (art. 11), e temas como a pena de morte, a composição da Comissão e da Corte Interamericanas e o status do Pacto no direito brasileiro. Na DUDH, a pegadinha é tratar a declaração como tratado com força vinculante, quando ela é uma resolução da Assembleia Geral. Em itens de certo ou errado, a banca também usa as Regras Mínimas para o Tratamento de Reclusos, com o texto literal.',
       },
     ],
     fontes: [DUDH, DEC_678, DEC_4463, SV_25, CNJ_213, CF],

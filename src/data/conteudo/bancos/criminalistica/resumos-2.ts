@@ -129,6 +129,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (a) **arco** não tem delta; **verticilo** tem dois. (b) Presilha **interna** tem o delta à **direita** do observador; presilha **externa**, à **esquerda**. (c) Polegar recebe letra (A, I, E, V), os demais dedos recebem número (1 a 4). (d) A variabilidade vale até para **gêmeos univitelinos**, que têm o mesmo perfil de DNA nuclear. (e) Ninidrina, DFO e nitrato de prata são reveladores de superfícies **porosas**; o cianoacrilato, de **não porosas**. Cuidado com “exclusivamente”: pós e iodo constam do POP para os dois tipos. (f) O civilmente identificado só é identificado criminalmente nos casos da lei.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem seis questões, e o tema é cobrado em detalhe. Vucetich aparece pela posição do **delta** (à direita ou à esquerda do observador), que a banca inverte para testar o item. Também cai **dado numérico**, como a altura das projeções papilares em micra, e um número fixo de pontos coincidentes apresentado como exigência. Há perguntas sobre **alterações** do desenho, como as linhas albodatiloscópicas, e sobre a **perenidade** das impressões, inclusive a recuperação de impressões deixadas anos antes. Decore o lado do delta e os números antes da prova.',
+      },
     ],
     fontes: [L12037, POP_PAPILO, VELHO],
     atualizadoEm: ATUALIZADO,
@@ -194,6 +199,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) mtDNA vem da **mãe** e o Y vem do **pai**, e nenhum dos dois individualiza. (b) **Gêmeos univitelinos** têm o mesmo perfil STR, mas impressões digitais diferentes. (c) O banco **não pode** revelar traços somáticos ou comportamentais, exceto o **gênero**. (d) **Redação vigente da LEP:** desde a Lei 15.295/2025 (em vigor desde janeiro de 2026), o critério do art. 9º-A é a **reclusão em regime inicial fechado**. A redação anterior falava em crime doloso com violência grave contra a pessoa, crime contra a vida, contra a liberdade sexual ou sexual contra vulnerável, e material antigo ainda traz esse texto. O § 5º hoje veda só a **fenotipagem genética**. (e) Recusa do condenado é **falta grave**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem dez questões, a maior do bloco. O foco é **biologia molecular**: PCR (primers, polimerases e a ordem das etapas), polimorfismo, divisão celular e quantidade de DNA. Também cai a **herança** do DNA mitocondrial (materna) e do cromossomo Y (paterna), em itens de afirmativas com V ou F. Em genética, a banca inclui a **investigação de paternidade** com pai falecido, em que se genotipam parentes. Há ainda itens de **exceção** e de incorreta, como o que trata de provas genéticas sanguíneas. A lei do banco de perfis quase não aparece na amostra. Estude as etapas da PCR com a função de cada uma.',
       },
     ],
     fontes: [L12037, LEP, L15295, D7950, POP_GENETICA, VELHO],

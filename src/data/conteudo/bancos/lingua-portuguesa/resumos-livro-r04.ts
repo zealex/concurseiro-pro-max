@@ -87,6 +87,11 @@ export const RESUMOS_LIVRO_R04: ResumoTema[] = [
         texto:
           '**Hífen com prefixos** (Acordo Ortográfico de 1990, em vigor no Brasil desde 2009). O hífen é usado antes de h (anti-higiênico) e quando a letra final do prefixo se repete no início da palavra seguinte (inter-regional). Fora desses casos, o prefixo se une à palavra, como em extraoficial e autoescola. Compostos formados por palavras, como bem-vindo, mantêm o hífen. Na mesma linha, bem-me-quer leva hífen, mas malmequer não.\n\n**Classe pelo contexto.** A forma não define a classe. Em “o jantar estava pronto”, jantar é substantivo; em “vamos jantar cedo”, é verbo. Classifique pela função que a palavra exerce no enunciado.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra mistura a classificação de palavras em contexto (o “que”, o “muito”, o “principal”) com a análise dos processos de formação. Nas questões de classe, o enunciado destaca uma palavra e pede sua classe, ou pergunta qual par de palavras tem disposição de classes diferente das demais. Nas questões de formação, a banca troca o nome do processo (derivação prefixal, sufixal, regressiva, parassintética, composição por justaposição ou aglutinação). A confusão mais comum é entre derivação prefixal e parassintética: a parassintética exige que prefixo e sufixo entrem juntos, sem que a palavra exista com apenas um deles.',
+      },
     ],
     fontes: [PESTANA],
     atualizadoEm: HOJE,

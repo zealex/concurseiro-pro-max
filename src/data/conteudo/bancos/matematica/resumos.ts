@@ -73,6 +73,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Pegadinhas de fração e decimal: **2/5 + 1/3 não é 3/8** (nunca some numeradores e denominadores); **dividir por 0,5 é multiplicar por 2**; e, em “múltiplos de 4 **ou** de 6”, desconte os que são múltiplos dos dois (os múltiplos de 12), senão eles são contados duas vezes.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece quase sempre como conta dentro de um problema, quase nunca como teoria pura. Três padrões se repetem: (1) **potências de mesma base** em expressões longas, que se resolvem colocando a potência comum em evidência, sem calcular cada valor; (2) **MMC em ciclos** (máquinas, doses, intervalos de 8, 12 e 18 minutos) e **MDC em divisões sem sobra**; (3) **divisibilidade** pela soma dos algarismos, usada para testar ou montar números e senhas. Também cai a soma de dízimas periódicas e a contagem de quadrados perfeitos entre dois limites. A banca costuma pedir o resultado em outra unidade (dias, semanas, minutos) da que aparece no enunciado.',
+      },
     ],
     fontes: [IEZZI, DANTE],
     atualizadoEm: ATUALIZADO,
@@ -131,6 +136,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Na divisão **inversamente** proporcional, quem tem **mais** faltas (ou mais dias de atraso) recebe **menos**. Se a sua conta deu o contrário, você dividiu em proporção direta. Em escala de **área**, eleve a escala ao quadrado: 1:500 vira 1:250.000.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca cobra sobretudo **divisão proporcional** e **razões encadeadas**. Em divisões, cada parte é (total ÷ soma dos pesos) × peso, e os pesos vêm às vezes como frações (2 : 5/2 : 7/2), o que exige multiplicar tudo por um mesmo número antes de comparar. Razões encadeadas (A : B e B : C) pedem que se iguale a grandeza comum, como em urnas com bolas de três cores. Outro padrão é a **incidência por habitantes**, em que a conta usa uma proporção e pede a taxa "a cada 10.000 habitantes". Pegadinha recorrente: o enunciado acrescenta um desconto ou uma parcela a apenas uma das partes, e a resposta pede só a parte alterada.',
+      },
     ],
     fontes: [IEZZI, DANTE],
     atualizadoEm: ATUALIZADO,
@@ -182,6 +192,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Horas decimais não são minutos: **6,4 h = 6 h 24 min** (0,4 × 60), e não 6 h 40 min. E desconfie de resultados absurdos: com mais trabalhadores, o prazo tem de **diminuir**; o tempo de duas máquinas juntas é sempre **menor** que o da mais rápida.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece quase sempre como **regra de três composta**, com três ou quatro grandezas (pessoas, horas por dia, dias, quantidade de serviço). A questão típica pede o tempo ou o número de trabalhadores necessários depois de uma mudança, e a dificuldade está em classificar cada grandeza como direta ou inversa **em relação à grandeza pedida**. Também aparecem conversões de tempo no meio do cálculo (6,4 h não são 6 h e 4 min) e respostas em dias, horas e minutos. Pegadinha frequente: o enunciado muda duas grandezas ao mesmo tempo, e só quem monta a relação completa acerta.',
+      },
     ],
     fontes: [IEZZI, DANTE],
     atualizadoEm: ATUALIZADO,
@@ -232,6 +247,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Três pegadinhas campeãs: (1) **somar percentuais sucessivos**; (2) calcular o preço original **aplicando o percentual ao contrário** sobre o valor final (o certo é dividir pelo fator); (3) confundir **pontos percentuais** com percentual: uma taxa que vai de 10% para 12% sobe 2 pontos percentuais, o que representa um aumento de 20% sobre a taxa inicial (2 ÷ 10).',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** porcentagem é o tema com mais questões entre os analisados, e as pegadinhas se repetem. A primeira é a **base**: um desconto ou aumento incide sobre o valor anterior, não sobre o original, por isso dois descontos sucessivos não se somam. A segunda é a diferença entre **ponto percentual** e **percentual**: uma taxa que passa de 10% para 12% subiu 2 pontos, ou 20%. A terceira é o **fator multiplicativo** (0,85 × 0,95 = 0,8075, por exemplo) em descontos encadeados, em INSS e imposto de renda incidentes sobre o restante e em diluições. Em diluição, a quantidade de soluto não muda: o volume total é que cresce.',
       },
     ],
     fontes: [IEZZI, DANTE],
@@ -288,6 +308,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Erros que a banca espera: dar o **montante** quando se pedem os **juros** (ou o contrário); usar taxa anual com prazo em meses; calcular a taxa do parcelamento sobre o **preço total**, e não sobre o **saldo financiado**; usar juros simples onde o enunciado diz “compostos”.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece pouco nas provas analisadas, então a amostra é pequena. O padrão é claro: conversão de taxa entre períodos (ao trimestre para ao ano, ao ano para ao mês) pela **taxa proporcional**, que é a regra dos juros simples, e a comparação entre os regimes simples e composto no mesmo prazo. Também cai o montante em poucos meses, o cartão pago com atraso e a comparação de duas aplicações simultâneas, em que se pede o tempo em que o montante de uma supera o da outra. Pegadinha recorrente: taxa e prazo precisam estar na mesma unidade antes de qualquer conta.',
+      },
     ],
     fontes: [IEZZI, DANTE, 'ASSAF NETO, A. Matemática Financeira e suas Aplicações. São Paulo: Atlas — referência geral.'],
     atualizadoEm: ATUALIZADO,
@@ -338,6 +363,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Na inequação, **truncar** é o erro clássico: se n > 5,33, a resposta é 6, e não 5. E, depois de resolver, **volte à pergunta**: a banca costuma colocar entre as alternativas o valor da outra incógnita.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** equações e sistemas são o tema com mais questões contextualizadas. Em geral, o enunciado traz dois dados (preços, idades, quantidades de notas, sobras de dinheiro) e a questão pede uma soma, uma diferença ou um valor isolado. O primeiro passo é nomear as incógnitas e o segundo é montar o sistema. Na equação do 2º grau, as perguntas mais comuns são sobre o **discriminante** (há raízes reais?) e sobre a **soma e o produto** das raízes, sem resolver a equação. Pegadinha frequente: a questão pede a soma de duas grandezas, e o candidato resolve apenas uma delas. Também cai idade com "daqui a X anos", em que o acréscimo vale para cada pessoa.',
       },
     ],
     fontes: [IEZZI, DANTE],
@@ -391,6 +421,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '“Quantidade que dá lucro máximo” é **xᵥ**; “lucro máximo” é **yᵥ**. No decaimento exponencial, não divida a quantidade pelo número de meias-vidas (isso seria queda linear). E **log (a + b) não é log a + log b**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece em contexto econômico ou de produção, e a amostra é pequena (seis questões). O padrão mais cobrado é a **função quadrática de lucro ou de produção**: a questão pede a quantidade que maximiza o resultado e exige o x do vértice, x = −b/(2a), e depois o valor máximo, sem confundir os dois. Em funções de custo e receita, o lucro vem da diferença entre elas, e a banca costuma dar a função já montada. Na função afim, pede-se o valor de f(x) para um x dado e a raiz. Logaritmos aparecem em contas simples de base 2 (log₂ 32 = 5). Pegadinha: confundir o valor máximo da função com a coordenada x onde ele ocorre.',
       },
     ],
     fontes: [IEZZI, DANTE],
@@ -450,6 +485,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Em área, cada degrau vale **100**; em volume, **1.000**: 1 m² = 10.000 cm², e não 100 cm². E cuidado com **mg × mcg** e com **g × mg**: um erro de unidade aqui multiplica o resultado por mil.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece como conversão de unidades dentro de problemas do cotidiano. Os padrões são: comparar alturas ou distâncias em unidades misturadas (cm, m, mm, km) antes de somar ou ordenar; converter volume (1 m³ = 1.000 L) e cálculos de produção em barris; e subtrair horários em horas e minutos, cruzando a meia-noite. A banca usa também calendário, com o intervalo entre duas datas em dias e o dia da semana resultante, o que exige contar dias de meses diferentes. Pegadinha: a pergunta pede a resposta em uma unidade e a alternativa vem em outra, como mililitros quando o cálculo deu litros.',
       },
     ],
     fontes: [IEZZI, DANTE, 'INMETRO. Sistema Internacional de Unidades (SI) — tradução da brochura do BIPM.'],
@@ -525,6 +565,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Confira se o enunciado deu **raio ou diâmetro**; não confunda **perímetro** (m) com **área** (m²); e, ao final de um volume em m³, multiplique por 1.000 para ter litros. Na hipotenusa, não se esqueça de **extrair a raiz**.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** geometria é o tema com mais questões de prova entre os analisados, e cobra fórmula com conversão de unidades. Os padrões são: **volume** de prisma, cilindro e cone, com metros, decímetros e centímetros misturados; **plano cartesiano**, em que se usa a distância entre dois pontos e o ponto médio para achar um ponto equidistante; **ângulos** em figuras e nos ponteiros do relógio; e **escala de figuras**, em que medidas lineares multiplicadas por k fazem a área ser multiplicada por k² e o volume por k³. Pegadinha típica: dobrar o raio e a altura do cilindro não dobra o volume, multiplica-o por 8.',
+      },
     ],
     fontes: [IEZZI, DANTE],
     atualizadoEm: ATUALIZADO,
@@ -567,6 +612,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'O expoente e o multiplicador do termo geral são **n − 1**, e não n. Leia se a pergunta quer **um termo** (“no 8º dia”) ou **a soma** (“até o 8º dia”, “ao todo”). Para contar termos de uma PA: **(último − primeiro) ÷ r + 1**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** progressões aparecem em dois formatos. O primeiro é o **cálculo direto** de termo geral (a_n = a₁ + (n − 1) · r) e de soma, por exemplo "quantos termos há entre 105 e 497 com razão 7". O segundo é a **sequência de padrão**, em que a questão dá alguns termos e pede o próximo ou um termo distante, às vezes com diferenças que formam outra sequência. Em PA, pegadinha comum é contar termos sem somar 1 ao final da subtração. Em PG, a soma dos primeiros termos sai da fórmula com a razão. Termos equidistantes dos extremos somam o mesmo valor em uma PA, o que resolve a questão sem calcular cada termo.',
       },
     ],
     fontes: [IEZZI, DANTE],
@@ -626,6 +676,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Nunca calcule a mediana **sem ordenar** os dados. Na média ponderada, divida pela **soma dos pesos**. Em tabela de frequência, a média é Σ(valor × frequência) ÷ total, e não a média dos valores da primeira coluna.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** estatística é cobrada como cálculo sobre um conjunto de dados, quase sempre com um valor desconhecido. Os padrões são: **média com dado trocado ou faltando**, em que a soma muda pela diferença entre o valor antigo e o novo; **mediana** com x e y incógnitos, que depende da ordem dos dados e de a mediana ser um número natural; **média ponderada** (notas com peso por bimestre ou índices com pesos 4, 3 e 3); e **dados em tabela de frequência**, em que a questão pede média ou moda sem listar os valores. Pegadinha: esquecer que a mediana de um número par de dados é a média dos dois valores centrais.',
+      },
     ],
     fontes: [IEZZI, DANTE, 'IBGE. Normas de apresentação tabular. 3. ed. Rio de Janeiro: IBGE, 1993.'],
     atualizadoEm: ATUALIZADO,
@@ -667,6 +722,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Em sorteio **sem reposição**, o denominador diminui a cada retirada (3/12 × 2/11). Não troque P(A | B) por P(B | A). E, se a soma das opções aparecer nas alternativas (4 + 3 + 2), lembre que escolhas sucessivas se **multiplicam**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** é o tema com mais questões entre os analisados, e a maior parte pede identificar **o tipo de contagem** antes de calcular. Os padrões são: **comissão e cargos** (cargos distintos pedem arranjo; grupo sem cargo pede combinação); **anagramas com restrição** (letras que não podem ficar juntas: total menos os casos em que ficam juntas); **mesa circular** (fixa-se uma pessoa e permutam-se as demais, (n − 1)!); e **probabilidade sem reposição**, em urna ou em grupo, em que o denominador diminui a cada retirada. Em "pelo menos um", a conta mais rápida é 1 menos a probabilidade de nenhum. Cebraspe também cobra tabelas de dupla entrada com porcentagens.',
       },
     ],
     fontes: [IEZZI, DANTE],
@@ -732,6 +792,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: usar a fórmula de **micro** quando o equipo é de **macro** (o resultado sai 3 vezes maior); dividir o peso pela altura **sem elevar ao quadrado**; esquecer de converter **g em mg** (fator 1.000) ou **minutos em horas** (fator 60) antes da conta.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece pouco nas provas analisadas (cinco questões), então a amostra é pequena. O padrão cobrado é de **regra de três com unidades**: volume de solução por peso e por hora (mL/kg/h), gotas por quilo a cada 6 horas durante vários dias, e percentual de princípio ativo em um volume prescrito. A pegadinha é converter os dias em horas e as gotas em mililitros antes de multiplicar, e não confundir o peso do paciente com a dose total. O conteúdo serve para treinar a conta, e não substitui o protocolo clínico.',
       },
     ],
     fontes: [

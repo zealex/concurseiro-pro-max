@@ -67,6 +67,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas: (a) quem providencia a preservação até a chegada dos peritos é a **autoridade policial** (art. 6º, I), e a apreensão de objetos só ocorre **depois** da liberação pelos peritos (art. 6º, II). (b) Local **inidôneo** não dispensa a perícia. (c) O mediato tem continuidade geográfica com o imediato; o relacionado não tem. (d) Na fixação, a descrição no laudo é indispensável; foto, filmagem e croqui são ilustrativos. (e) Locard é o princípio da **troca**; “indistinguíveis, mas nunca idênticos” é o da **individualidade**. (f) Entrar em local isolado ou remover vestígio antes da liberação pelo perito é **fraude processual** (art. 158-C, § 2º).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem só três questões, então o padrão é fraco. O tema aparece em **situação hipotética**: uma equipe policial é a primeira a chegar a um homicídio, com cadáver e vestígios ainda no local, e o item avalia aspectos da preservação e da atuação dos peritos. Também cai a **perinecroscopia**, em formato de exceção: pede-se o elemento que **não** faz parte da documentação pericial. Nos dois formatos, a banca testa quem faz o quê entre polícia e perícia, e o que o CPP atribui a cada um. Separe as competências antes de responder.',
+      },
     ],
     fontes: [CPP, POP_LOCAL, VELHO],
     atualizadoEm: ATUALIZADO,
@@ -127,6 +132,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) a cadeia vai do **reconhecimento até o descarte**, e não “da coleta até o laudo”. (b) A coleta é **preferencialmente**, e não exclusivamente, por perito oficial. (c) **Isolamento** é evitar alteração; **fixação** é descrever e registrar a posição; **coleta** é recolher. (d) O acondicionamento é **individualizado**. (e) **Recebimento** é ato formal de transferência da posse; **processamento** é o exame em si. (f) O descarte exige autorização judicial **quando pertinente**, e não sempre. (g) A central de custódia se vincula ao órgão central de **perícia**, e não à delegacia. (h) Indício é raciocínio **indutivo** a partir de circunstância provada (art. 239).',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem quatro questões, o que é pouco. Aparecem três assuntos: a **química forense** de líquidos e manchas (reações de revelação, como a do luminol), a **análise de padrões de manchas de sangue**, com correlação entre morfologia e mecanismo de produção, e a **coleta** de vestígios em local de crime. Neste último, a distorção vista na amostra é trocar *preferencialmente* por *obrigatoriamente*, como no art. 158-C do CPP. O cenário de primeira equipe em homicídio também volta, ligando preservação e cadeia de custódia. Além da regra legal, cobra-se o que o achado pericial indica.',
       },
     ],
     fontes: [CPP, POP_LOCAL, VELHO],

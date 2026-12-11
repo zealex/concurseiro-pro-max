@@ -80,6 +80,11 @@ export const RESUMOS_LIVRO_R13: ResumoTema[] = [
         texto:
           'Armadilhas de sentido: “casa” no sentido de lar não recebe crase (“voltei a casa cedo”), salvo se vier especificada (“voltei à casa da minha avó”). “Terra”, em oposição a bordo, também não recebe crase (“os marinheiros retornaram a terra”), mas, se especificada (“à terra natal”), recebe. A palavra “mulher” ou “criança” precedida de “a” pode ser genérica (sem crase) ou definida (com crase): “Ele se refere a estudante em geral” (sem crase) x “Ele se refere à estudante da turma B” (com crase).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a crase é cobrada em itens que pedem a inserção ou a retirada do acento grave e em alternativas que trocam a preposição. As cobranças mais frequentes são a crase diante de locução feminina (à frente, à procura de), antes de horas quando a preposição “a” é exigida, a facultatividade antes de pronome possessivo feminino e em “até à” ou “até a”, e a ausência de crase diante de verbo e de palavra masculina. Em muitas questões, o item está errado porque a preposição “para” não pede “a”: “para as 19h”, por exemplo, não recebe crase.',
+      },
     ],
     fontes: [PESTANA_C30],
     atualizadoEm: HOJE,
@@ -224,6 +229,11 @@ export const RESUMOS_LIVRO_R13: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Cuidados com o “como”: “como se” (com verbo no imperfeito do subjuntivo) costuma indicar comparação hipotética, como em “Falou como se soubesse tudo”. Entre causal e comparativa, o teste da substituição decide: se a troca por “porque” soar bem, é causal; se a troca por “assim como” soar bem, é comparativa. Em “como” de início de oração, a banca costuma explorar a confusão entre causal e conformativa. E não confunda o “como” interrogativo de modo (“Como resolver?”) com a conjunção causal: são classes diferentes.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca cobra a classificação de “que”, “se” e “como” em trechos longos, com itens de Cebraspe que propõem supressão ou deslocamento do termo. Para o “se”, a questão típica é decidir se é apassivador (o verbo concorda com o sujeito paciente) ou índice de indeterminação do sujeito (o verbo fica na terceira pessoa do singular, sem sujeito), e se é pronome reflexivo. Para o “que”, a substituição por “o qual” separa o relativo da conjunção integrante. Para o “como”, o valor muda entre causal, comparativo e conformativo. Antes de marcar, faça a substituição e observe se o sentido e a correção se mantêm.',
       },
     ],
     fontes: [PESTANA_C31],

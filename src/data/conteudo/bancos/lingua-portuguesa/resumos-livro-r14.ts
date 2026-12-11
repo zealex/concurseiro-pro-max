@@ -82,6 +82,11 @@ export const RESUMOS_LIVRO_R14: ResumoTema[] = [
           'Descarte o que extrapola o texto, seja um dado externo, seja a sua opinião sobre o assunto.',
         ],
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** quase metade da amostra vem de questões de Certo ou Errado da Cebraspe (140 de 300), sobre textos longos. Os itens que a banca mais usa para errar são os que parecem fiéis ao texto, mas exageram: generalizam um caso isolado, transformam uma possibilidade em certeza, invertem causa e consequência ou acrescentam informação que o texto não dá. Alguns itens corretos são justamente os que parafraseiam uma passagem com precisão. Antes de marcar, localize o trecho que sustenta a afirmação; se ele não existir, o item costuma estar errado.',
+      },
     ],
     fontes: [PESTANA_33, PESTANA_34],
     atualizadoEm: HOJE,
@@ -152,6 +157,11 @@ export const RESUMOS_LIVRO_R14: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Três confusões que a banca explora. (1) Narrar não é argumentar: um relato com uma opinião do narrador continua narrativo, e um texto de opinião que conta um caso como exemplo continua argumentativo. Uma crônica pode narrar ou argumentar, porque gênero não define tipo. (2) O injuntivo prescreve conduta, como a lei e a receita. Prever acontecimentos é função do texto preditivo (horóscopo, prognóstico), que não entra entre os cinco tipos clássicos. (3) O narrador de primeira pessoa participa da história e só conhece o que vive ou testemunha; o de terceira pessoa está fora da história e pode ser onisciente, isto é, conhecer os pensamentos das personagens.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca cobra a identificação do tipo predominante em trechos de crônicas, romances e artigos, com frequência em itens que dizem que o texto é “exclusivamente” ou “predominantemente” de um tipo. Quase todo texto combina tipos, então a palavra “exclusivamente” costuma ser o erro. Em questões FGV, o enunciado pede o modo de organização de um trecho de romance, e a resposta depende das marcas verbais e adjetivas. Observe o verbo: pretérito e ações sucessivas indicam narração; adjetivos, verbos de estado e enumeração de características indicam descrição.',
       },
     ],
     fontes: [PESTANA_34],

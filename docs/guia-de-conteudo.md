@@ -70,6 +70,8 @@ Cada tema não misto tem **um** `ResumoTema`. Os temas mistos `portugues`, `rlm`
 - `fontes`: fontes reais e verificáveis (seção 8). Lei sempre com o link do Planalto.
 - `atualizadoEm`: data `AAAA-MM-DD` de quando o conteúdo foi conferido.
 - Tabelas: toda linha tem o mesmo número de células que `colunas`.
+- **Bloco "Como cai nas provas"** (último bloco, `atencao`): resume os padrões de cobrança observados nas questões reais do tema, com as pegadinhas que se repetem. Não copia enunciado nem cita número de questão. Os resumos novos de tema de prova levam esse bloco também.
+- Resumos novos para temas que só existem nas provas (ex.: história de um estado fora do Sul) usam fontes oficiais (IBGE, governo estadual) e só fatos estáveis.
 
 ## 4. Questões (autorais e de prova)
 
@@ -116,6 +118,7 @@ O C/E aparece nas disciplinas que caem no Perito Médico Federal (Cebraspe).
 ### 4.4 Português: textos-base
 
 - Cada texto tem de 300 a 1.500 caracteres e ganha de 3 a 5 questões de interpretação, sentido, coesão, reescrita e pontuação.
+- **Exceção:** os textos de `textos-prova.ts` são as passagens literais das provas reais. Têm autoria e fonte do caderno e `dominioPublico: false`, e não seguem o critério acima. O risco de direito autoral está em `docs/provas-status.md`.
 - Os textos são **próprios** (`autoria: 'Texto elaborado para o Concurseiro Pro Max'`, `dominioPublico: false`) ou de **domínio público**. Domínio público significa autor brasileiro morto há mais de 70 anos (Lei 9.610/98, art. 41): Machado de Assis, Lima Barreto, Euclides da Cunha, Aluísio Azevedo, Raul Pompeia, João do Rio, Olavo Bilac, Monteiro Lobato, Mário de Andrade. Nesse caso, cite obra e ano.
 - Nunca use notícia, crônica ou artigo de jornal recente: há direito autoral.
 - Temas de texto bons para o público: saúde pública, trabalho, cidade, ciência, ética, cotidiano do SUS.
@@ -127,9 +130,16 @@ O C/E aparece nas disciplinas que caem no Perito Médico Federal (Cebraspe).
 - Toda questão de conta tem `verificar()`. Em RLM de tabela-verdade ou equivalência, a resposta é textual. Nesse caso, confira a lógica no comentário, com a tabela-verdade se ajudar.
 - `mat-saude` (dose, gotejamento, IMC): use fórmulas clássicas e diga as unidades. Gotejamento: macrogotas/min = volume (mL) ÷ (tempo (h) × 3); microgotas/min = volume ÷ tempo (h). O conteúdo serve para treinar conta, não substitui protocolo clínico.
 
-### 4.6 Questões de prova reais (matérias médicas)
+### 4.6 Questões de prova reais (todas as matérias)
 
-Além das autorais, os bancos médicos trazem **questões reais** de provas de concurso. Elas são transcritas com o **gabarito definitivo**, publicado depois dos recursos. Os PDFs ficam em `PROVAS MEDICINA/`, que não vai para o git, e o catálogo fica em `docs/provas-medicina-catalogo.md`.
+Além das autorais, os bancos trazem **questões reais** de provas de concurso, em todas as matérias:
+
+- **Medicina:** as questões específicas das provas médicas ficam nos bancos médicos.
+- **Matérias gerais** (português, matemática, RLM, informática, legislação, conhecimentos gerais, regionais e criminalística): as seções gerais das provas vão para a matéria correspondente. Cada questão entra no tema certo, com o enunciado e as alternativas como impressos.
+
+As transcrições ficam em `.cache/provas-medicina/<id>/` (não vai para o git). O catálogo das provas analisadas fica em `docs/provas-medicina-catalogo.md`, e o status e as pendências, em `docs/provas-status.md`.
+
+As questões são transcritas com o **gabarito definitivo**, publicado depois dos recursos. Gabarito preliminar, banca ou ano não identificados deixam a questão pendente.
 
 - **Campo `origem`** obrigatório: `{ banca, orgao, cargo, ano, numero }`. O app mostra a tag "📋 Prova · banca · órgão · ano" e o filtro "Provas reais / Autorais" no Treino. Não repita a origem no enunciado.
 - **Id**: `<temaId>-qprova-<NNNN>`, numerado por disciplina em sequência. Exemplo: `cm-diabetes-qprova-0042`.
@@ -143,7 +153,9 @@ Além das autorais, os bancos médicos trazem **questões reais** de provas de c
   - **duplicatas** (mesma questão em duas provas: fica a mais recente);
   - questões cujo gabarito oficial **contradiz a diretriz vigente**, como HAS, DM, PCR, sepse, PNI e normas alteradas. Nunca publique gabarito defasado. Se a questão ainda for útil, reescreva-a como autoral.
   - Todo descarte vai para o catálogo com o motivo.
-- **Questões de norma** (SUS, Ética Médica, Previdência, NRs, CP/CPP) levam `fundamento`, como nas autorais de lei.
+- **Questões de norma** (SUS, Ética Médica, Previdência, NRs, CP/CPP, e também as de Constitucional, Administrativo, Servidor, Ética e Legislação Geral) levam `fundamento`, como nas autorais de lei.
+- **Gabarito contestado:** quando a banca mantém um gabarito que dá margem a dúvida razoável, a questão é publicada com nota de gabarito discutível. Só fica oculta (`gabarito-contestado`) a questão comprovadamente errada.
+- **Textos de leitura** das provas (português) entram **literais**, em `textos-prova.ts`, com autoria e fonte do caderno. Esse uso fica registrado como pendência de direito autoral em `docs/provas-status.md`.
 - As questões reais entram no equilíbrio de gabarito do banco. Se as letras ficarem desequilibradas, as autorais compensam.
 
 ## 5. Flashcards
@@ -153,6 +165,7 @@ Além das autorais, os bancos médicos trazem **questões reais** de provas de c
 - Cartão de lei leva `fonte` com o artigo.
 - Atualidades: todo cartão leva `validoAte` (12 meses depois da conferência) e `fonte` com a data.
 - Evite cartões que são só listas longas. Divida em vários.
+- **Flashcards de prova** (`flashcards-provas.ts`) complementam os autorais. Valem as mesmas regras, e o id segue a numeração do tema (`<temaId>-fNN`, sem repetir).
 
 ## 6. Atualidades (Conhecimentos Gerais)
 
@@ -162,26 +175,28 @@ Além das autorais, os bancos médicos trazem **questões reais** de provas de c
 
 ## 7. Volumes-alvo por disciplina
 
-| Disciplina | Questões (meta) | Flashcards (meta) | Publicado (nov./2026) |
+| Disciplina | Questões (meta) | Flashcards (meta) | Publicado (dez./2026) |
 |---|---|---|---|
-| Língua Portuguesa | ~170 (≈8 textos-base) | ~150 | 177 q · 157 f · 8 textos |
-| Matemática | ~110 | ~70 | 112 q · 75 f |
-| Raciocínio Lógico | ~80 | ~50 | 87 q · 62 f |
-| Noções de Informática | ~120 | ~140 | 128 q · 145 f |
-| Língua Inglesa | ~45 (≈6 textos-base) | ~45 | 46 q · 47 f · 6 textos |
-| Direito Constitucional | ~60 | ~60 | 60 q · 60 f |
-| Direito Administrativo | ~90 | ~80 | 90 q · 80 f |
-| Direito Penal e Processual Penal | ~60 | ~60 | 60 q · 60 f |
-| Regime Jurídico do Servidor | ~60 | ~60 | 60 q · 65 f |
-| Ética, Transparência e LGPD | ~60 | ~70 | 61 q · 81 f |
-| Legislação Geral e Direitos Humanos | ~60 | ~60 | 60 q · 67 f |
-| História e Geografia do Sul | ~50 | ~50 | 50 q · 53 f |
-| Noções de Criminalística | ~40 | ~40 | 40 q · 46 f |
-| Conhecimentos Gerais e Atualidades | — | ~40 (datados) | 52 f (com `validoAte`) |
+| Língua Portuguesa | ~170 (≈8 textos-base) | ~150 | 3.104 q (177 autorais · 2.927 de prova) · 250 f · 178 textos |
+| Matemática | ~110 | ~70 | 367 q (112 autorais · 255 de prova) · 116 f · 2 textos |
+| Raciocínio Lógico | ~80 | ~50 | 250 q (87 autorais · 163 de prova) · 72 f · 6 textos |
+| Noções de Informática | ~120 | ~140 | 395 q (128 autorais · 267 de prova) · 151 f |
+| Língua Inglesa | ~45 (≈6 textos-base) | ~45 | 82 q (46 autorais · 36 de prova) · 47 f · 15 textos |
+| Direito Constitucional | ~60 | ~60 | 268 q (60 autorais · 208 de prova) · 91 f |
+| Direito Administrativo | ~90 | ~80 | 287 q (90 autorais · 197 de prova) · 100 f |
+| Direito Penal e Processual Penal | ~60 | ~60 | 155 q (60 autorais · 95 de prova) · 90 f |
+| Regime Jurídico do Servidor | ~60 | ~60 | 544 q (60 autorais · 484 de prova) · 122 f |
+| Ética, Transparência e LGPD | ~60 | ~70 | 133 q (61 autorais · 72 de prova) · 81 f |
+| Legislação Geral e Direitos Humanos | ~60 | ~60 | 167 q (60 autorais · 107 de prova) · 127 f |
+| História e Geografia regionais | ~50 | ~50 | 183 q (50 autorais · 133 de prova) · 157 f · 3 textos |
+| Noções de Criminalística | ~40 | ~40 | 68 q (45 autorais · 23 de prova) · 46 f |
+| Conhecimentos Gerais e Atualidades | — | ~40 (datados) | 293 q (5 autorais · 288 de prova) · 126 f (atualidades com `validoAte`) |
 | Redação e Prova Discursiva | — (guias e modelos) | — | 3 resumos com modelos |
-| **Total** | **~1.000** | **~1.000** | **1.031 questões · 1.050 flashcards · 118 resumos** |
+| **Total** | **~1.000** | **~1.000** | **Ver `npm run conteudo:validar`** (contagem atualizada a cada banco) |
 
-Todo banco passou por um autor e por um revisor independente, que resolveu os gabaritos do zero e conferiu as normas no texto vigente. Atualidades e normas recém-alteradas (ECs e leis de 2025–2026) devem ser reconferidas a cada semestre.
+Os números de **Publicado** são do validador. Em dez./2026, as matérias gerais ganharam as questões reais das provas (§4.6), e cada matéria recebeu resumos e flashcards complementares, com o bloco "Como cai nas provas". As metas são referência, não exigência.
+
+Todo banco passou por um autor e por um revisor independente, que resolveu os gabaritos do zero e conferiu as normas no texto vigente. Os blocos de prova e os resumos de dez./2026 passaram por uma segunda revisão de fatos, com fontes oficiais; trechos ainda não conferidos estão listados em `docs/provas-status.md`. Atualidades e normas recém-alteradas (ECs e leis de 2025–2026) devem ser reconferidas a cada semestre.
 
 O validador também exige uma cobertura mínima **por tema**: resumo, mais pelo menos 4 questões e 4 flashcards. A exceção são Atualidades (só flashcards) e Redação (só resumo).
 
@@ -210,7 +225,7 @@ Bancos das 23 disciplinas médicas, mais Criminalística (que já existia). Ques
 | Asfixiologia Forense | Medicina legal | 3 | 24 | 0 | 44 |
 | Direito Penal e Processual Penal aplicados | Medicina legal | 4 | 34 | 0 | 65 |
 | Medicina Legal — Fundamentos | Medicina legal | 3 | 36 | 0 | 39 |
-| Noções de Criminalística | Medicina legal | 5 | 19 | 40 | 46 |
+| Noções de Criminalística | Medicina legal | 5 | 19 | 40 | 68 q (45 autorais · 23 de prova) · 46 f |
 | Psicopatologia e Toxicologia Forense | Medicina legal | 3 | 37 | 0 | 44 |
 | Sexologia Forense | Medicina legal | 4 | 50 | 0 | 52 |
 | Tanatologia Forense | Medicina legal | 3 | 79 | 0 | 39 |

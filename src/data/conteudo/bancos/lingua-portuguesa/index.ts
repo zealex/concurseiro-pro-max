@@ -12,6 +12,8 @@ import { QUESTOES_TEXTO } from './questoes-texto';
 import { RESUMOS } from './resumos';
 import { TEXTOS } from './textos';
 import { TEXTOS_PROVA } from './textos-prova';
+import { RESUMOS_PROVA } from './resumos-provas';
+import { FLASHCARDS_PROVA } from './flashcards-provas';
 
 /**
  * Banco de Língua Portuguesa: 16 resumos, 8 textos-base, questões autorais (≈30% Certo/Errado no estilo Cebraspe)
@@ -19,9 +21,9 @@ import { TEXTOS_PROVA } from './textos-prova';
  */
 const banco: BancoConteudo = {
   disciplinaId: 'lingua-portuguesa',
-  resumos: RESUMOS,
+  resumos: [...RESUMOS, ...RESUMOS_PROVA],
   questoes: [...QUESTOES_TEXTO, ...QUESTOES_LEITURA, ...QUESTOES_GRAMATICA_1, ...QUESTOES_GRAMATICA_2, ...QUESTOES_REDACAO, ...QUESTOES_LIVRO, ...QUESTOES_PROVA],
   textos: [...TEXTOS, ...TEXTOS_PROVA],
-  flashcards: [...FLASHCARDS_1, ...FLASHCARDS_2, ...FLASHCARDS_LIVRO],
+  flashcards: [...FLASHCARDS_1, ...FLASHCARDS_2, ...FLASHCARDS_LIVRO, ...FLASHCARDS_PROVA],
 };
 export default banco;

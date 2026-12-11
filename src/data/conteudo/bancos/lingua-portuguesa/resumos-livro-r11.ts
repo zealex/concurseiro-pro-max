@@ -62,6 +62,11 @@ export const RESUMOS_LIVRO_R11: ResumoTema[] = [
         tipo: 'atencao',
         texto: 'Pegadinhas de sinal. “Mas” nunca vem seguido de vírgula, salvo quando há expressão intercalada: “Ele estudou a semana toda. Mas, sem dúvida, a prova foi difícil.” Antes de “mas” que liga orações, a vírgula é obrigatória: “Ele estudou a semana toda, mas errou a questão.”\n\n“Etc.” já traz o ponto final: não acrescente outro ponto nem reticências logo depois. A vírgula antes de “etc.” é controversa e, por isso, facultativa.\n\nEm intercalação com sigla, use o mesmo travessão antes e depois da sigla: “O Sistema Único de Saúde — SUS — apresenta falhas.” Dois-pontos são seguidos de letra minúscula, salvo nome próprio, sigla ou início de citação.\n\nQuando a citação é a frase inteira, o ponto final fica dentro das aspas. Se a frase começa fora das aspas, o ponto final do período vai depois delas. Interrogação, exclamação e reticências que pertencem à própria citação ficam dentro das aspas.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a pontuação é cobrada em itens que perguntam se a supressão ou a troca de um sinal preserva a correção. Os alvos mais comuns são a vírgula entre sujeito e verbo, a vírgula que isola adjunto deslocado ou aposto, o ponto e vírgula em enumerações, os dois-pontos antes de explicação e a troca de travessão ou parênteses. Também cai a pontuação que muda o sentido, como a vírgula que transforma uma oração restritiva em explicativa. Regra prática: se o sinal separa termos de funções diferentes, a supressão costuma ser errada; se separa elementos da mesma função, a troca pode ser aceitável.',
+      },
     ],
     fontes: [PESTANA],
     atualizadoEm: HOJE,

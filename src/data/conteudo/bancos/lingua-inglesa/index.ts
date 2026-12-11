@@ -7,6 +7,8 @@ import { QUESTOES_PROVA } from './questoes-prova';
 import { RESUMOS } from './resumos';
 import { TEXTOS } from './textos';
 import { TEXTOS_PROVA } from './textos-prova';
+import { RESUMOS_PROVA } from './resumos-provas';
+import { FLASHCARDS_PROVA } from './flashcards-provas';
 
 /**
  * Banco de Língua Inglesa (inglês instrumental): 3 resumos, 6 textos-base próprios, questões autorais
@@ -14,9 +16,9 @@ import { TEXTOS_PROVA } from './textos-prova';
  */
 const banco: BancoConteudo = {
   disciplinaId: 'lingua-inglesa',
-  resumos: RESUMOS,
+  resumos: [...RESUMOS, ...RESUMOS_PROVA],
   questoes: [...QUESTOES_LEITURA, ...QUESTOES_VOCABULARIO, ...QUESTOES_GRAMATICA, ...QUESTOES_PROVA],
   textos: [...TEXTOS, ...TEXTOS_PROVA],
-  flashcards: FLASHCARDS,
+  flashcards: [...FLASHCARDS, ...FLASHCARDS_PROVA],
 };
 export default banco;

@@ -130,6 +130,11 @@ export const RESUMOS_LIVRO_R03: ResumoTema[] = [
         texto:
           '**Metáfora x comparação**: sem conectivo (como, tal qual, parece) é metáfora; com conectivo, é comparação.\n\n**Zeugma x elipse**: na elipse, o termo omitido não aparece antes no texto; na zeugma, aparece. A banca costuma tratar as duas como elipse.\n\n**Pleonasmo**: é figura quando intencional e expressiva; é vício (redundância) quando desnecessário.\n\n**Oxímoro x paradoxo**: nas provas, costumam ser tratados como a mesma figura.\n\n**Anáfora**: como figura de linguagem, repete a palavra no início de versos ou frases; como processo de coesão, retoma um termo já citado. Não confunda as duas.\n\n**Homônimos perfeitos x polissemia**: se a classe gramatical muda, são homônimos; se a classe permanece e só o sentido muda, é polissemia.\n\n**Estrangeirismo**: gramáticos mais rígidos o condenam como vício, e autores mais modernos discordam. A banca costuma cobrar a troca quando há equivalente em português.\n\n**Acordo Ortográfico de 1990**: não se acentuam mais “para” (verbo parar), “pelo” (cabelo), “pera” e “polo”; “ideia” perdeu o acento. “Pôde” (passado) e “pode” (presente) mantêm o acento diferencial.\n\n**Locuções**: a norma desaconselha “a nível de”; use “em nível de” para hierarquia e “ao nível de” para mesma altura. Onde com sentido figurado (lugar que não é físico) é cobrado pela maioria das bancas como “em que”.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a FGV é a banca que mais cobra (55 de 144 questões da amostra), seguida da Cebraspe (32), com itens que trocam uma palavra por um sinônimo e perguntam se o sentido do texto se mantém. A pegadinha é o sentido contextual: sinônimos de dicionário nem sempre servem no texto, por causa de conotação ou de registro. Também caem pares parônimos (como eminente e iminente, ratificar e retificar, deferir e diferir, infringir e infligir) e figuras de linguagem, em que a banca confunde metáfora com comparação. Quando o item afirma que uma palavra “tem o sentido de” outra, verifique no trecho, e não no dicionário.',
+      },
     ],
     fontes: [PESTANA_C04, PESTANA_C32],
     atualizadoEm: HOJE,

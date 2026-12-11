@@ -68,6 +68,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (1) responsabilidade objetiva **não é** risco integral — admite excludentes; (2) regresso contra o agente exige **dolo ou culpa** (responsabilidade subjetiva); (3) a vítima **não** escolhe processar o agente diretamente (Tema 940); (4) concessionária responde objetivamente também perante **não usuário** (Tema 130); (5) o § 6º fala em agente “**nessa qualidade**”: servidor de folga que causa dano em assunto particular, sem qualquer relação com a função, não atrai a regra; (6) estatal **exploradora de atividade econômica** não está no § 6º.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a responsabilidade objetiva do art. 37, § 6º, da CF é o núcleo, e a banca varia o texto para testar três pontos: quem responde (pessoas de direito público e prestadoras de serviço público, não a estatal exploradora de atividade econômica, em regra); as excludentes, como força maior e caso fortuito; e a ação de regresso, que exige dolo ou culpa do agente, e não apenas nexo causal. Erro judiciário tem tratamento próprio (art. 5º, LXXV, da CF), e a responsabilidade por omissão exige dever jurídico específico de agir. A banca também cobra o Tema 940 e a prescrição quinquenal do Decreto 20.910/1932. Na amostra de dezesseis questões, o tema é recorrente.',
+      },
     ],
     fontes: [CF, TEMA940, TEMA130, TEMA592, L8112, D20910, STJ553],
     atualizadoEm: ATUALIZADO,
@@ -124,6 +129,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (1) **não existe mais improbidade culposa**; (2) o art. 11 **não** prevê perda da função nem suspensão dos direitos políticos — só multa (até 24 vezes a remuneração) e proibição de contratar (até 4 anos); (3) suspensão dos direitos políticos: **até 14 anos** (art. 9º) e **até 12 anos** (art. 10), sem mínimo legal; (4) o prazo de prescrição é **8 anos a contar do fato**, não mais do fim do mandato; (5) a Lei 14.230 **não retroage** para desfazer condenações transitadas em julgado (Tema 1199); (6) o STF, nas ADIs 7156 e 7236 (1º/7/2026), manteve o dolo e o rol taxativo do art. 11, mas invalidou ou reinterpretou outros pontos da reforma (prescrição pela metade, indisponibilidade de bens, perda da função, responsabilização de sócios de pessoas jurídicas, entre outros): veja se a banca cobra a **letra da lei** ou o **STF**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a Lei 8.429/1992, na redação da Lei 14.230/2021, é a fonte da maior parte do bloco. A banca cobra o elemento subjetivo (dolo; a culpa não basta), a classificação do ato (enriquecimento ilícito, art. 9º; lesão ao erário, art. 10; violação de princípios, art. 11), a lesividade relevante do art. 11, § 4º, e os limites da sucessão (herdeiros respondem até o valor da herança). Pegadinha recorrente: exigir prejuízo ao erário para violação de princípio, como em negar publicidade a atos oficiais (art. 11, IV). Parte das questões traz a redação anterior à reforma, então confira a versão vigente. Na amostra de quarenta e duas questões, é o tema de maior volume.',
       },
     ],
     fontes: [CF, L8429, TEMA1199, TEMA897, ADI7042, ADI7236, INFO1225],
@@ -185,6 +195,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (1) prazo geral para **recorrer é 10 dias**; **reconsiderar, 5 dias**; **decidir o recurso, 30 dias**; (2) recurso **não** tem efeito suspensivo como regra; (3) **três instâncias**, não duas; (4) a decisão de **recurso não se delega**; (5) **amizade íntima/inimizade notória = suspeição**; interesse na matéria, atuação como perito/testemunha e litígio com o interessado = **impedimento**; (6) prazos em dias contam-se de modo **contínuo**, excluindo o dia do começo e incluindo o do vencimento (art. 66); (7) não atender à intimação **não** importa confissão nem renúncia a direito (art. 27).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a Lei 9.784/1999 é cobrada em verdadeiro ou falso sobre prazo, forma e recurso. Padrões: recurso em dez dias e reconsideração em cinco pela autoridade que decidiu (art. 56, § 1º, e art. 59); decisão do recurso em trinta dias (art. 59, § 1º); recurso sem efeito suspensivo, salvo lei em contrário (art. 61); no máximo três instâncias (art. 57). A lei não manda contar prazos só em dias úteis: o vencimento em dia sem expediente se prorroga para o primeiro dia útil (art. 66, § 1º). A forma é livre, salvo exigência legal (art. 22). Também cai a distinção entre impedimento (art. 18) e suspeição (art. 20). Na amostra de vinte e duas questões, o tema é recorrente.',
+      },
     ],
     fontes: [L9784, SV5, SV21, SUM473],
     atualizadoEm: ATUALIZADO,
@@ -243,6 +258,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (1) **convite e tomada de preços foram extintos**; (2) na regra, o **julgamento vem antes da habilitação**; (3) **inexigibilidade** = competição inviável (rol exemplificativo); **dispensa** = competição viável, mas a lei permite contratar direto (rol taxativo); (4) o **pregão** não é para obras nem para serviços técnicos intelectuais; (5) **impedimento** vale no ente que aplicou (até 3 anos); **inidoneidade**, em todos os entes (3 a 6 anos); (6) contratação direta indevida com dolo, fraude ou erro grosseiro gera responsabilidade **solidária** do contratado e do agente pelo dano (art. 73).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a Lei 14.133/2021 aparece com pegadinhas sobre modalidades, contratação direta e publicidade. Padrões: o rol de modalidades (pregão, concorrência, concurso, leilão e diálogo competitivo, art. 28), sem convite nem tomada de preços; o diálogo competitivo, restrito a objetos com inovação tecnológica ou técnica (art. 32); o pregão para bens e serviços comuns (art. 6º, XLI); e a distinção entre dispensa (art. 75) e inexigibilidade (art. 74), inclusive o fornecedor exclusivo, que é inexigibilidade. A publicidade é a regra. Questões que citam a Lei 8.666/1993 trazem regra revogada. Na amostra de trinta e quatro questões, o tema é recorrente.',
+      },
     ],
     fontes: [L14133, D12807, ADI6890, CF],
     atualizadoEm: ATUALIZADO,
@@ -297,6 +317,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (1) o TCU **aprecia** (parecer prévio) as contas do Presidente e **julga** as dos demais administradores; (2) sustação de **contrato** é do **Congresso**; de **ato**, do TCU; (3) o Judiciário **não revoga** ato de outro Poder — controla legalidade, não mérito; (4) admissão para **cargo em comissão** não passa por registro no TCU; (5) a Câmara afasta o parecer prévio por **2/3**, não por maioria simples; (6) o controle sobre a indireta é **finalístico** (tutela), não hierárquico.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o controle é cobrado com foco nas competências do TCU e em pegadinhas sobre a natureza da decisão. O TCU aprecia, e não julga, as contas do Presidente da República, cabendo ao Congresso julgá-las. A Câmara só afasta o parecer prévio sobre as contas do prefeito por dois terços dos membros (art. 31, § 2º, da CF). No controle judicial, o Judiciário examina a legalidade e, no ato discricionário, pode rever motivos e fatos, sem substituir o juízo de conveniência e oportunidade. Também aparecem o recurso hierárquico impróprio e as admissões de pessoal sujeitas a registro no TCU. Na amostra de oito questões, o tema tem frequência moderada.',
       },
     ],
     fontes: [CF, L9784, SUM473, L14133],

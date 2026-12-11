@@ -184,6 +184,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Não confunda **registro na Anvisa** (26/11/2025) com **início da vacinação no SUS** (17/01/2026), nem com a **suspensão temporária** da estratégia (8/06/2026), que não cancelou o registro. Antes da prova, confira no Ministério da Saúde se a vacinação foi retomada. Também não confunda a Butantan-DV (dose única) com a **QDenga** (duas doses), que o SUS oferece para 10 a 14 anos. E lembre: encerrar uma ESPII não significa que a doença acabou.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem muitas questões de vacinação e de emergências sanitárias, e a banca troca o elemento que deveria estar certo. Padrões: (1) doença e vetor trocados, já que dengue e malária são transmitidas por mosquitos diferentes, e a banca pergunta qual é o vetor; (2) causa forçada, em que um fator aparece como causa de outro sem base; (3) meta de programa ou de ODS com número ou verbo alterados; (4) nome da vacina e da reação que ela provoca, como a BCG e sua cicatriz. Em emergências e tratados, a banca cobra o nome do instrumento e o órgão que o aprovou.',
+      },
     ],
     fontes: [L15233, AG_BR_DENGUE_ANVISA, MS_DENGUE_PILOTO, MS_DENGUE_SUSPENSAO, OPAS_HIV, OMS_MPOX_FIM, OMS_EBOLA, OMS_EBOLA_DON, AG_BR_PNEUMO20, MS_VIP, EC_140],
     atualizadoEm: ATUALIZADO,
@@ -236,8 +241,13 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Na COP31 há **dois papéis**: a **Turquia sedia** o evento, e a **Austrália preside as negociações**. Questão que diga “COP31 na Austrália” está errada. E cuidado com o valor do TFFF: o número muda conforme a data do balanço; use o do encerramento oficial da COP30 (mais de US$ 6,7 bilhões, 22/11/2025).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** é um tema grande, com 53 questões analisadas, e dois blocos fortes: clima e legislação. Em clima, a banca troca a causa de um fenômeno (chuva, preço, derretimento) ou afirma equilíbrio onde há desequilíbrio, como no aquecimento simultâneo do Ártico e da Antártida. Em legislação, cobra o órgão colegiado de cada norma, a competência para decretar calamidade e os instrumentos da Política Nacional sobre Mudança do Clima. Também aparecem licenciamento ambiental, conferências do clima e Agenda 2030, sempre com a troca de um elemento, e não de todo o enunciado.',
+      },
     ],
-    fontes: [AG_GOV_COP30, AG_BR_TFFF, MMA_TFFF_BM, UNFCCC_COP31, AU_COP31, L15190, AG_BR_CHUVAS_RS],
+    fontes: [AG_GOV_COP30,AG_BR_TFFF, MMA_TFFF_BM, UNFCCC_COP31, AU_COP31, L15190, AG_BR_CHUVAS_RS],
     atualizadoEm: ATUALIZADO,
   },
 
@@ -292,8 +302,13 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Desemprego de 5,2% é o **menor para um trimestre encerrado em setembro** desde 2012, não necessariamente o menor de toda a série. A banca adora tirar o qualificador. E a isenção da Lei 15.270 vale para rendimentos **mensais** de até R$ 5.000; acima disso, a redução diminui até zerar em R$ 7.350.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem 38 questões, com indicadores, conceitos e conjuntura misturados. Em PIB, a banca cobra o que entra no cálculo, como os bens e serviços finais, sem dupla contagem. Em pobreza e desigualdade, distingue os dois fenômenos, que podem evoluir em direções diferentes. Em tributos, testa qual imposto é estadual ou municipal e o que a reforma substitui. Em conceitos sociais, como ESG e racismo estrutural, a alternativa certa usa a definição sem extrapolar. O erro típico é associar um dado ao órgão errado, como IBGE e Banco Central, ou trocar o período de referência.',
+      },
     ],
-    fontes: [AG_GOV_PIB_2025, AG_BR_IPCA_2025, AG_GOV_IPCA_OUT26, BCB_COPOM_NOV26, AG_BR_COPOM_NOV26, AG_GOV_PNAD_SET26, AG_BR_POP26, D12797, L15270, MDS_FOME_2025, AG_BR_SOFI_2026],
+    fontes: [AG_GOV_PIB_2025,AG_BR_IPCA_2025, AG_GOV_IPCA_OUT26, BCB_COPOM_NOV26, AG_BR_COPOM_NOV26, AG_GOV_PNAD_SET26, AG_BR_POP26, D12797, L15270, MDS_FOME_2025, AG_BR_SOFI_2026],
     atualizadoEm: ATUALIZADO,
   },
 
@@ -346,8 +361,13 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Use **o resultado final**, não a parcial: durante a apuração os percentuais mudaram, e reportagens da noite citaram 51,75% ou 51,78%. O número final com 100% das seções, divulgado pela Agência Brasil e pela Agência Câmara, é **51,79% × 48,21%**. No STF, antes da prova, confira na página do tribunal se a vaga de Barroso já foi preenchida.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem 21 questões, com foco em mandatos, cargos e estrutura dos Poderes. A banca troca o número de anos de um mandato, o órgão que nomeia ou aprova uma autoridade e o tipo de decisão tomada. Em questões sobre cidadania, a resposta certa descreve uma conduta concreta de participação, e não uma figura pública. Os nomes de ocupantes de cargos mudam com frequência; por isso, antes de decorar um nome, confira no site do órgão a data da posse e o período do mandato.',
+      },
     ],
-    fontes: [AG_BR_ELEICAO, CAMARA_ELEICAO, AG_SENADO_ELEICAO, AG_BR_GOV_SUL, CF_ART82, EC_141, EC_140, RADIOAG_MESSIAS, RADIO_SENADO_STF, STF_FACHIN],
+    fontes: [AG_BR_ELEICAO,CAMARA_ELEICAO, AG_SENADO_ELEICAO, AG_BR_GOV_SUL, CF_ART82, EC_141, EC_140, RADIOAG_MESSIAS, RADIO_SENADO_STF, STF_FACHIN],
     atualizadoEm: ATUALIZADO,
   },
 
@@ -400,8 +420,13 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'O marco legal da IA **não** é lei em vigor: até a última conferência deste resumo (nov./2026), não localizamos aprovação final em fonte oficial. Se a banca disser “o Brasil aprovou em 2024 sua lei de IA”, desconfie: em 2024 houve só a aprovação no Senado.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas provas analisadas, o tema aparece pouco (11 questões). A banca cobra definições, como as de NFT e de inteligência artificial generativa, e o estado da regulação, como o marco legal da IA e as regras das plataformas digitais. Atenção ao erro mais frequente: tratar um projeto de lei em tramitação como lei em vigor. Em questões sobre sociedade e tecnologia, a alternativa certa costuma falar de acesso desigual e de inclusão digital, e a errada apresenta a tecnologia como solução automática para o isolamento.',
+      },
     ],
-    fontes: [L15211, L15352, ANPD_ECA, AG_BR_TSE_IA, SENADO_VERIFICA_IA, L15504, CAMARA_REDATA, SENADO_PL2338, RADIO_SENADO_PL2338],
+    fontes: [L15211,L15352, ANPD_ECA, AG_BR_TSE_IA, SENADO_VERIFICA_IA, L15504, CAMARA_REDATA, SENADO_PL2338, RADIO_SENADO_PL2338],
     atualizadoEm: ATUALIZADO,
   },
 
@@ -457,8 +482,13 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           'Tarifas dos EUA mudaram várias vezes entre 2025 e 2026: guarde a **data** de cada medida e confira no MDIC a situação vigente antes da prova. A emergência internacional de 2026 declarada pela OMS foi a do **ebola (vírus Bundibugyo) na RD Congo e em Uganda**, em 17/05/2026; não confunda com a de mpox, encerrada em 2025. Em temas de conflito, a banca cobra **fatos e datas**, não juízo de valor: responda pelo que a fonte oficial registrou.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** é o tema com mais questões da matéria, e a banca mistura fatos com datas e nomes. Os padrões são: (1) troca de organização, como ONU, OTAN e BRICS; (2) troca de data ou de sucessão, como quem venceu uma eleição ou recebeu um prêmio; (3) causa forçada, em que se atribui a um conflito um motivo que não é o central; (4) acordo assinado confundido com acordo em vigor; (5) acordo regional trocado por outro, como o Mercosul pelo Nafta. Em migração, aparecem as regiões de origem e de destino. O erro mais comum é juntar um fato verdadeiro ao contexto de outro.',
+      },
     ],
-    fontes: [AG_GOV_MERCOSUL, SENADO_MERCOSUL, UE_MERCOSUL_MAIO, AG_BR_TARIFA_AGO25, MDIC_TARIFAS_NOV25, AG_BR_SUPREMA_CORTE, MDIC_TARIFAS_JUL26, AG_BR_MADURO, ONU_MADURO, OSSERVATORE_PAPA, AG_BR_COPA, FIFA_COPA, OMS_EBOLA],
+    fontes: [AG_GOV_MERCOSUL,SENADO_MERCOSUL, UE_MERCOSUL_MAIO, AG_BR_TARIFA_AGO25, MDIC_TARIFAS_NOV25, AG_BR_SUPREMA_CORTE, MDIC_TARIFAS_JUL26, AG_BR_MADURO, ONU_MADURO, OSSERVATORE_PAPA, AG_BR_COPA, FIFA_COPA, OMS_EBOLA],
     atualizadoEm: ATUALIZADO,
   },
 ];

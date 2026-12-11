@@ -79,6 +79,11 @@ export const RESUMOS_LIVRO_R05: ResumoTema[] = [
         texto:
           '**Milhão, bilhão e trilhão** são masculinos e não recebem feminino: “dois milhões de pessoas” está certo; “duas milhões de pessoas” não.\n\n**Comparativo com bom e mau**: “Este plano é melhor que o outro” está certo. “Mais bom” só cabe ao comparar duas qualidades de um mesmo ser (“ele é mais bom que mau”).\n\n**Gênero que muda o sentido**: o capital (dinheiro) x a capital (cidade); o moral (ânimo) x a moral (valores); o grama (unidade de massa) x a grama (relva); o caixa (funcionário) x a caixa (objeto).\n\n**Ambiguidade**: em “A venda do imóvel rendeu muito” não se sabe se o imóvel foi vendido ou se alguém o vendeu. A frase precisa de contexto para mostrar se o termo é agente ou paciente.\n\n**Artigo e preposição**: a contração (do, na, pelo) é a regra geral. Antes de infinitivo com sujeito próprio, gramáticos divergem; a banca costuma cobrar a forma sem contração (“Falou-se muito de o clima mudar”).\n\n**“Presidenta”**: o VOLP registra a forma, mas há divergência entre gramáticos sobre o uso. Siga a forma adotada pelo enunciado da questão.\n\n**“Ambos os dois”** é tratado por parte dos gramáticos como redundância. Prefira “ambos” ou “os dois”.\n\n**Acordo Ortográfico de 1990** (em vigor no Brasil desde 2009): “para” perdeu o acento também em compostos, por isso se escreve “para-choque” e “para-brisa”.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra é pequena (dezesseis questões), mas o padrão é claro. Aparecem perguntas sobre o plural de compostos (como “azul-marinho” ou “carro-forte”), sobre a classe de uma palavra (adjetivo, locução adjetiva, adjetivo de relação) e sobre o valor do “um” (artigo ou numeral). Em FGV, o enunciado costuma trazer um adjetivo sublinhado e pede o valor que ele expressa: qualidade, característica, estado ou relação. A pegadinha é tratar toda locução como adjetivo simples. A locução adjetiva tem preposição e substantivo (“sem capital”), e o valor de relação aparece em adjetivos pátrios e de origem.',
+      },
     ],
     fontes: [PESTANA],
     atualizadoEm: HOJE,

@@ -60,6 +60,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           '**Como revisar:** monte uma folha “8.112 × meu estatuto” com quatro linhas (posse, exercício, estágio, prescrição) e o rol de penas. Releia na véspera. As questões estaduais da FUNDATEC e da FEPESE costumam trocar um único número ou um nome de pena (por exemplo, “advertência” no lugar de “repreensão”).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca pergunta o estatuto de um dos três estados e troca um detalhe em relação à lei federal. Padrões: prazo de posse e de exercício, prescrição das penas, prazo da sindicância e do PAD, licença-prêmio (a contagem se interrompe por suspensão ou falta) e honorários por funções fora do expediente. Nas 6 questões analisadas, a alternativa incorreta costuma trocar um prazo, uma penalidade ou o nome de uma licença por outro previsto na lei federal ou em outro estado.',
+      },
     ],
     fontes: [F_PR, F_SC, F_RS, F_CF, F_8112],
     atualizadoEm: ATUALIZADO,
@@ -119,6 +124,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'O médico pode acumular **dois cargos privativos de profissionais de saúde** com profissão regulamentada, desde que haja **compatibilidade de horários** (CF, art. 37, XVI, “c”). Desde a EC 138/2025, a alínea “b” permite **um cargo de professor com outro de qualquer natureza** (antes falava em “técnico ou científico”). Apostila antiga traz a redação revogada.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a maior parte da amostra traz a lei municipal ou a Lei Orgânica transcritas no enunciado, então o padrão é a leitura literal do texto dado. Padrões: nomeação para cargo em comissão e vedações a quem tem contrato com o poder público; reingresso por decisão judicial; licença médica e readmissão com prazos próprios; penalidade disciplinar e prazo de revisão; autoridade competente para julgar a revisão; e acumulação de cargos pela CF. A banca troca o órgão, o prazo ou a exceção do texto municipal. Quando o enunciado traz um estatuto hipotético, vale a regra do texto dado, não a de outro município.',
+      },
     ],
     fontes: [F_CF, F_EC138, F_8112, 'Portal Leis Municipais (consulta a leis municipais consolidadas). https://leismunicipais.com.br'],
     atualizadoEm: ATUALIZADO,
@@ -176,6 +186,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Distratores típicos: “autarquia”, “fundação pública”, “sociedade de economia mista”, “vinculada ao Ministério da Saúde” e “regime estatutário”. Todos errados. A EBSERH é **empresa pública**, de **direito privado**, vinculada ao **MEC**, com pessoal **celetista concursado**, e atua **exclusivamente no SUS**. O edital da EBSERH também lista o **estatuto social** e o **código de ética** da empresa: baixe a versão vigente no site oficial da EBSERH, porque esses documentos mudam por ato interno.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a EBSERH aparece em 23 questões da amostra. Padrões: natureza jurídica (empresa pública de direito privado, vinculada ao MEC, com pessoal celetista concursado); órgãos de governança do estatuto (Conselho de Administração, Diretoria-Executiva, Conselho Fiscal); unidades do regimento interno, como a Ouvidoria-Geral; código de ética, com presentes e conflito de interesses; e contratação sem licitação quando o órgão contrata a empresa para o objeto social. A banca troca o órgão responsável, o regime jurídico e a forma de provimento. Confira sempre o estatuto e o regimento vigentes.',
       },
     ],
     fontes: [F_12550, F_CF],

@@ -83,6 +83,10 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas clássicas: (1) **embriaguez voluntária não isenta de pena**, só a completa por caso fortuito ou força maior; (2) basta faltar **uma** das capacidades (entender **ou** determinar-se); (3) na tentativa a pena **diminui de 1/3 a 2/3**, enquanto na desistência voluntária o agente responde apenas pelos atos já praticados.',
       },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 18 questões, a maioria Cebraspe. A banca cobra a lei penal no tempo (teoria da atividade para o momento do crime) e no espaço (territorialidade, com extensão a aeronaves e embarcações brasileiras), a lei mais benéfica, a diferença entre erro de tipo e erro sobre a ilicitude, e a embriaguez, em que só a acidental completa isenta de pena. Também cai o estado de necessidade, como na invasão de posto para salvar a vida de alguém. Desconfie de qualquer item que diga que a lei nova mais grave retroage, ou que o erro evitável isenta de pena: ele só reduz.',
+      },
     ],
     fontes: [CP],
     atualizadoEm: ATUALIZADO,
@@ -145,6 +149,10 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas: (1) no **peculato culposo**, a reparação do dano **antes da sentença irrecorrível** extingue a punibilidade, e a posterior reduz a pena de metade; no doloso, não há essa regra; (2) a pena do art. 135-A aumenta **até o dobro** ou **até o triplo**, mas a do art. 135 aumenta **de metade** ou **triplica**; (3) o atestado falso do art. 302 exige que o autor seja **médico** e esteja no exercício da profissão; (4) a ação do art. 154 é **pública condicionada à representação**.',
       },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 12 questões, em provas federais e estaduais. A banca cobra os verbos de cada crime: concussão (exigir), corrupção passiva (solicitar, receber ou aceitar) e excesso de exação. O tráfico de influência (art. 332) aparece como pedir vantagem a pretexto de influir em ato de funcionário. O conceito de funcionário público para efeitos penais (art. 327) é frequente, inclusive no caso de médico de hospital conveniado ao SUS, que a 2ª Turma do STF equiparou a funcionário. A banca também testa a pena-base de quem suborna e de quem aceita o suborno. Atenção aos verbos e aos sujeitos ativos.',
+      },
     ],
     fontes: [CP, STF_HC_97710],
     atualizadoEm: ATUALIZADO,
@@ -203,6 +211,10 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (1) no **crime** do art. 306 os índices são **≥ 6 dg/L de sangue ou ≥ 0,3 mg/L de ar alveolar**; na **infração administrativa**, qualquer concentração basta; (2) o exame criminológico é **obrigatório** no fechado e **facultativo** no semiaberto (art. 8º); (3) o laudo de constatação pode ser firmado por **pessoa idônea** na falta de perito oficial; (4) a Lei de Abuso exige **dolo específico**, e divergência de interpretação não é crime.',
+      },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 12 questões, muitas de Cebraspe 2021 sobre a Lei de Execução Penal. A banca cobra os órgãos da execução (o Conselho Penitenciário emite parecer sobre indulto e comutação, com as exceções previstas na lei), os estabelecimentos (a casa do albergado destina-se ao regime aberto e à limitação de fim de semana; o hospital de custódia e tratamento psiquiátrico, aos inimputáveis e semi-imputáveis sujeitos a internação) e o livramento condicional, cuja fração depende da primariedade e da natureza do crime (CP, art. 83). Também cai a Lei 8.072/1990: homicídio simples não é crime hediondo. Atenção às frações e às exceções, que são o que a banca troca.',
       },
     ],
     fontes: [ABUSO, CTB, LEP, L14843, DROGAS, CP],

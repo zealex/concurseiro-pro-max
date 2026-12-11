@@ -95,6 +95,11 @@ export const RESUMOS_LIVRO_R12: ResumoTema[] = [
         texto:
           '**O que a banca explora**: sujeito afastado do verbo, verbo impessoal com o auxiliar no plural (“devem haver”, errado), se apassivador tratado como indeterminador, sujeito oracional e “ou”/“nem… nem”. Bancas de prestígio costumam cobrar mais esses pontos do que a concordância adjetiva simples.\n\n**Vir e ter**: no plural recebem circunflexo (vêm, têm), e os derivados seguem o padrão (mantêm, contêm, convêm).\n\n**Acordo Ortográfico (vigente desde 2009)**: “creem”, “leem” e “veem” perderam o acento; “vêm” e “têm” mantêm o acento do plural.\n\n**Silepse**: concordar com o sentido em vez da forma (“A plateia se levantou e aplaudiram.”) é figura de linguagem, não erro. A banca costuma tratá-la como recurso expressivo, não como desvio.\n\n**Dar, bater e soar com horas**: há divergência entre gramáticos. A banca costuma aceitar o verbo concordando com o número de horas (“Deram duas horas”); quando o sujeito é “relógio” ou “sino”, o verbo concorda com ele.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** em itens Cebraspe, a banca testa se a flexão do verbo ou do adjetivo se mantém quando um termo é trocado por outro, e pede a justificativa da concordância. Os casos recorrentes são o sujeito posposto, o sujeito composto, o “se” apassivador, a expressão “a maioria de” e os verbos impessoais “haver” e “fazer” (tempo decorrido). Em FGV, aparece a silepse, em que a concordância segue o sentido, e não a forma gramatical. Ao analisar, encontre o núcleo do sujeito antes de concordar o verbo; se o sujeito vier depois do verbo, a regra não muda.',
+      },
     ],
     fontes: [PESTANA_C28],
     atualizadoEm: HOJE,
@@ -180,6 +185,11 @@ export const RESUMOS_LIVRO_R12: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**Armadilhas recorrentes**:\n\n- “Chegar em”, “implicar em” e “assistir o filme” são usos coloquiais ou brasileirismos. A banca costuma cobrar a regência tradicional: chegar a, implicar (= acarretar) sem preposição, assistir a.\n\n- “Comunicar alguém de algo” está errado: o que se comunica é o fato, a alguém.\n\n- Não existe “atender-se” como pronominal: “Ninguém atendeu aos primeiros alarmes” (não “se atendeu”).\n\n- Não confunda complemento nominal ou verbal com adjunto adnominal, adjunto adverbial ou agente da passiva. Todos podem vir preposicionados, mas só o complemento é regido.\n\n- Em “lembrar” e “esquecer”, a mudança de sentido: sem “se” é VTD; com “se”, VTI com de.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a regência aparece em itens que pedem a forma correta de um verbo ou nome com preposição, e em alternativas que trocam a preposição de uma expressão. Os verbos mais cobrados são os que mudam de sentido conforme a regência (assistir, visar, aspirar, obedecer, implicar, proceder) e os de uso comum com preposição trocada (chegar a, preferir X a Y, esquecer de). A banca também testa o pronome relativo precedido de preposição (“a que”, “de que”) e as locuções “ao encontro de” e “de encontro a”. Quando o mesmo verbo muda de sentido, a regência correta depende do significado usado no texto.',
       },
     ],
     fontes: [PESTANA_C29],

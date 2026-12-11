@@ -69,6 +69,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas frequentes: (1) **eficiência** entrou pela **EC 19/1998**, não estava no texto original de 1988; (2) os princípios do art. 37 valem para a administração **direta e indireta**, inclusive empresas estatais; (3) “razoabilidade” e “motivação” não estão no art. 37, caput, mas **estão expressos no art. 2º da Lei 9.784/1999** — item que os chame de princípios “não previstos em nenhuma lei” está errado; (4) **publicidade não é absoluta**: o sigilo imprescindível à segurança da sociedade e do Estado é ressalvado (CF, art. 5º, XXXIII).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o art. 37, caput, da CF aparece quase sempre como lista de princípios, com a pegadinha de trocar um princípio por outro ou de situar a eficiência no texto original de 1988. Na amostra, a banca também testa a distinção entre legalidade para o particular e para o administrador, as finalidades listadas no art. 2º da Lei 9.784/1999 e a aplicação prática da impessoalidade e da publicidade, como promoção pessoal, nepotismo e a Súmula Vinculante 13. Em caso concreto, a resposta depende de identificar qual princípio foi violado. Com oito questões analisadas, o tema é frequente e cobra domínio do LIMPE.',
+      },
     ],
     fontes: [CF, L9784, SUM473, SV13],
     atualizadoEm: ATUALIZADO,
@@ -127,6 +132,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas: (1) lei **cria** autarquia, mas apenas **autoriza** a instituição de empresa pública, sociedade de economia mista e fundação (CF, art. 37, XIX); (2) empresa pública admite **qualquer forma** societária; sociedade de economia mista é **sempre S/A**; (3) entre a administração direta e a indireta há **vinculação/controle finalístico**, não hierarquia; (4) órgão **não** tem personalidade jurídica — desconcentrar não cria pessoa nova; (5) a EBSERH é **empresa pública**, e não autarquia, apesar de prestar serviço público de saúde.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a organização administrativa é cobrada com pegadinhas de natureza jurídica e de regime. Os padrões que voltam são a diferença entre desconcentração (dentro da mesma pessoa jurídica) e descentralização (para outra pessoa); a exigência de lei específica para criar autarquias, empresas públicas, sociedades de economia mista e fundações (art. 37, XIX, da CF); a OAB, que não integra a administração indireta; e a troca do regime das entidades, como tratar a organização social como pessoa de direito público. Na amostra de catorze questões, o tema é recorrente, sobretudo em Cebraspe e FGV.',
+      },
     ],
     fontes: [CF, DL200, L13303, L12550, L11107, CC, L9784],
     atualizadoEm: ATUALIZADO,
@@ -183,6 +193,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (1) **disciplinar × polícia**: o disciplinar alcança servidores e quem tem **vínculo específico** (contratado, concessionário); o de polícia alcança **particulares em geral**; (2) **hierárquico × disciplinar**: dar ordem e rever ato é hierárquico; **punir** é disciplinar; (3) decreto regulamentar **não inova** na ordem jurídica; (4) **excesso** = vício de **competência**; **desvio** = vício de **finalidade**; (5) não é delegável a **edição de atos normativos**, a **decisão de recursos** e a matéria de **competência exclusiva** (Lei 9.784, art. 13).',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o poder de polícia é o tema mais frequente do bloco. A banca cobra o conceito legal (art. 78 do CTN), o vínculo geral entre indivíduo e Estado e os atributos. Pegadinha típica: dizer que todo ato de polícia é autoexecutório, quando a autoexecutoriedade depende de previsão legal ou de urgência. No poder regulamentar, a questão testa se o decreto pode inovar a ordem jurídica, o que não pode (art. 84, IV, da CF). Também aparecem o excesso de poder e o desvio de finalidade, espécies do abuso de poder, e o controle hierárquico do mérito sobre os subordinados. Na amostra de catorze questões, os enunciados são longos e as alternativas se parecem.',
       },
     ],
     fontes: [CF, CTN, L9784, L4717, TEMA532],
@@ -262,6 +277,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas: (1) o Judiciário **anula**, mas **não revoga** atos de outro Poder (revogação é juízo de mérito); ele só revoga os próprios atos administrativos; (2) revogação gera efeitos **ex nunc**; anulação, **ex tunc**; (3) **atos vinculados não podem ser revogados**; (4) **imperatividade e autoexecutoriedade não estão em todos os atos**; a presunção de legitimidade está; (5) **competência e finalidade são sempre vinculadas**; (6) vício de **competência** (não exclusiva) e de **forma** (não essencial) costumam ser **sanáveis**; vício de motivo, objeto e finalidade, em regra, não.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** atos administrativos têm alta incidência na amostra, com enunciados que trocam a regra pela exceção. Os padrões: confundir elementos (competência, finalidade, forma, motivo e objeto) com atributos (presunção de legitimidade, imperatividade, autoexecutoriedade e coercibilidade); tratar a presunção de legitimidade como absoluta, quando admite prova em contrário; e dizer que autorização é ato vinculado, quando, em regra, é discricionária. A convalidação de vício de competência cai com a condição de não haver prejuízo ao interesse público nem a terceiros (art. 55 da Lei 9.784/1999). Na amostra de vinte questões, anulação (ilegalidade) e revogação (conveniência) são cobradas pelo critério de cada ato.',
+      },
     ],
     fontes: [L4717, L9784, SUM473, CF],
     atualizadoEm: ATUALIZADO,
@@ -314,6 +334,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (1) **empregado público também faz concurso** — o inciso II fala em “cargo **ou emprego**”; (2) a prorrogação do concurso é **uma vez** e **por igual período**, não “por até dois anos”; (3) **função de confiança** é **só** para servidor efetivo; cargo em comissão admite pessoa de fora; (4) a estabilidade exige **3 anos** de efetivo exercício **e** aprovação na **avaliação especial de desempenho** por comissão (CF, art. 41, § 4º); (5) o temporário (art. 37, IX) **não** ocupa cargo nem emprego: exerce **função**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra é de questões de Cebraspe que trocam a regra constitucional por uma exceção. Os temas que voltam são as funções de confiança, reservadas a servidores ocupantes de cargo efetivo (art. 37, V, da CF); o cargo em comissão; a contratação temporária; a acumulação de cargos; e a estabilidade, que exige três anos de efetivo exercício e avaliação especial de desempenho (art. 41 da CF), com as hipóteses de perda do cargo do § 1º. Pegadinha frequente: tratar o empregado de estatal, admitido por concurso mas sem estabilidade constitucional, como servidor estatutário. Em oito questões de prova analisadas, o assunto aparece com frequência moderada.',
       },
     ],
     fontes: [CF, L8112, L12550, 'Lei 8.429/1992, art. 2º — https://www.planalto.gov.br/ccivil_03/leis/l8429.htm'],

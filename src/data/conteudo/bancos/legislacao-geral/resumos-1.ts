@@ -68,6 +68,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Pegadinhas: (a) o rol do art. 7º é **exemplificativo** (“entre outras”); (b) não é preciso **coabitação** nem relação heterossexual; (c) a medida protetiva **não depende de B.O.** nem de inquérito; (d) o crime do art. 24-A hoje tem pena de **reclusão de 2 a 5 anos** (Lei 14.994/2024), e não mais detenção de 3 meses a 2 anos; (e) a **violência vicária** (inciso VI, Lei 15.384/2026) é a forma mais nova; (f) a Lei 9.099 não se aplica aos crimes com violência doméstica contra a mulher **independentemente da pena prevista**, ainda que baixa (art. 41).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas provas analisadas, a Lei Maria da Penha aparece com frequência, quase sempre com casos de relação íntima de afeto e de medidas protetivas. A banca cobra o âmbito da violência (art. 5º), que independe de coabitação e de orientação sexual, e as formas do art. 7º, trocando a definição de cada uma: a violência moral, por exemplo, é a conduta que configura calúnia, difamação ou injúria. Também cai a atuação do Ministério Público, que intervém nas causas cíveis e criminais quando não é parte, e a competência do juizado de violência doméstica. A pegadinha recorrente é apresentar a prisão imediata sem ordem judicial como medida que dispensa a decisão do juiz.',
+      },
     ],
     fontes: [LEI_11340, LEI_10778],
     atualizadoEm: ATUALIZADO,

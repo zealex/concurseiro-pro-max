@@ -83,6 +83,11 @@ export const RESUMOS_LIVRO_R06: ResumoTema[] = [
         texto:
           '**Seu e sua são ambíguos.** Em "O policial prendeu o bandido na casa dele", o "dele" esclarece de quem é a casa. Também se desfaz a dúvida com "próprio" ou com vírgulas.\n\n**A posição do possessivo muda o sentido.** "Minha namorada é atenciosa" pressupõe uma só namorada; "Namorada minha é atenciosa" vale para qualquer namorada minha.\n\n**Até e eu.** "Até eu fui convidado" está certo, porque até indica inclusão. "Ela chegou até eu" está errado: aqui até é preposição, e a forma correta é "até mim".\n\n**Consigo e si** se referem só à 3ª pessoa. "Eu não te disse que não trouxesses consigo a garota?" está errado; o certo é "contigo". Use "entre si" quando o sujeito for de 3ª do plural: "Os irmãos discutiam entre si."\n\n**Com nós e com vós** só se admitem quando seguidos de todos, ambos, mesmos, próprios, numeral, aposto explicativo ou oração adjetiva: "Viajou com nós ambos" (certo). Nos demais casos: conosco e convosco.\n\n**O mesmo** equivale só a "a mesma coisa" ou "a mesma pessoa". Retomar substantivo com "o mesmo" (como em "o mesmo encontra-se parado" para falar de um elevador) é tratado pela maioria dos gramáticos como inadequado.\n\n**Três referentes.** Não há respaldo gramatical para retomar três termos com este, esse e aquele; nesse caso, use numerais (o primeiro, o segundo, o terceiro).\n\n**Este e isto anafóricos.** A tradição prefere o valor catafórico, mas alguns gramáticos admitem o anafórico. FGV e Covest já cobraram essa visão; na prova, siga o enunciado.\n\n**Meritíssimo.** Não existe "Vossa Meritíssima". Ao juiz, dirija-se como "Meritíssimo" (ou "Meritíssima"), em vocativo, e a abreviatura é MM.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Cebraspe e FGV dividem a maior parte da amostra (13 questões cada, de 44), com itens que perguntam a qual termo um pronome se refere. Essa é a cobrança central: pronomes oblíquos (o, a, lhe), possessivos (seu, sua) e demonstrativos (este, esse, aquele) podem retomar um termo mais próximo ou mais distante, e a banca troca a referência para testar a leitura. Em FGV, aparecem questões sobre formas de tratamento e sobre a concordância do verbo com “você” e “a gente”. Ao analisar um item, identifique o referente antes de julgar a forma pronominal.',
+      },
     ],
     fontes: [PESTANA],
     atualizadoEm: HOJE,
@@ -159,6 +164,11 @@ export const RESUMOS_LIVRO_R06: ResumoTema[] = [
           '**Partícula apassivadora** (verbo transitivo direto, concorda com o paciente): "Vendem-se casas nesta rua."',
           'Em todos os casos a regra de posição é a mesma; o que muda é a função sintática e a leitura da frase. O capítulo 31 traz a classificação completa do "se".',
         ],
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a amostra tem muitas questões que testam o deslocamento do pronome (“caso o pronome fosse deslocado para...”). A regra cobrada é a atração: palavras de negação, advérbios, pronomes relativos e conjunções subordinativas atraem o pronome para antes do verbo (próclise). Sem esses elementos, o pronome vem depois do verbo (ênclise), e, quando o verbo abre a frase, a ênclise é a regra. Nas provas da FURB, FACET e DECORP, as questões exigem identificar o elemento atrativo, como um pronome relativo ou uma palavra de negação. Quando o item propõe mover o pronome, verifique primeiro o que atrai a posição.',
       },
     ],
     fontes: [PESTANA, PESTANA_31],

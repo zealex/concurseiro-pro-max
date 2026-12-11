@@ -77,6 +77,11 @@ export const RESUMOS_LIVRO_R10: ResumoTema[] = [
           'Orações intercaladas: pouco frequentes, em geral sem função sintática; os valores mais citados são esclarecimento, opinião, desejo, desculpa, permissão e ressalva.',
         ],
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca mistura a análise de orações subordinadas com a identificação de conjunções e de reduções. Em itens Cebraspe, pergunta-se se duas orações iniciadas pelo mesmo conectivo expressam a mesma circunstância, ou se uma oração é completiva, adjetiva ou adverbial. Em FGV, aparecem pedidos de transformação de oração reduzida em desenvolvida, com a alternativa que mantém o sentido e a conjunção certa. Duas pegadinhas se repetem: a conjunção “e”, que pode ter valor adversativo ou causal, e a locução “desde que”, cujo valor muda conforme o modo verbal. Verifique a estrutura antes do sentido.',
+      },
     ],
     fontes: [PESTANA],
     atualizadoEm: HOJE,

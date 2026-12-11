@@ -65,6 +65,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           '**20 + 10** é o prazo para responder; **10** é o prazo para recorrer; **5** é o prazo para a autoridade superior decidir. Não confunda com a ouvidoria da Lei 13.460 (**30 + 30**). Os prazos de sigilo contam **da data de produção** da informação, não do pedido. E informação pessoal **não recebe grau** de sigilo: tem restrição própria de até 100 anos.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a LAI é uma das leis mais cobradas da matéria, com prazos e regras de sigilo como pegadinhas. Padrões: resposta em vinte dias, prorrogável por dez (art. 11, §§ 1º e 2º); recurso de dez dias contra a negativa, dirigido à autoridade superior (art. 15); prazos máximos de sigilo do art. 24, com prorrogação única no caso ultrassecreto; pedido sem exigência de motivação (art. 10, § 3º); e informação sobre violação de direitos humanos que não pode ser sigilosa (art. 21, parágrafo único). Na amostra de onze questões, o tema tem recorrência alta, em várias bancas.',
+      },
     ],
     fontes: [F_L12527, F_D7724, F_L15141],
     atualizadoEm: ATUALIZADO,
@@ -125,6 +130,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Para **dado sensível não existe legítimo interesse nem proteção do crédito**. Órgão público **não leva multa** da ANPD (art. 52, § 3º, só permite os incisos I, IV, V, VI, X, XI e XII). Desde 2026, a sigla ANPD significa **Agência** Nacional de Proteção de Dados (antes era Autoridade); questões antigas usam o nome anterior. Não confunda **pseudonimização** (o dado ainda pode ser ligado ao titular pela informação adicional guardada à parte pelo controlador, art. 13, § 4º) com **anonimização** (art. 12).',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a LGPD é cobrada em casos de órgão público, com troca de papéis e de bases legais. Padrões: confundir controlador (quem decide) com operador (quem trata em nome dele); tratar dado sensível com as bases do art. 7º, quando há lista própria no art. 11, sem legítimo interesse; e pedir sanções que não atingem o poder público (a multa não se aplica, art. 52, § 3º). Também aparece a exigência de base legal para o poder público (art. 23) e a distinção entre dado anonimizado e dado pessoal. Em segurança pública e investigação penal, a lei tem regime próprio (art. 4º). Na amostra de quinze questões, o tema tem recorrência alta.',
       },
     ],
     fontes: [F_L13709, F_L15352],

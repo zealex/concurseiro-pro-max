@@ -56,6 +56,10 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Pegadinhas: (a) Lei Orgânica é **promulgada pela Câmara**, sem sanção do Prefeito; quórum de **2/3**, e não 3/5. (b) Parecer prévio do Tribunal de Contas: a Câmara só o derruba com **2/3**. (c) Contas à disposição por **60** dias, e não 30 ou 90. (d) Municípios **não** aparecem no caput do art. 24. (e) Criação de Município é por **lei estadual**, e não por lei complementar federal; a LC federal só fixa o período.',
       },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 17 questões, e boa parte vem de provas estaduais, com as constituições dos Estados no centro. A banca cobra a repartição de competências: a União legisla privativamente sobre proteção de dados pessoais (art. 22, XXX), e, na competência concorrente, a União fixa normas gerais e os Estados apenas suplementam. Na organização municipal, caem a regra de que o Município não redige constituição, o julgamento do Prefeito pelo Tribunal de Justiça e a intervenção estadual por dívida fundada não paga por dois anos consecutivos (art. 35, I). Os Estados instituem regiões metropolitanas por lei complementar (art. 25, § 3º).',
+      },
     ],
     fontes: [CF, EC_139],
     atualizadoEm: ATUALIZADO,
@@ -107,6 +111,10 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) até a EC 138/2025, a alínea “b” falava em “professor com outro **técnico ou científico**”; a redação vigente é “com outro **de qualquer natureza**”. Questões antigas podem trazer o texto revogado. (b) O concurso vale “**até** dois anos”, prorrogável **uma vez**, por **igual** período. (c) A avaliação **especial** é condição para adquirir a estabilidade; a avaliação **periódica** é causa de perda do cargo. (d) O teto nos Municípios é o subsídio do **Prefeito**, e não o do Vereador. (e) O regresso contra o agente exige **dolo ou culpa**; a responsabilidade do Estado perante a vítima é objetiva. (f) Na improbidade, os direitos políticos são **suspensos**, e não cassados.',
+      },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 46 questões, com foco nos princípios do art. 37, na acumulação de cargos, na estabilidade e no nepotismo. Os itens sobre publicidade exigem caráter educativo, informativo ou de orientação social, e a divulgação de atos em sítio eletrônico oficial é legítima. A banca troca o prazo de validade do concurso, de até dois anos, prorrogável uma vez, e a estabilidade, de três anos de efetivo exercício. No nepotismo, a Súmula Vinculante 13 alcança parentes até o terceiro grau. Na acumulação, a EC 138/2025 é cobrada para a carreira de professor. Fique com os números do texto vigente.',
       },
     ],
     fontes: [CF, EC_138, EC_140, SV_13],
@@ -164,6 +172,10 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) na linha sucessória, a **Câmara** vem antes do Senado. (b) A emenda constitucional **não** passa por sanção presidencial. (c) A CPI **não** pune: ela encaminha as conclusões ao MP. (d) O TCU **não julga** as contas do Presidente; ele emite parecer prévio. (e) Quem suspende a execução de lei declarada inconstitucional pelo STF no controle difuso é o **Senado**. (f) O **Prefeito não** propõe ADI no STF.',
+      },
+      {
+        tipo: 'atencao',
+        texto: '**Como cai nas provas:** a amostra tem 36 questões, com forte presença de Cebraspe. A banca troca a autoridade que exerce cada controle: é o Congresso, e não o Senado, que susta atos normativos do Executivo que exorbitem o poder regulamentar. Em crime de responsabilidade, a Câmara autoriza e o Senado julga o Presidente; a denúncia por crime comum é do PGR perante o STF. Também cai a CPI, que tem poderes de investigação próprios das autoridades judiciais, dentro dos limites da Constituição. As funções essenciais à Justiça são testadas pela independência funcional do Ministério Público e da Defensoria.',
       },
     ],
     fontes: [CF, EC_139],

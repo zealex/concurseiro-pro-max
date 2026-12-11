@@ -80,6 +80,11 @@ export const RESUMOS_LIVRO_R15: ResumoTema[] = [
         tipo: 'atencao',
         texto: '**Trocar conectivo sem checar a relação.** “No entanto” indica oposição, e não conclusão. Se a ideia é de consequência, o conectivo correto é “portanto”, “por isso” ou “logo”. Antes de trocar, identifique o sentido.\n\n**Repetição sem progressão.** Cada segmento precisa acrescentar informação nova. Repetir a mesma ideia com outras palavras faz o texto girar em torno de si mesmo, salvo quando a repetição é enfática.\n\n**Continuidade gramatical.** Em questões de continuidade textual, a banca costuma pedir a sequência “coesa, coerente e gramaticalmente correta”. Elimine primeiro as alternativas com erro de regência, crase, concordância, pronome ou pontuação; costuma ser o caminho mais rápido.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a coesão aparece sobretudo em itens que propõem trocar um conectivo ou um pronome e perguntam se o texto continua correto e coerente. A banca testa três pontos: o valor semântico do conector (oposição, causa, conclusão, explicação), o termo retomado pelo pronome e a possibilidade de elipse. Muitos itens são considerados errados porque a troca altera a relação lógica, ainda que a frase continue gramatical. Quando o item afirma que a substituição “não prejudica” o sentido, verifique primeiro o valor do conector original e o referente do pronome.',
+      },
     ],
     fontes: [PESTANA_35],
     atualizadoEm: HOJE,
@@ -147,6 +152,11 @@ export const RESUMOS_LIVRO_R15: ResumoTema[] = [
       {
         tipo: 'atencao',
         texto: '**Uniformidade de tratamento.** Se o texto começa com “tu”, verbos e pronomes devem seguir essa pessoa até o fim. Misturar “tu” e “você” no mesmo discurso quebra a uniformidade e costuma aparecer como erro ou incoerência.\n\n**Falada não é sinônimo de coloquial; escrita não é sinônimo de erudição.** Um seminário formal é oral e pode seguir a norma culta; uma crônica pode usar linguagem coloquial de propósito.\n\n**Situação antes do julgamento.** Antes de julgar uma frase como adequada ou não, identifique a situação (formal ou informal). Um desvio natural numa conversa entre amigos pode estar errado num requerimento.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca cobra a classificação de trechos (formal, informal, coloquial, popular) e a adequação de uma substituição ao contexto. Em itens Cebraspe, é comum trocar uma expressão informal por uma forma padrão e perguntar se a formalidade do texto aumenta. Em questões FGV, aparecem diálogos, mensagens e letras de música, nos quais o candidato deve apontar a marca de informalidade (gíria, elipse, abreviação, contração) ou a frase que segue a norma culta. Lembre que linguagem informal não é, por si, erro: o problema está na incoerência entre o registro e a situação.',
       },
     ],
     fontes: [PESTANA_36],
@@ -217,6 +227,11 @@ export const RESUMOS_LIVRO_R15: ResumoTema[] = [
       {
         tipo: 'atencao',
         texto: '**Pronome relativo com preposição.** “Que” e “o qual” são trocáveis, mas, depois de preposição, a forma precisa acompanhar a regência: “a coordenadora a que devo o emprego” = “à qual devo o emprego” (crase de “a” + “a qual”). “Onde” só se usa para lugar.\n\n**Desde que.** Equivale a “se” apenas quando indica condição (“Desde que vocês entendam” = “Se vocês entenderem”). Com sentido de tempo, não há essa troca.\n\n**Causa e consequência.** “Porque” antecede a causa e “portanto” antecede a consequência. Ao trocar um pelo outro, a ordem das orações precisa ser invertida.\n\n**Sentido intacto?** Antes de aceitar uma reescritura, confirme se a troca não criou ambiguidade, não alterou quantificadores (“todos” x “alguns”) e não quebrou a regência do novo termo.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a banca apresenta um período e uma proposta de reescrita, e o item é certo apenas se a nova versão mantiver a correção e o sentido. As mudanças mais testadas são o deslocamento de termos (advérbio, adjunto), a troca de conectivos, a alteração de vírgulas e maiúsculas e a substituição de pronomes. Muitos itens têm forma gramatical correta e sentido alterado; outros preservam o sentido, mas erram na concordância ou na regência. Faça os dois testes, sempre nesta ordem: primeiro a correção, depois a equivalência de sentido. Uma única falha basta para marcar o item como errado.',
       },
     ],
     fontes: [PESTANA_37],

@@ -71,6 +71,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           'Intranet **não** é sinônimo de rede desconectada da internet, nem exige protocolos próprios. E **navegação anônima não é anonimato**: ela só deixa de guardar dados no próprio computador.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 39 questões analisadas, o assunto se divide em três blocos: **navegador** (abas, extensões, histórico, janela anônima, cookies e pop-ups), **busca** (aspas, operador site: e filtros) e **conceitos de rede** (internet, intranet e extranet). A banca costuma reaproveitar um enunciado trocando um detalhe: apagar o histórico não apaga os arquivos baixados, e cookies não são vírus. Na busca, o operador de site é site:, e outro termo erra o item mesmo que a palavra pesquisada esteja certa. Nas questões de intranet e extranet, o ponto decisivo costuma ser quem tem acesso à rede.',
+      },
     ],
     fontes: [
       CERT_LIVRO,
@@ -143,6 +148,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**SMTP envia; POP3 e IMAP recebem.** IMAP mantém as mensagens no servidor; POP3 baixa. E **Responder a todos não alcança quem estava em Cco**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 12 questões analisadas, o tema cobra o uso dos campos do cabeçalho. **Cc** envia cópia com todos os destinatários visíveis; **Cco** oculta os endereços dos demais. “Responder a todos” inclui os endereços de Para e Cc, mas não os de Cco. Também aparecem **POP3 × IMAP** (o IMAP mantém as mensagens no servidor), **marcadores** do Gmail, anexos bloqueados por macro e atalhos do Outlook. A banca costuma trocar a função de um campo ou de um protocolo e pede a alternativa certa.',
       },
     ],
     fontes: [
@@ -230,6 +240,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           '**Worm não precisa de hospedeiro; vírus precisa.** **Rootkit** mantém o acesso (não o obtém). **Assinatura digital não dá sigilo.** **Incremental** restaura com o completo + todos os incrementais; **diferencial**, com o completo + o último diferencial. Senha + pergunta secreta **não** é dois fatores (ambas são “algo que você sabe”).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 42 questões analisadas, o tema reúne tipos de código malicioso (vírus, worm, trojan, ransomware, keylogger, botnet), **DDoS**, **phishing** e **pharming**. Também voltam o **firewall** (filtra tráfego e não substitui o antivírus), o **backup** (na restauração, incremental e diferencial exigem caminhos diferentes) e a **criptografia** (sigilo se cifra com a chave pública do destinatário; a assinatura usa a chave privada do autor). A banca usa afirmações absolutas, como “o firewall analisa todos os arquivos”, para tornar errado o item. Diante de um ataque descrito no enunciado, identifique primeiro o tipo e só depois leia as alternativas.',
+      },
     ],
     fontes: [
       CERT_FASC + ' (Códigos Maliciosos, jul./2023; Backup, maio/2023; Autenticação)',
@@ -298,6 +313,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**IaaS: o cliente cuida do sistema operacional; SaaS: o cliente só usa.** E guardar na nuvem **não transfere toda a responsabilidade** ao provedor: senha fraca e link aberto continuam sendo problema do usuário.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 16 questões analisadas, a banca cobra os modelos **IaaS**, **PaaS** e **SaaS** e a divisão de responsabilidades entre cliente e provedor. No PaaS, a organização não gerencia a infraestrutura de hardware nem os sistemas operacionais, mas continua responsável pelos dados e pelas aplicações que publica. A segurança na nuvem é compartilhada, e o item que a atribui só ao provedor costuma estar errado. Também aparecem a nuvem híbrida e as funções de compartilhamento do OneDrive, do Teams e do Google Drive (Visualizar, Editor, coautoria). Trate sincronização como algo diferente de backup, porque o item que os iguala costuma estar errado.',
       },
     ],
     fontes: [
@@ -379,6 +399,11 @@ export const RESUMOS_2: ResumoTema[] = [
         texto:
           '**DNS = nomes; DHCP = distribuição automática de IP.** **HTTPS = 443; HTTP = 80.** **Switch** entrega só ao destino; **hub** repete para todos. IPv4 tem 32 bits, IPv6 tem 128.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 14 questões analisadas, as bancas cobram o papel de **hub**, **switch** e **roteador**, o funcionamento do **DHCP** (concessão de endereço IP por tempo determinado), **TCP × IP**, **IPv4 × IPv6**, **VLAN** e **VPN**, além de portas padrão como HTTP e HTTPS. Um erro frequente é tratar o hub como mais eficiente que o switch: o switch encaminha os dados só ao destino. Também se cobra a conversão de velocidade, em que Gbps (bits) e GB (bytes) diferem por um fator de 8.',
+      },
     ],
     fontes: [
       'IANA — Service Name and Transport Protocol Port Number Registry: https://www.iana.org/assignments/service-names-port-numbers',
@@ -448,6 +473,11 @@ export const RESUMOS_2: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**Documento interno = criado no editor do SEI; externo = arquivo produzido fora e incluído.** **Restrito** é visto pelas unidades por onde o processo passou; **sigiloso**, só por quem tem credencial. Restrito e sigiloso **exigem hipótese legal**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 4 questões analisadas, o tema aparece pouco, então não há um padrão firme. A amostra cobra a **juntada** de documentos entre processos, que mantém o histórico de tramitação, a **assinatura** de documentos (depois dela, o documento não é editado), a regra de **sigilo** na classificação de documentos e o uso de **blocos internos** para organizar processos por assunto. Por ser pouco cobrado, vale estudar as regras de nível de acesso e as funções básicas do sistema, em vez de decorar casos específicos.',
       },
     ],
     fontes: [

@@ -94,6 +94,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           '**Pegadinhas clássicas:** (1) proposição falsa continua sendo proposição; (2) “ou… ou…” indica disjunção **exclusiva**, enquanto o “ou” isolado, salvo aviso em contrário, é **inclusivo**; (3) condicional com antecedente falso é sempre verdadeiro; (4) para contar linhas, conte apenas as letras **distintas**.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece de duas formas. A primeira é a **leitura de frases** em linguagem comum, em que a banca pede o número de linhas da tabela-verdade (2 elevado ao número de proposições simples distintas) ou a classificação do que é proposição. Frases interrogativas, exclamativas e ordens não são proposições. A segunda é a **avaliação de valores lógicos** com um conectivo principal, sobretudo o condicional, que só é falso quando o antecedente é verdadeiro e o consequente é falso. Nas provas analisadas, o tema aparece em itens de Certo ou Errado sobre fórmulas com três letras. Pegadinha: contar uma proposição repetida como se fosse diferente ao calcular o número de linhas.',
+      },
     ],
     fontes: [CARVALHO_CAMPOS, ALENCAR],
     atualizadoEm: CONFERIDO,
@@ -168,6 +173,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**Pegadinhas:** (1) negar “p e q” como “não p e não q” está **errado** — o conectivo tem de mudar; (2) a negação de um condicional **não é** outro condicional: é uma conjunção; (3) recíproca e inversa nunca equivalem ao condicional; (4) “Não é verdade que…” nega a frase inteira: aplique De Morgan; (5) ~p ↔ ~q é equivalente a p ↔ q, e não à sua negação.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** é o tema mais cobrado em lógica entre os analisados, com dezenas de questões de equivalência e negação. Os três padrões são: **negação** de "e", de "ou" e de "se ... então", sempre trocando o conectivo e negando os termos, e não apenas um sinal; **equivalência do condicional**, pois p → q equivale a ~p ∨ q e à contrapositiva ~q → ~p, mas nunca à recíproca q → p; e **frases com "ou" e "e" em linguagem comum**, em que a banca troca a ordem das partes. Muitas alternativas erradas são a recíproca, a inversa ou uma negação feita pela metade. Para conferir, escolha valores V e F para as partes e compare as duas colunas.',
       },
     ],
     fontes: [CARVALHO_CAMPOS, ALENCAR],
@@ -245,6 +255,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           '**Pegadinhas:** (1) [(p → q) ∧ q] → p parece modus ponens, mas é a falácia de **afirmar o consequente** e falha em p = F, q = V — é contingência; (2) basta **uma** linha F para deixar de ser tautologia; (3) não confunda **contradição** (proposição sempre falsa) com proposições **contraditórias** (um par em que uma é a negação da outra).',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece como classificação: a banca apresenta uma fórmula ou uma tabela e pede se é tautologia, contradição ou contingência. A amostra é pequena (oito questões), mas o padrão é constante. Um atalho é lembrar que uma proposição do tipo "se A, então A ou B" é sempre verdadeira, por ser uma disjunção que contém A. Outra forma cobrada é a equivalência entre duas fórmulas, que vira tautologia quando o bicondicional entre elas é sempre verdadeiro, como em (P → Q) ↔ (~P ∨ Q). Pegadinha: uma fórmula verdadeira em algumas linhas, e não em todas, é contingência, não tautologia.',
+      },
     ],
     fontes: [CARVALHO_CAMPOS, ALENCAR],
     atualizadoEm: CONFERIDO,
@@ -319,6 +334,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           '**Pegadinhas:** (1) premissas verdadeiras não tornam um argumento válido, e premissa falsa não o torna inválido; (2) “Se chover, adio. Não choveu. Logo, não adiei” é **negação do antecedente** — inválido; (3) “Se chover, adio. Adiei. Logo, choveu” é **afirmação do consequente** — inválido; (4) a conclusão precisa ser **necessária**: algo apenas compatível com as premissas não basta.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece em duas formas. Na primeira, o candidato identifica a **forma válida** do argumento (modus ponens, modus tollens e silogismo hipotético) ou aponta a **falácia** (afirmar o consequente, negar o antecedente). Na segunda, a banca dá premissas verdadeiras e pede a conclusão obrigatória, ou o que se segue com certeza. Cebraspe também cobra a classificação de falácias do discurso, como o apelo à consequência e a generalização excessiva, em textos de argumentação. Pegadinha: uma conclusão pode ser verdadeira sem que o argumento seja válido. Na dúvida, pergunte se é possível ter premissas verdadeiras e conclusão falsa.',
+      },
     ],
     fontes: [CARVALHO_CAMPOS, COPI],
     atualizadoEm: CONFERIDO,
@@ -381,6 +401,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**Pegadinhas:** (1) a negação de “Todo A é B” é “Algum A não é B”, **nunca** “Nenhum A é B” — esta é a **contrária**, e as duas podem ser falsas ao mesmo tempo; (2) a negação de “Algum A é B” é “Nenhum A é B”, e não “Algum A não é B”; (3) num silogismo com duas premissas particulares (as duas com “algum”), nenhuma conclusão sobre os termos que não se repetem é garantida.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema é cobrado sobretudo como **negação** de frases com "todo", "algum" e "nenhum", e como conclusão de duas premissas com quantificadores. A negação de "todo A é B" é "algum A não é B". A negação de "nenhum A é B" é "algum A é B". A negação de "algum A é B" é "nenhum A é B". Pegadinha típica: negar "todo A é B" com "nenhum A é B", que é outra afirmação e não a negação. Em conclusões de silogismo, a banca pede o que é obrigatoriamente verdadeiro: se a conclusão vale só em um caso possível, a alternativa está errada. A amostra é pequena, com dez questões.',
       },
     ],
     fontes: [CARVALHO_CAMPOS, COPI],
@@ -455,6 +480,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           '**Pegadinhas:** (1) o alfabeto oficial tem **26 letras** (K, W e Y incluídos) — confira se o enunciado diz outra coisa; (2) em “daqui a n dias”, não conte o dia de hoje; (3) do 1º ao 10º termo há **9** saltos, não 10; (4) não pare no primeiro padrão que “quase” funciona.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece em três formatos. O mais frequente é a **sequência numérica** com padrão de diferenças (as diferenças formam outra sequência, de segunda ordem, como em 3, 7, 13, 21, 31, ...) ou de quociente. O segundo é a **sequência cíclica**, em que a questão pede a letra ou o número na posição n: divida n pelo tamanho do ciclo e use o resto. O terceiro é o **número que destoa** do conjunto, que costuma exigir testar uma propriedade, como ser múltiplo de 3 ou ser primo. Em recorrências, a banca pede um termo distante, como o 2024º. Pegadinha: confundir resto zero com o último termo do ciclo.',
+      },
     ],
     fontes: [CARVALHO_CAMPOS, 'IEZZI, Gelson; HAZZAN, Samuel. Fundamentos de Matemática Elementar, vol. 4: Sequências, Matrizes, Determinantes e Sistemas (referência geral).'],
     atualizadoEm: CONFERIDO,
@@ -520,6 +550,11 @@ export const RESUMOS: ResumoTema[] = [
         texto:
           '**Pegadinhas:** (1) “só um mente” e “só um diz a verdade” são condições diferentes: releia o enunciado; (2) ninguém, veraz ou mentiroso, pode afirmar “eu sou mentiroso”; (3) se “A diz: A e B somos mentirosos”, A mente e B é veraz; (4) teste todas as hipóteses antes de marcar.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** a associação aparece com "pessoas e atributos" (profissão, cidade, cor, altura) e com "verdades e mentiras". Nas questões de tabela, a banca pede a associação de um atributo a uma pessoa, e a melhor estratégia é começar pela pista mais restritiva, a que elimina duas possibilidades de uma vez. Nas de verdades e mentiras, o padrão é "só um diz a verdade" ou "só um mente", com afirmações que se contradizem entre si. Cebraspe cobra as mesmas situações em itens de Certo ou Errado, com a mesma lógica. Pegadinha: parar no primeiro cenário que parece bom, sem testar todas as pistas.',
+      },
     ],
     fontes: [CARVALHO_CAMPOS],
     atualizadoEm: CONFERIDO,
@@ -584,6 +619,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**Pegadinhas:** (1) “usam A” inclui quem também usa B; “usam **só** A” não; (2) somar n(A) + n(B) sem descontar a interseção conta duas vezes quem está nos dois; (3) número de subconjuntos é 2ⁿ (com o vazio), e os não vazios são 2ⁿ − 1; (4) A − B é diferente de B − A.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** conjuntos aparecem sobretudo em problemas de pesquisa com dois ou três grupos. O padrão é: a banca dá o total, o tamanho de cada grupo e as interseções, e pede quantos não estão em nenhum deles, ou quantos estão em exatamente um. A conta é a fórmula da união, n(A ∪ B) = n(A) + n(B) − n(A ∩ B), com o complemento obtido pela diferença para o total. Nas questões de três conjuntos, a banca cobra a soma das regiões e a ordem de preenchimento do diagrama, de dentro para fora. Algumas alternativas são faixas ("mais de 105 e menos de 115"), o que exige calcular o valor exato antes de comparar. Pegadinha: confundir "pelo menos um" com "exatamente um".',
       },
     ],
     fontes: [IEZZI_1, CARVALHO_CAMPOS],
@@ -681,6 +721,11 @@ export const RESUMOS: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**Pegadinhas:** (1) lei **não** é teoria “promovida”, nem teoria é hipótese “quase provada”: lei descreve, teoria explica; (2) correlação forte continua não provando causa; (3) a indução amplia o conhecimento, mas não garante a conclusão; a dedução garante, mas não vai além do que está nas premissas; (4) controle negativo detecta **falso-positivo**; controle positivo detecta **falso-negativo**.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** o tema aparece pouco: nas provas analisadas, há só três questões, todas sobre um gestor que tira conclusões de um indicador de desempenho. O padrão é avaliar se a **conclusão** é válida: ela é válida quando se baseia em dados relevantes e não ignora variáveis importantes, como a satisfação dos servidores quando o assunto é desempenho. Cebraspe também cobra a diferença entre causa e correlação, e a generalização a partir de um único indicador. Pegadinha: a alternativa que diz que um indicador isolado basta para justificar decisões costuma estar errada.',
       },
     ],
     fontes: [

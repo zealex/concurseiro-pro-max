@@ -120,6 +120,11 @@ export const RESUMOS_3: ResumoTema[] = [
         texto:
           'Pegadinhas: (a) o ponto mais alto do RS é o **Monte Negro (1.398 m)**, mas o ponto mais alto do **Sul** é o **Pico Paraná (PR)**; (b) o Pampa ocupa a **metade sul** do estado, e não o norte; (c) a Mata Atlântica gaúcha conserva só cerca de 8% de remanescentes; (d) o RS é o **maior** estado do Sul em área, mas, desde o Censo 2022, **não é o mais populoso** (o PR é); (e) “laguna dos Patos” é a forma usada pelo Atlas do governo do RS.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas três questões analisadas, a banca cobrou a região de um município (como o Noroeste gaúcho), o bioma Pampa (sua extensão e a localização na metade sul), a associação entre regiões turísticas e descrições, e afirmativas V ou F sobre a extensão e o relevo do estado. O padrão é inverter a metade sul e a metade norte, ou trocar o peso do Pampa no território. A amostra é pequena: confirme cada afirmativa no mapa oficial do estado.',
+      },
     ],
     fontes: [IBGE_CENSO, IBGE_ESTIMATIVA, IBGE_REGIOES, RS_ATLAS],
     atualizadoEm: ATUALIZADO,
@@ -178,6 +183,11 @@ export const RESUMOS_3: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Pegadinhas: (a) **data da lei ≠ data da instalação**; (b) **população do Censo 2022 ≠ estimativa** (o IBGE atualiza a estimativa todo ano), e o enunciado costuma dizer qual quer; (c) a lista de **limítrofes** costuma vir com um município **vizinho do vizinho** como intruso; (d) “colonização alemã” e “imigração italiana” não se confundem, porque muitos municípios do Sul tiveram as duas, em ondas diferentes; (e) prefeito e vice mudam a cada quatro anos, então confira antes da prova.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** nas 58 questões analisadas, de várias bancas e estados, a banca cobra dados do IBGE (população, área e município de origem), a lei de criação e o município-mãe, a origem do nome e a colonização, a principal atividade econômica, a hidrografia local e festas e símbolos. O padrão é trocar a data da lei pela da instalação, o município-mãe por um vizinho, o Censo pela estimativa e o rio principal por outro da região. Leia o enunciado e confirme qual data ou fonte ele pede.',
       },
     ],
     fontes: [IBGE_CIDADES, IBGE_CENSO, CF],

@@ -71,6 +71,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           '**Software livre não precisa ser gratuito.** O que o define são as quatro liberdades (executar, estudar e adaptar — o que exige acesso ao código-fonte —, redistribuir e distribuir versões modificadas). E **freeware** é gratuito, mas costuma ter código fechado.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 11 questões analisadas, o tema cobra sobretudo a função de cada componente. O padrão é separar a memória **volátil** (RAM e cache, que perdem o conteúdo sem energia) do armazenamento **persistente** (HD, SSD e ROM). A banca também testa o **RAID**: no RAID 0 o desempenho aumenta, mas não há redundância, então a falha de um disco pode causar perda de dados. Outro foco são as **unidades de medida** (bit, byte, Gbps e GB) e siglas da área, como PPM na digitalização. Quando o enunciado troca um componente por outro, a resposta costuma estar na função, e não no nome.',
+      },
     ],
     fontes: [
       'Free Software Foundation — O que é o software livre?: https://www.gnu.org/philosophy/free-sw.pt-br.html',
@@ -157,6 +162,11 @@ export const RESUMOS_1: ResumoTema[] = [
         texto:
           'Três pegadinhas campeãs: (1) **Shift+Delete** não passa pela Lixeira; (2) apagar o **atalho** não apaga o original; (3) **Win+D** mostra a área de trabalho e **Win+M** minimiza — a banca troca um pelo outro. O **Win+V** só mostra o histórico depois de ativado.',
       },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 42 questões analisadas, o tema cobra atalhos (Win+E, Win+D, Ctrl+Shift+Esc), ferramentas nativas como o Gerenciador de Tarefas, o Visualizador de Eventos e o Sensor de Armazenamento, e o comportamento de arquivos ao copiar ou mover. Ao mover um arquivo para outra unidade, ele passa a seguir as **permissões da pasta de destino**, e a banca testa esse ponto como se o arquivo mantivesse as permissões originais. Também troca a versão do Windows (XP, 7, 8, 10 ou 11) para verificar se o item vale para a versão citada. Palavras absolutas, como “sempre” ou “somente”, tornam errado um item que vale apenas com ressalva.',
+      },
     ],
     fontes: [
       MS_WINDOWS,
@@ -230,6 +240,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           '**mv** também **renomeia**: é o comando que as bancas cobram para isso (o rename, presente em algumas distribuições, renomeia em lote e não é o padrão cobrado). **rmdir** não apaga diretório com conteúdo; para isso, **rm -r**. E lembre: **cd ..** sobe um nível; **cd ~** vai para a pasta pessoal.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 8 questões analisadas, o tema aparece quase sempre em sequências de comandos. A banca cobra a diferença entre **>** (sobrescreve) e **>>** (acrescenta ao final), o efeito de **mv** (move e também renomeia) e o que cada diretório guarda: **/etc** (configurações), **/home** (dados dos usuários), **/tmp** (arquivos temporários) e **/dev** (arquivos de dispositivos, e não dados de aplicativos). Em permissões, cobra-se a leitura de números como 755. A pegadinha mais comum é trocar o operador ou o diretório em uma sequência que, no resto, parece correta.',
       },
     ],
     fontes: [
@@ -312,6 +327,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Antes de responder sobre atalho, veja **qual programa** o enunciado cita. Ctrl+B: salvar no Word em português, negrito no Writer. Ctrl+S: sublinhado no Word em português, salvar no Writer. Ctrl+N: negrito no Word em português, novo documento no Writer.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 37 questões analisadas, o tema mistura Word e LibreOffice Writer. O que mais aparece é **estilos** (títulos com numeração automática), **Pincel de Formatação**, **repetir linhas de cabeçalho** em tabelas que atravessam páginas, **controle de alterações**, **quebras de seção**, verificação de acessibilidade e proteção de macros. A banca troca o nome do menu ou da aba para testar se o aluno sabe onde cada recurso fica. Na colagem, cobra-se a diferença entre colar com e sem formatação. Atenção às duas versões de software citadas no enunciado, porque os caminhos de menu mudam entre elas.',
       },
     ],
     fontes: [MS_WORD, LO_GERAL, 'Ajuda do LibreOffice — Teclas de atalho do Writer: https://help.libreoffice.org/latest/pt-BR/text/swriter/04/01020000.html'],
@@ -424,6 +444,11 @@ export const RESUMOS_1: ResumoTema[] = [
         tipo: 'atencao',
         texto:
           'Três armadilhas de banca: (1) **=SOMA(A1;A4)** soma só duas células; (2) **=-2^2 = 4** no Excel, porque a negação vem antes da potência; (3) **MÉDIA** ignora células vazias, mas conta as que têm zero. Na cópia de fórmula, ande o mesmo número de linhas e colunas e congele apenas o que tem $.',
+      },
+      {
+        tipo: 'atencao',
+        texto:
+          '**Como cai nas provas:** Nas 34 questões analisadas, o tema gira em torno de **referências** ($ fixa linha ou coluna), **funções de busca** (PROCV com o quarto argumento FALSO para correspondência exata, PROCX, ÍNDICE com CORRESP), funções condicionais (SE, SOMASE, CONT.SE) e recursos como **Validação de Dados**, **Filtro** e **Proteger Planilha**. A banca altera um argumento ou a ordem dos argumentos para tornar errada a fórmula. Também cobra a diferença entre MÉDIA e MÉDIAA, que tratam textos de forma diferente, e a precedência dos operadores. Ler a fórmula inteira antes de marcar evita a maior parte dessas armadilhas.',
       },
     ],
     fontes: [
