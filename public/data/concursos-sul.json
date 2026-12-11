@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T09:48:25.036Z",
+  "generatedAt": "2026-12-11T03:37:36.590Z",
   "escopo": "Concursos e processos seletivos que exigem graduação em Medicina, em todo o Brasil",
   "sources": [
     {
       "nome": "PCI Concursos",
       "ok": true,
-      "itens": 668,
-      "medicos": 104,
+      "itens": 671,
+      "medicos": 35,
       "erro": null,
       "essencial": true
     },
     {
       "nome": "Concursos no Brasil",
       "ok": true,
-      "itens": 713,
-      "medicos": 84,
+      "itens": 734,
+      "medicos": 20,
       "erro": null,
       "essencial": true
     },
@@ -54,7 +54,7 @@
     {
       "nome": "Diários Oficiais dos Municípios",
       "ok": true,
-      "itens": 194,
+      "itens": 169,
       "medicos": 6,
       "erro": null,
       "essencial": false
@@ -62,8 +62,579 @@
   ],
   "concursos": [
     {
+      "id": "al-canapi-prefeitura-medicina-geral-especialidades-2026",
+      "titulo": "Prefeitura Municipal de Canapi: EDITAL DE CONCURSO PÚBLICO N° 001/2026 DE 10 DE DEZEMBRO DE 2026 · Diário Oficial dos Municípios",
+      "orgao": "Prefeitura Municipal de Canapi",
+      "cidade": "Canapi",
+      "uf": "AL",
+      "tipo": "concurso",
+      "tag": "medicina-geral-especialidades",
+      "subcategoria": "clinico-esf-plantonista",
+      "cargos": [
+        {
+          "nome": "Médico Clínico Geral",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "clinico-esf-plantonista",
+          "vagas": null,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Família e Comunidade",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": null,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        }
+      ],
+      "vagasTotal": null,
+      "remuneracaoMax": null,
+      "cargaHoraria": null,
+      "banca": "Instituto",
+      "inscricoes": {
+        "inicio": "2026-12-10",
+        "fim": "2026-12-10"
+      },
+      "dataProva": "2026-12-11",
+      "editalUrl": "https://www.diariomunicipal.com.br/ama/materia/225506BA",
+      "inscricaoUrl": null,
+      "relacionados": [],
+      "fonte": "diario-oficial",
+      "fonteUrl": "https://www.diariomunicipal.com.br/ama/materia/225506BA",
+      "ano": 2026,
+      "edital": "1/2026",
+      "firstSeenAt": "2026-12-11T03:37:36.590Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": true,
+      "observacoes": null
+    },
+    {
+      "id": "mg-bambui-fundacao-hospitalar-medicina-geral-especialidades-2026",
+      "titulo": "Fhemig - MG abre processo seletivo para profissionais de nível superior em Bambuí",
+      "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+      "cidade": "Bambuí",
+      "uf": "MG",
+      "tipo": "processo-seletivo",
+      "tag": "medicina-geral-especialidades",
+      "subcategoria": "clinico-esf-plantonista",
+      "cargos": [
+        {
+          "nome": "Médico Generalista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "clinico-esf-plantonista",
+          "vagas": 4,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": "24h semanais"
+        },
+        {
+          "nome": "Médico Clínico",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "clinico-esf-plantonista",
+          "vagas": 5,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": "12h ou 24h semanais"
+        }
+      ],
+      "vagasTotal": 9,
+      "remuneracaoMax": 7040.85,
+      "cargaHoraria": "24h semanais",
+      "banca": "Fhemig",
+      "inscricoes": {
+        "inicio": "2026-12-15",
+        "fim": "2026-12-21"
+      },
+      "dataProva": null,
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-processo-seletivo-para-profissionais-de-nivel-superior-em-bambui",
+      "inscricaoUrl": null,
+      "relacionados": [],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-processo-seletivo-para-profissionais-de-nivel-superior-em-bambui",
+      "ano": 2026,
+      "edital": "199/2026",
+      "firstSeenAt": "2026-12-10T17:55:18.000Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": true,
+      "observacoes": "EDITAL Nº 199/2026 — disponível na página da notícia (PCI)"
+    },
+    {
+      "id": "mg-belo-horizonte-fundacao-hospitalar-pericia-medica-2026",
+      "titulo": "Fhemig - MG abre seleção para médicos com salários de R$ 7.040,85",
+      "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "tipo": "processo-seletivo",
+      "tag": "pericia-medica",
+      "subcategoria": null,
+      "cargos": [
+        {
+          "nome": "Médico Auditor",
+          "tag": "pericia-medica",
+          "subcategoria": null,
+          "vagas": 1,
+          "cadastroReserva": true,
+          "remuneracao": null,
+          "cargaHoraria": null
+        }
+      ],
+      "vagasTotal": 1,
+      "remuneracaoMax": 7040.85,
+      "cargaHoraria": null,
+      "banca": "Fhemig",
+      "inscricoes": {
+        "inicio": "2026-12-11",
+        "fim": "2026-12-17"
+      },
+      "dataProva": null,
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-para-medicos-com-salarios-de-7040",
+      "inscricaoUrl": null,
+      "relacionados": [],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-para-medicos-com-salarios-de-7040",
+      "ano": 2026,
+      "edital": "196/2026",
+      "firstSeenAt": "2026-12-10T17:54:36.000Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": true,
+      "observacoes": "EDITAL Nº 196/2026 — disponível na página da notícia (PCI)"
+    },
+    {
+      "id": "pr-curitiba-feas-medicina-geral-especialidades-2026",
+      "titulo": "Feas de Curitiba - PR abre dois processos seletivos com 31 vagas e cadastro reserva",
+      "orgao": "FEAS - Fundação Estatal de Atenção à Saúde",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "tipo": "processo-seletivo",
+      "tag": "medicina-geral-especialidades",
+      "subcategoria": "especialidades",
+      "cargos": [
+        {
+          "nome": "Médico Cirurgião Vascular",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Emergencista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Endocrinologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Especialista em Endoscopia Digestiva",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Gastroenterologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Geriatra",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Ginecologista e Obstetra",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Ortopedista Traumatologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Pediatra",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Proctologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Coloproctologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Radiologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        }
+      ],
+      "vagasTotal": 12,
+      "remuneracaoMax": 11788.93,
+      "cargaHoraria": null,
+      "banca": "FEAS",
+      "inscricoes": {
+        "inicio": "2026-12-11",
+        "fim": "2027-01-04"
+      },
+      "dataProva": null,
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/feas-de-curitiba-pr-abre-dois-processos-seletivos-com-31-vagas-e-cadastro-reserva",
+      "inscricaoUrl": null,
+      "relacionados": [
+        {
+          "rotulo": "Também em concursos-no-brasil",
+          "url": "https://concursosnobrasil.com/concursos/pr/2026/12/10/feas-pr-oferece-31-vagas-em-processo-seletivo/"
+        }
+      ],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/feas-de-curitiba-pr-abre-dois-processos-seletivos-com-31-vagas-e-cadastro-reserva",
+      "ano": 2026,
+      "edital": "4/2026",
+      "firstSeenAt": "2026-12-10T16:30:25.000Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": true,
+      "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DE PESSOAL Nº 004/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DE PESSOAL Nº 005/2026 — disponível na página da notícia (PCI)"
+    },
+    {
+      "id": "mg-sabara-fundacao-hospitalar-medicina-geral-especialidades-2026",
+      "titulo": "Fhemig - MG abre seleção com sete vagas e cadastro reserva em Sabará",
+      "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+      "cidade": "Sabará",
+      "uf": "MG",
+      "tipo": "processo-seletivo",
+      "tag": "medicina-geral-especialidades",
+      "subcategoria": "clinico-esf-plantonista",
+      "cargos": [
+        {
+          "nome": "Médico Anestesiologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 4,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Especialista em Clínica Médica",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "clinico-esf-plantonista",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Medicina de Família",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico em Cirurgia da Mão",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        }
+      ],
+      "vagasTotal": 7,
+      "remuneracaoMax": 6721.65,
+      "cargaHoraria": null,
+      "banca": "Fhemig",
+      "inscricoes": {
+        "inicio": "2026-12-14",
+        "fim": "2026-12-18"
+      },
+      "dataProva": null,
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-com-sete-vagas-e-cadastro-reserva-em-sabara",
+      "inscricaoUrl": null,
+      "relacionados": [],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-selecao-com-sete-vagas-e-cadastro-reserva-em-sabara",
+      "ano": 2026,
+      "edital": null,
+      "firstSeenAt": "2026-12-10T13:54:33.000Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": true,
+      "observacoes": "REGULAMENTO Nº 194/2026 — disponível na página da notícia (PCI)"
+    },
+    {
+      "id": "mg-barbacena-fundacao-hospitalar-medicina-geral-especialidades-2026",
+      "titulo": "Fhemig - MG abre 31 vagas para médicos com salários de até R$ 13.212,64",
+      "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+      "cidade": "Barbacena",
+      "uf": "MG",
+      "tipo": "concurso",
+      "tag": "medicina-geral-especialidades",
+      "subcategoria": "clinico-esf-plantonista",
+      "cargos": [
+        {
+          "nome": "Médico Generalista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "clinico-esf-plantonista",
+          "vagas": 4,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Clínica Médica",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "clinico-esf-plantonista",
+          "vagas": 5,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": "12h ou 24h semanais"
+        },
+        {
+          "nome": "Médico Anestesiologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 4,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Cirurgião Geral",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Emergencista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Neurocirurgião",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 2,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Neurologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Infectologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Ortopedista e Traumatologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 4,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Radiologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Medicina Intensiva",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Cardiologista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Endoscopista",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 2,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Cirurgião Torácico",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Cirurgião Plástico",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
+        {
+          "nome": "Médico Geriatra",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        }
+      ],
+      "vagasTotal": 31,
+      "remuneracaoMax": 13212.64,
+      "cargaHoraria": "12h ou 24h semanais",
+      "banca": "Fhemig",
+      "inscricoes": {
+        "inicio": "2026-12-11",
+        "fim": "2026-12-17"
+      },
+      "dataProva": null,
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-31-vagas-para-medicos-com-salarios-de-ate-13212",
+      "inscricaoUrl": null,
+      "relacionados": [],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-31-vagas-para-medicos-com-salarios-de-ate-13212",
+      "ano": 2026,
+      "edital": null,
+      "firstSeenAt": "2026-12-10T12:54:48.000Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": true,
+      "observacoes": "REGULAMENTO Nº 198/2026 — disponível na página da notícia (PCI)"
+    },
+    {
+      "id": "sp-piracicaba-fop-medicina-geral-especialidades-2026",
+      "titulo": "Funcamp - SP abre processos seletivos para Técnico em Saúde Bucal e Auxiliar de Arquivo Médico Hospitalar",
+      "orgao": "FOP - Faculdade de Odontologia de Piracicaba e HES - Hospital Estadual Sumaré",
+      "cidade": "Piracicaba",
+      "uf": "SP",
+      "tipo": "processo-seletivo",
+      "tag": "medicina-geral-especialidades",
+      "subcategoria": "especialidades",
+      "cargos": [
+        {
+          "nome": "Médico (ver edital)",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": null,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        }
+      ],
+      "vagasTotal": null,
+      "remuneracaoMax": 2130.61,
+      "cargaHoraria": null,
+      "banca": "Funcamp",
+      "inscricoes": {
+        "inicio": null,
+        "fim": "2026-12-22"
+      },
+      "dataProva": null,
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processos-seletivos-para-tecnico-em-saude-bucal-e-auxiliar-de-arquivo-medico-hospitalar",
+      "inscricaoUrl": null,
+      "relacionados": [],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processos-seletivos-para-tecnico-em-saude-bucal-e-auxiliar-de-arquivo-medico-hospitalar",
+      "ano": 2026,
+      "edital": "136/2026",
+      "firstSeenAt": "2026-12-10T11:30:53.000Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": true,
+      "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 136/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO Nº 137/2026 — disponível na página da notícia (PCI)"
+    },
+    {
       "id": "mg-guaxupe-prefeitura-medicina-do-trabalho-2026",
-      "titulo": "Prefeitura de Guaxupé: EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 04/2026 · Diário Oficial dos Municípios",
+      "titulo": "Prefeitura de Guaxupé, MG, publica edital de processo seletivo",
       "orgao": "Prefeitura de Guaxupé",
       "cidade": "Guaxupé",
       "uf": "MG",
@@ -75,13 +646,13 @@
           "nome": "Médico do Trabalho",
           "tag": "medicina-do-trabalho",
           "subcategoria": null,
-          "vagas": null,
+          "vagas": 1,
           "cadastroReserva": false,
           "remuneracao": null,
           "cargaHoraria": null
         }
       ],
-      "vagasTotal": null,
+      "vagasTotal": 1,
       "remuneracaoMax": null,
       "cargaHoraria": null,
       "banca": null,
@@ -90,15 +661,20 @@
         "fim": "2026-12-18"
       },
       "dataProva": null,
-      "editalUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/B76188ED",
+      "editalUrl": "https://concursosnobrasil.com/concursos/mg/2026/12/10/prefeitura-de-guaxupe-mg-publica-edital-de-processo-seletivo/",
       "inscricaoUrl": null,
-      "relacionados": [],
-      "fonte": "diario-oficial",
-      "fonteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/B76188ED",
+      "relacionados": [
+        {
+          "rotulo": "Também em diario-oficial",
+          "url": "https://www.diariomunicipal.com.br/amm-mg/materia/B76188ED"
+        }
+      ],
+      "fonte": "concursos-no-brasil",
+      "fonteUrl": "https://concursosnobrasil.com/concursos/mg/2026/12/10/prefeitura-de-guaxupe-mg-publica-edital-de-processo-seletivo/",
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-10T09:48:25.036Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -139,13 +715,13 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-12-10T09:48:25.036Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
     {
       "id": "mg-guaxupe-prefeitura-medicina-geral-especialidades-2026",
-      "titulo": "Prefeitura de Guaxupé: EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 04/2026 · Diário Oficial dos Municípios",
+      "titulo": "Prefeitura de Guaxupé - MG abre processo seletivo para Médico do Trabalho",
       "orgao": "Prefeitura de Guaxupé",
       "cidade": "Guaxupé",
       "uf": "MG",
@@ -160,40 +736,76 @@
           "vagas": null,
           "cadastroReserva": false,
           "remuneracao": null,
+          "cargaHoraria": "20h semanais"
+        },
+        {
+          "nome": "Médico I Do Trabalho",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": null,
           "cargaHoraria": null
         }
       ],
-      "vagasTotal": null,
-      "remuneracaoMax": null,
-      "cargaHoraria": null,
+      "vagasTotal": 1,
+      "remuneracaoMax": 68.88,
+      "cargaHoraria": "20h semanais",
       "banca": null,
       "inscricoes": {
         "inicio": "2026-12-14",
         "fim": "2026-12-18"
       },
       "dataProva": null,
-      "editalUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/B76188ED",
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaxupe-mg-abre-processo-seletivo-para-medico-do-trabalho",
       "inscricaoUrl": null,
-      "relacionados": [],
-      "fonte": "diario-oficial",
-      "fonteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/B76188ED",
+      "relacionados": [
+        {
+          "rotulo": "Também em concursos-no-brasil",
+          "url": "https://concursosnobrasil.com/concursos/mg/2026/12/10/prefeitura-de-guaxupe-mg-publica-edital-de-processo-seletivo/"
+        },
+        {
+          "rotulo": "Também em diario-oficial",
+          "url": "https://www.diariomunicipal.com.br/amm-mg/materia/B76188ED"
+        }
+      ],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaxupe-mg-abre-processo-seletivo-para-medico-do-trabalho",
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-10T09:48:25.036Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
-      "observacoes": null
+      "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 04/2026 — disponível na página da notícia (PCI)"
     },
     {
       "id": "pe-triunfo-prefeitura-medicina-geral-especialidades-2026",
-      "titulo": "Município de Triunfo: SECRETARIA MUNICIPAL DE SAÚDE - EDITAL DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026 · Diário Oficial dos Municípios",
-      "orgao": "Município de Triunfo",
+      "titulo": "Prefeitura de Triunfo - PE abre seleção com 11 vagas de nível superior na saúde",
+      "orgao": "Prefeitura de Triunfo",
       "cidade": "Triunfo",
       "uf": "PE",
       "tipo": "processo-seletivo",
       "tag": "medicina-geral-especialidades",
       "subcategoria": "especialidades",
       "cargos": [
+        {
+          "nome": "Médico Geriatra",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": 3500,
+          "cargaHoraria": "10h semanais"
+        },
+        {
+          "nome": "Médico Pediatra",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": 1,
+          "cadastroReserva": false,
+          "remuneracao": 3500,
+          "cargaHoraria": "10h semanais"
+        },
         {
           "nome": "Médico Geriatra-USF",
           "tag": "medicina-geral-especialidades",
@@ -211,46 +823,37 @@
           "cadastroReserva": false,
           "remuneracao": null,
           "cargaHoraria": null
-        },
-        {
-          "nome": "Médico Geriatra",
-          "tag": "medicina-geral-especialidades",
-          "subcategoria": "especialidades",
-          "vagas": null,
-          "cadastroReserva": false,
-          "remuneracao": null,
-          "cargaHoraria": null
-        },
-        {
-          "nome": "Médico Pediatra",
-          "tag": "medicina-geral-especialidades",
-          "subcategoria": "especialidades",
-          "vagas": null,
-          "cadastroReserva": false,
-          "remuneracao": null,
-          "cargaHoraria": null
         }
       ],
-      "vagasTotal": null,
-      "remuneracaoMax": null,
-      "cargaHoraria": null,
+      "vagasTotal": 2,
+      "remuneracaoMax": 3500,
+      "cargaHoraria": "10h semanais",
       "banca": null,
       "inscricoes": {
         "inicio": "2026-12-10",
         "fim": "2026-12-21"
       },
       "dataProva": null,
-      "editalUrl": "https://www.diariomunicipal.com.br/amupe/materia/8625311F",
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
       "inscricaoUrl": null,
-      "relacionados": [],
-      "fonte": "diario-oficial",
-      "fonteUrl": "https://www.diariomunicipal.com.br/amupe/materia/8625311F",
+      "relacionados": [
+        {
+          "rotulo": "Também em concursos-no-brasil",
+          "url": "https://concursosnobrasil.com/concursos/pe/2026/12/10/processo-seletivo-prefeitura-de-triunfo-em-pe-abre-11-vagas/"
+        },
+        {
+          "rotulo": "Também em diario-oficial",
+          "url": "https://www.diariomunicipal.com.br/amupe/materia/8625311F"
+        }
+      ],
+      "fonte": "pci",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-12-10T09:48:25.036Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
-      "observacoes": null
+      "observacoes": "EDITAL DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026 — disponível na página da notícia (PCI)"
     },
     {
       "id": "rs-imbe-prefeitura-medicina-geral-especialidades-2026",
@@ -289,7 +892,7 @@
       "ano": 2026,
       "edital": "1/2025",
       "firstSeenAt": "2026-12-10T09:48:25.036Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -352,7 +955,7 @@
       "vagasTotal": null,
       "remuneracaoMax": 10000,
       "cargaHoraria": null,
-      "banca": null,
+      "banca": "Fundação",
       "inscricoes": {
         "inicio": null,
         "fim": "2026-12-28"
@@ -360,13 +963,18 @@
       "dataProva": null,
       "editalUrl": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-abre-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
       "inscricaoUrl": null,
-      "relacionados": [],
+      "relacionados": [
+        {
+          "rotulo": "Também em diario-oficial",
+          "url": "https://www.diariomunicipal.com.br/femurn/materia/11385D44"
+        }
+      ],
       "fonte": "pci",
       "fonteUrl": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-abre-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-09T23:12:38.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -407,7 +1015,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-12-09T15:47:27.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -453,7 +1061,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-09T15:16:11.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -494,7 +1102,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-12-09T11:40:03.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 1 — disponível na página da notícia (PCI)"
     },
@@ -648,7 +1256,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-09T11:40:03.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 1 — disponível na página da notícia (PCI)"
     },
@@ -721,7 +1329,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-09T05:54:56.333Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE ABERTURA CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -776,7 +1384,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-08T20:08:34.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -834,7 +1442,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-08T16:52:14.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -880,7 +1488,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-12-08T15:24:32.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 03/2026 — disponível na página da notícia (PCI)"
     },
@@ -944,7 +1552,7 @@
       "ano": 2026,
       "edital": "5/2026",
       "firstSeenAt": "2026-12-08T13:23:59.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 005/2026 — disponível na página da notícia (PCI)"
     },
@@ -994,7 +1602,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-12-08T10:47:07.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 7 — disponível na página da notícia (PCI)"
     },
@@ -1035,7 +1643,7 @@
       "ano": 2026,
       "edital": "7/2026",
       "firstSeenAt": "2026-12-08T08:18:29.956Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -1076,7 +1684,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-12-08T08:18:29.956Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -1131,7 +1739,7 @@
       "ano": 2026,
       "edital": "50/2026",
       "firstSeenAt": "2026-12-07T21:11:52.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 050/2026 — disponível na página da notícia (PCI)"
     },
@@ -1172,7 +1780,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-07T21:10:59.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI) · EDITAL Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -1218,7 +1826,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-07T20:10:39.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 0001/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 0001/2026 — disponível na página da notícia (PCI)"
     },
@@ -1264,7 +1872,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-07T19:43:42.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -1332,7 +1940,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-12-07T18:25:05.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -1378,7 +1986,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-07T13:10:13.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -1424,7 +2032,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-07T13:01:38.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 01/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -1497,7 +2105,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-07T10:41:51.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -1543,7 +2151,7 @@
       "ano": 2026,
       "edital": "93/2026",
       "firstSeenAt": "2026-12-07T08:39:12.918Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 091/2026 — disponível na página da notícia (PCI) · EDITAL Nº 092/2026 — disponível na página da notícia (PCI) · PRORROGAÇÃO — disponível na página da notícia (PCI)"
     },
@@ -1593,7 +2201,7 @@
       "ano": 2026,
       "edital": "5/2026",
       "firstSeenAt": "2026-12-04T21:38:53.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 005/2026 — disponível na página da notícia (PCI)"
     },
@@ -1652,7 +2260,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-12-04T21:10:16.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE ABERTURA Nº 01.004/2026 — disponível na página da notícia (PCI) · EDITAL DE ABERTURA Nº 01.002/2026 — disponível na página da notícia (PCI) · EDITAL DE ABERTURA Nº 01.003/2026 — disponível na página da notícia (PCI)"
     },
@@ -1693,7 +2301,7 @@
       "ano": 2026,
       "edital": "333/2026",
       "firstSeenAt": "2026-12-04T18:23:28.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 333/2026 — disponível na página da notícia (PCI) · EDITAL Nº 334/2026 — disponível na página da notícia (PCI)"
     },
@@ -1739,7 +2347,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-04T14:09:03.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL DE ABERTURA DE INSCRIÇÕES DO CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -1780,7 +2388,7 @@
       "ano": 2026,
       "edital": "332/2026",
       "firstSeenAt": "2026-12-04T12:12:47.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -1857,7 +2465,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-04T11:53:42.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI) · ANEXO I - CRONOGRAMA — disponível na página da notícia (PCI)"
     },
@@ -1898,7 +2506,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-04T10:30:48.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": true,
       "observacoes": null
     },
@@ -2085,8 +2693,8 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-03T20:39:07.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI)"
     },
     {
@@ -2126,8 +2734,8 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-12-03T20:08:35.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 01 — disponível na página da notícia (PCI)"
     },
     {
@@ -2167,8 +2775,8 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-03T17:08:55.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "EDITAL Nº 1/2026 — disponível na página da notícia (PCI)"
     },
     {
@@ -2276,8 +2884,8 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-03T17:08:55.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "EDITAL Nº 1/2026 — disponível na página da notícia (PCI)"
     },
     {
@@ -2317,8 +2925,8 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-12-03T16:54:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 01.001/2026 — disponível na página da notícia (PCI)"
     },
     {
@@ -2372,8 +2980,8 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-03T16:48:15.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
     {
@@ -2413,8 +3021,8 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-12-03T16:39:10.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "AVISO DE CONVOCAÇÃO Nº 02/2026 — disponível na página da notícia (PCI) · ADITAMENTO DE VAGA — disponível na página da notícia (PCI) · COMUNICADO AOS VOLUNTÁRIOS Nº 002 — disponível na página da notícia (PCI) · AVISO DE CONVOCAÇÃO Nº 03/2026 — disponível na página da notícia (PCI) · PRORROGAÇÃO — disponível na página da notícia (PCI)"
     },
     {
@@ -2472,8 +3080,8 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-03T11:39:17.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
-      "isNew": true,
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
+      "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
     {
@@ -2554,7 +3162,7 @@
       "ano": 2026,
       "edital": "11/2026",
       "firstSeenAt": "2026-12-03T00:44:26.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 011/2026 — disponível na página da notícia (PCI)"
     },
@@ -2595,7 +3203,7 @@
       "ano": 2026,
       "edital": "49/2026",
       "firstSeenAt": "2026-12-02T21:08:22.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 049/2026 — disponível na página da notícia (PCI)"
     },
@@ -2641,7 +3249,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-12-02T18:55:11.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 03/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 03/2026 — disponível na página da notícia (PCI)"
     },
@@ -2687,7 +3295,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-02T18:24:20.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 02/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 03/2026 — disponível na página da notícia (PCI)"
     },
@@ -2728,7 +3336,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-02T18:23:21.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 04/2026 — disponível na página da notícia (PCI)"
     },
@@ -2774,7 +3382,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-02T17:08:50.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -2874,7 +3482,7 @@
       "ano": 2026,
       "edital": "6/2026",
       "firstSeenAt": "2026-12-02T15:00:00.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 006/2026 — disponível na página da notícia (PCI)"
     },
@@ -3166,7 +3774,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-12-01T18:09:49.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 02/2026 — disponível na página da notícia (PCI) · EDITAL Nº 03/2026 — disponível na página da notícia (PCI)"
     },
@@ -3216,7 +3824,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-01T16:24:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026 — disponível na página da notícia (PCI)"
     },
@@ -3257,7 +3865,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-01T16:24:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026 — disponível na página da notícia (PCI)"
     },
@@ -3658,7 +4266,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-01T16:24:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026 — disponível na página da notícia (PCI)"
     },
@@ -3699,7 +4307,7 @@
       "ano": 2026,
       "edital": "133/2026",
       "firstSeenAt": "2026-12-01T15:35:49.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -3868,7 +4476,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-01T14:54:16.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -3950,7 +4558,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-12-01T14:38:23.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -4009,7 +4617,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-12-01T13:05:16.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -4068,7 +4676,7 @@
       "ano": 2026,
       "edital": "133/2026",
       "firstSeenAt": "2026-12-01T12:53:32.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 133/2026 — disponível na página da notícia (PCI)"
     },
@@ -4114,7 +4722,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-12-01T12:08:58.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -4155,7 +4763,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-12-01T11:23:23.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -4196,7 +4804,7 @@
       "ano": 2026,
       "edital": "6/2026",
       "firstSeenAt": "2026-12-01T11:09:13.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 006/2026 — disponível na página da notícia (PCI)"
     },
@@ -4284,7 +4892,7 @@
     },
     {
       "id": "mg-belo-horizonte-hob-medicina-geral-especialidades-2026",
-      "titulo": "Hospital Metropolitano Odilon Behrens - MG abre processos seletivos para cadastro reserva em diversas especialidades médicas e assistenciais",
+      "titulo": "Hospital Metropolitano Odilon Behrens - MG abre seleção para médicos com salários de até R$ 18.067,43",
       "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
       "cidade": "Belo Horizonte",
       "uf": "MG",
@@ -4292,6 +4900,15 @@
       "tag": "medicina-geral-especialidades",
       "subcategoria": "clinico-esf-plantonista",
       "cargos": [
+        {
+          "nome": "Obstetra",
+          "tag": "medicina-geral-especialidades",
+          "subcategoria": "especialidades",
+          "vagas": null,
+          "cadastroReserva": false,
+          "remuneracao": null,
+          "cargaHoraria": null
+        },
         {
           "nome": "Médico Anestesiologista",
           "tag": "medicina-geral-especialidades",
@@ -4469,26 +5086,34 @@
       "cargaHoraria": null,
       "banca": null,
       "inscricoes": {
-        "inicio": null,
-        "fim": "2026-12-08"
+        "inicio": "2026-12-10",
+        "fim": "2026-12-17"
       },
       "dataProva": null,
-      "editalUrl": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-cadastro-reserva-em-diversas-especialidades-medicas-e-assistenciais",
+      "editalUrl": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067",
       "inscricaoUrl": null,
       "relacionados": [
         {
           "rotulo": "Também em concursos-no-brasil",
+          "url": "https://concursosnobrasil.com/concursos/mg/2026/12/10/hob-mg-tem-processo-seletivo-aberto-em-belo-horizonte/"
+        },
+        {
+          "rotulo": "Também em concursos-no-brasil",
           "url": "https://concursosnobrasil.com/concursos/mg/2026/11/30/hob-em-minas-gerais-divulga-tres-editais-de-processo-seletivo/"
+        },
+        {
+          "rotulo": "Também em pci",
+          "url": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-cadastro-reserva-em-diversas-especialidades-medicas-e-assistenciais"
         }
       ],
       "fonte": "pci",
-      "fonteUrl": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-cadastro-reserva-em-diversas-especialidades-medicas-e-assistenciais",
+      "fonteUrl": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067",
       "ano": 2026,
-      "edital": "59/2026",
+      "edital": "63/2026",
       "firstSeenAt": "2026-11-30T14:02:28.000Z",
-      "lastSeenAt": "2026-12-08T20:34:19.643Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
-      "observacoes": "EDITAL Nº 059/2026 — disponível na página da notícia (PCI) · EDITAL Nº 060/2026 — disponível na página da notícia (PCI) · EDITAL Nº 061/2026 — disponível na página da notícia (PCI)"
+      "observacoes": "ATO DE REVOGAÇÃO — disponível na página da notícia (PCI)"
     },
     {
       "id": "mg-itueta-prefeitura-medicina-geral-especialidades-2026",
@@ -4632,7 +5257,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-30T11:39:22.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DO PROCESSO SELETIVO Nº 001 — disponível na página da notícia (PCI)"
     },
@@ -4682,7 +5307,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-27T22:04:18.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -4723,7 +5348,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-27T21:08:39.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 002/2026 — disponível na página da notícia (PCI)"
     },
@@ -4791,7 +5416,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-27T21:08:39.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 002/2026 — disponível na página da notícia (PCI)"
     },
@@ -4859,7 +5484,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-27T20:50:34.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -4900,7 +5525,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-27T20:16:05.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -4946,7 +5571,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-27T17:49:07.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 03/2026 — disponível na página da notícia (PCI)"
     },
@@ -5014,7 +5639,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-27T16:53:36.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -5082,7 +5707,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-27T16:15:03.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -5232,7 +5857,7 @@
       "ano": 2026,
       "edital": "73/2026",
       "firstSeenAt": "2026-11-26T21:09:16.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DO PROCESSO SELETIVO Nº 073/2026 — disponível na página da notícia (PCI) · EDITAL DO PROCESSO SELETIVO Nº 074/2026 — disponível na página da notícia (PCI)"
     },
@@ -5497,7 +6122,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-26T14:24:23.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -5588,7 +6213,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-26T00:17:35.371Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -5634,7 +6259,7 @@
       "ano": 2026,
       "edital": "5/2026",
       "firstSeenAt": "2026-11-26T00:17:35.371Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 005/2026 — disponível na página da notícia (PCI) · PRORROGAÇÃO - PROCESSO SELETIVO SIMPLIFICADO Nº 005/2026 — disponível na página da notícia (PCI)"
     },
@@ -5675,7 +6300,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-11-26T00:17:35.371Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 406 — disponível na página da notícia (PCI) · EDITAL Nº 406 COMPLETO — disponível na página da notícia (PCI) · RETIFICAÇÃO DO EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -5716,7 +6341,7 @@
       "ano": 2026,
       "edital": "406/2026",
       "firstSeenAt": "2026-11-26T00:17:35.371Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -5812,7 +6437,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-25T21:21:11.574Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -5898,7 +6523,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-25T21:21:11.574Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 01.001/2026 — disponível na página da notícia (PCI)"
     },
@@ -5970,7 +6595,7 @@
       "ano": 2026,
       "edital": "320/2026",
       "firstSeenAt": "2026-11-25T21:21:11.574Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 320/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 317/2026 — disponível na página da notícia (PCI)"
     },
@@ -6263,7 +6888,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-25T21:21:11.574Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -6382,7 +7007,7 @@
       "ano": 2026,
       "edital": "92/2026",
       "firstSeenAt": "2026-11-25T15:00:00.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -6496,7 +7121,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-25T12:55:26.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 02/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -6542,7 +7167,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-25T12:54:07.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 002/2026 — disponível na página da notícia (PCI) · EDITAL DE ABERTURA Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -6706,7 +7331,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-24T21:01:20.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -6788,7 +7413,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-24T20:53:03.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -6979,7 +7604,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-23T17:18:25.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -7025,7 +7650,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-23T17:16:48.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 01/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -7117,7 +7742,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-23T15:18:31.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -7185,7 +7810,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-23T15:14:54.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -7257,7 +7882,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-11-23T15:14:34.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "1ª RETIFICAÇÃO - CONCURSO PÚBLICO Nº 004/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 004/2026 — disponível na página da notícia (PCI) · SUSPENSÃO - CONCURSO PÚBLICO Nº 004/2026 — disponível na página da notícia (PCI)"
     },
@@ -7394,7 +8019,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-22T19:14:53.661Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -7781,7 +8406,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-19T21:45:18.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 002/2026 — disponível na página da notícia (PCI)"
     },
@@ -7831,7 +8456,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-11-19T20:57:49.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA DE CONCURSO P/BLICO Nº 004/2026 — disponível na página da notícia (PCI)"
     },
@@ -7877,7 +8502,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-19T20:47:50.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "RIBEIRAO CORRENTE 1 PS — disponível na página da notícia (PCI)"
     },
@@ -8031,7 +8656,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-19T20:25:09.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -8077,7 +8702,7 @@
       "ano": 2026,
       "edital": "7/2026",
       "firstSeenAt": "2026-11-19T20:13:22.578Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 07/2026 — disponível na página da notícia (PCI)"
     },
@@ -8223,7 +8848,7 @@
       "ano": 2026,
       "edital": "5/2026",
       "firstSeenAt": "2026-11-19T20:13:22.578Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL 005/2026 — disponível na página da notícia (PCI)"
     },
@@ -8556,7 +9181,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-19T04:24:10.897Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 01/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO - ANEXO II - CONTEÚDO PROGRAMÁTICO - CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO - ANEXO I - REQUISITOS E ATRIBUIÇÕES DOS CARGOS - CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -9516,7 +10141,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-18T18:07:01.379Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "RETIFICAÇÃO - CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -10628,7 +11253,7 @@
       "ano": 2026,
       "edital": "7/2026",
       "firstSeenAt": "2026-11-18T18:07:01.379Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 07/2026 — disponível na página da notícia (PCI)"
     },
@@ -10704,7 +11329,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-18T18:07:01.379Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO Nº 002/2026 — disponível na página da notícia (PCI) · DECRETO Nº 456/2026 — disponível na página da notícia (PCI)"
     },
@@ -11306,7 +11931,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-18T18:07:01.379Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026 — disponível na página da notícia (PCI) · EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO Nº 01/2026 - PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -11671,7 +12296,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-18T18:07:01.379Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 03/2026 — disponível na página da notícia (PCI) · EDITAL Nº 04/2026 — disponível na página da notícia (PCI)"
     },
@@ -11875,7 +12500,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-18T12:42:28.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 002/2026 — disponível na página da notícia (PCI)"
     },
@@ -11916,7 +12541,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-17T20:30:58.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI) · EDITAL RETIFICADO Nº 01/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO Nº 01 — disponível na página da notícia (PCI) · RETIFICAÇÃO Nº 02 — disponível na página da notícia (PCI) · RETIFICAÇÃO Nº 03 — disponível na página da notícia (PCI)"
     },
@@ -12129,7 +12754,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-17T19:16:20.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 002/2026 — disponível na página da notícia (PCI)"
     },
@@ -12230,7 +12855,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-17T11:10:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -12285,9 +12910,9 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-16T17:03:57.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
-      "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL Nº 002/2026 — disponível na página da notícia (PCI) · EDITAL Nº 003/2026 — disponível na página da notícia (PCI) · EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL Nº 002/2026 — disponível na página da notícia (PCI) · EDITAL Nº 003/2026 — disponível na página da notícia (PCI)"
+      "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL Nº 002/2026 — disponível na página da notícia (PCI) · EDITAL Nº 003/2026 — disponível na página da notícia (PCI) · EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL Nº 002/2026 — disponível na página da notícia (PCI) · EDITAL Nº 003/2026 — disponível na página da notícia (PCI) · COMUNICADO ORIENTAÇÕES PARA EMISSÃO DE BOLETO — disponível na página da notícia (PCI)"
     },
     {
       "id": "mg-claudio-prefeitura-medicina-geral-especialidades-2026",
@@ -12335,7 +12960,7 @@
       "ano": 2026,
       "edital": "36/2026",
       "firstSeenAt": "2026-11-16T15:35:15.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DO PROCESSO SELETIVO SIMPLIFICADO Nº 036/2026 — disponível na página da notícia (PCI)"
     },
@@ -12376,7 +13001,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-16T12:19:35.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -12536,7 +13161,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-16T11:47:37.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -12586,7 +13211,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-16T11:16:42.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -12632,7 +13257,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-13T17:50:09.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL Nº 001/2026 - VERSÃO CONSOLIDADA COM AS RETIFICAÇÕES — disponível na página da notícia (PCI)"
     },
@@ -12772,7 +13397,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-13T16:20:43.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -12939,7 +13564,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-13T15:19:24.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL Nº 001/2026 - VERSÃO CONSOLIDADA COM AS RETIFICAÇÕES — disponível na página da notícia (PCI)"
     },
@@ -12998,7 +13623,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-12T13:14:55.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 - PROCESSO SELETIVO Nº 02/2026 — disponível na página da notícia (PCI) · EDITAL Nº 01/2026 - CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -13613,7 +14238,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-11T11:14:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DO CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -13659,7 +14284,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-11T11:05:42.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO CPPMT 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -13714,7 +14339,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-11-10T11:10:19.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL NORMATIVO Nº 01/2026 — disponível na página da notícia (PCI) · BAÍA DA TRAIÇÃO 1 CP EDITAL RETIFICADO — disponível na página da notícia (PCI)"
     },
@@ -13760,7 +14385,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-09T17:56:00.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -14026,7 +14651,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-06T23:36:35.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -14234,7 +14859,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-06T21:04:06.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 1/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 2/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 3/2026 — disponível na página da notícia (PCI) · EDITAL DE CONCURSO PÚBLICO Nº 4/2026 — disponível na página da notícia (PCI)"
     },
@@ -14275,7 +14900,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-11-06T20:42:09.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 001 — disponível na página da notícia (PCI)"
     },
@@ -14316,7 +14941,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-06T19:29:45.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -14524,7 +15149,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-11-06T19:29:45.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA DE INSCRIÇÕES - CONCURSO PÚBLICO Nº 2/2026 — disponível na página da notícia (PCI) · EDITAL DE ABERTURA DE INSCRIÇÕES - CONCURSO PÚBLICO Nº 3/2026 — disponível na página da notícia (PCI) · EDITAL DE ABERTURA DE INSCRIÇÕES - CONCURSO PÚBLICO Nº 4/2026 — disponível na página da notícia (PCI)"
     },
@@ -14565,7 +15190,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-11-06T15:08:39.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -14611,7 +15236,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-06T11:42:51.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -14702,7 +15327,7 @@
       "ano": 2026,
       "edital": "3/2026",
       "firstSeenAt": "2026-11-05T17:40:59.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA Nº 003/2026 — disponível na página da notícia (PCI)"
     },
@@ -14812,10 +15437,10 @@
       "cargaHoraria": null,
       "banca": "CETREDE",
       "inscricoes": {
-        "inicio": "2026-11-06",
-        "fim": "2026-12-07"
+        "inicio": "2026-12-07",
+        "fim": "2026-12-17"
       },
-      "dataProva": "2027-01-10",
+      "dataProva": "2027-01-17",
       "editalUrl": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
       "inscricaoUrl": null,
       "relacionados": [
@@ -14829,9 +15454,9 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-05T15:07:04.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
-      "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI)"
+      "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · ADITIVO Nº 01 AO EDITAL Nº 001/2026 — disponível na página da notícia (PCI)"
     },
     {
       "id": "sp-sao-paulo-hcfmrp-medicina-geral-especialidades-2026",
@@ -15034,7 +15659,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-04T20:38:41.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -15242,7 +15867,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-04T20:38:41.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -15315,7 +15940,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-04T17:47:29.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 001/2026 — disponível na página da notícia (PCI) · SUSPENSÃO — disponível na página da notícia (PCI) · EDITAL Nº 001/2026 RETIFICADO — disponível na página da notícia (PCI) · EDITAL Nº 002/2026 — disponível na página da notícia (PCI) · SUSPENSÃO — disponível na página da notícia (PCI) · EDITAL Nº 002/2026 RETIFICADO — disponível na página da notícia (PCI) · EDITAL Nº 002/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO DE CRONOGRAMA — disponível na página da notícia (PCI)"
     },
@@ -15411,7 +16036,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-11-04T03:49:02.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO MUNICIPAL Nº 001/2026 — disponível na página da notícia (PCI) · EDITAL RETIFICADO Nº 001/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -15457,7 +16082,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-11-03T14:22:01.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE ABERTURA E REGULAMENTAÇÃO DO CONCURSO PÚBLICO Nº 001/2026 — disponível na página da notícia (PCI)"
     },
@@ -15653,7 +16278,7 @@
       "ano": 2026,
       "edital": "152/2026",
       "firstSeenAt": "2026-10-30T17:44:18.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "RETIFICAÇÃO DO EDITAL Nº 152 — disponível na página da notícia (PCI) · EDITAL RETIFICADO Nº 152 — disponível na página da notícia (PCI)"
     },
@@ -15795,7 +16420,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-10-28T21:54:10.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -15913,7 +16538,7 @@
       "ano": 2026,
       "edital": "2/2026",
       "firstSeenAt": "2026-10-28T21:54:10.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 02/2026 — disponível na página da notícia (PCI)"
     },
@@ -16237,7 +16862,7 @@
       "ano": 2026,
       "edital": "4/2026",
       "firstSeenAt": "2026-10-23T15:28:38.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE PROCESSO SELETIVO Nº 004/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO DO EDITAL DE PROCESSO SELETIVO Nº 004/2026 — disponível na página da notícia (PCI)"
     },
@@ -16278,7 +16903,7 @@
       "ano": 2026,
       "edital": "33/2026",
       "firstSeenAt": "2026-10-23T14:29:08.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 033/2026 — disponível na página da notícia (PCI) · EDITAL Nº 034/2026 — disponível na página da notícia (PCI) · EDITAL Nº 035/2026 — disponível na página da notícia (PCI) · EDITAL Nº 036/2026 — disponível na página da notícia (PCI) · EDITAL Nº 037/2026 — disponível na página da notícia (PCI) · EDITAL Nº 039/2026 — disponível na página da notícia (PCI) · EDITAL Nº 040/2026 — disponível na página da notícia (PCI) · EDITAL Nº 041/2026 — disponível na página da notícia (PCI) · EDITAL Nº 042/2026 — disponível na página da notícia (PCI)"
     },
@@ -16319,7 +16944,7 @@
       "ano": 2026,
       "edital": "33/2026",
       "firstSeenAt": "2026-10-23T13:42:58.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -16369,7 +16994,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-10-22T15:46:17.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO Nº 02 — disponível na página da notícia (PCI)"
     },
@@ -16428,7 +17053,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-10-20T18:54:00.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -16538,7 +17163,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-10-07T13:03:39.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL DE CONCURSO PÚBLICO Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -16584,7 +17209,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-10-02T19:19:58.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -16693,7 +17318,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-10-02T12:09:05.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -16739,7 +17364,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-09-30T04:41:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -16785,7 +17410,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-09-30T04:41:33.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -16844,7 +17469,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-09-25T21:00:23.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL RETIFICADO Nº 01/2026 — disponível na página da notícia (PCI) · 1ª RETIFICAÇÃO — disponível na página da notícia (PCI)"
     },
@@ -16890,7 +17515,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-09-19T02:59:08.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -16940,7 +17565,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-09-14T23:35:42.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL RETIFICADO Nº 001/2026 — disponível na página da notícia (PCI) · RETIFICAÇÃO Nº 01 DO EDITAL DE ABERTURA — disponível na página da notícia (PCI)"
     },
@@ -16986,7 +17611,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-09-10T12:35:47.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 1 — disponível na página da notícia (PCI) · RETIFICAÇÃO I — disponível na página da notícia (PCI) · RETIFICAÇÃO II — disponível na página da notícia (PCI)"
     },
@@ -17036,7 +17661,7 @@
       "ano": 2026,
       "edital": "1/2026",
       "firstSeenAt": "2026-08-24T11:41:26.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": "EDITAL Nº 01/2026 — disponível na página da notícia (PCI)"
     },
@@ -17077,7 +17702,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-07-01T12:32:31.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -17118,7 +17743,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-05-22T21:46:52.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -17303,7 +17928,7 @@
       "ano": 2024,
       "edital": "1/2024",
       "firstSeenAt": "2026-01-21T19:08:14.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -17344,7 +17969,7 @@
       "ano": 2026,
       "edital": null,
       "firstSeenAt": "2026-01-08T13:55:35.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     },
@@ -17385,7 +18010,7 @@
       "ano": 2025,
       "edital": null,
       "firstSeenAt": "2025-10-08T12:56:42.000Z",
-      "lastSeenAt": "2026-12-10T09:48:25.036Z",
+      "lastSeenAt": "2026-12-11T03:37:36.590Z",
       "isNew": false,
       "observacoes": null
     }
